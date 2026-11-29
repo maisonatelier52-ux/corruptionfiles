@@ -8,7 +8,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `Advertising Policy | ${SITE_NAME}`,
+  title: { absolute: `Advertising Policy | ${SITE_NAME}` },
   description:
     "Corruption Files does not accept advertising or sponsored content. We are reader‑funded to maintain complete editorial independence.",
   alternates: { canonical: `${SITE_URL}/advertising-and-sponsored-content-policy` },

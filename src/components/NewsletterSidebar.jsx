@@ -1,6 +1,7 @@
 "use client";
 
 import { Mail } from "lucide-react";
+import NewsletterForm from "./NewsletterForm";
 
 export default function NewsletterSidebar() {
   return (
@@ -19,30 +20,7 @@ export default function NewsletterSidebar() {
         Get the best of corruptionfiles, tailored for you.
       </p>
 
-      <form
-        className="mt-5 flex flex-col gap-2.5"
-        action="/api/newsletter"
-        method="POST"
-      >
-        <label htmlFor="sidebar-newsletter-email" className="sr-only">
-          Email address
-        </label>
-        <input
-          id="sidebar-newsletter-email"
-          type="email"
-          name="email"
-          placeholder="Your e-mail address"
-          required
-          autoComplete="email"
-          className="w-full rounded-md border border-gray-600 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-gray-400 focus:border-[#2196f3] focus:outline-none focus:ring-2 focus:ring-[#2196f3]/40"
-        />
-        <button
-          type="submit"
-          className="w-full rounded-md bg-[#2196f3] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1e88e5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-        >
-          Subscribe
-        </button>
-      </form>
+      <NewsletterForm sidebar />
     </section>
   );
 }

@@ -8,7 +8,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `About Us | ${SITE_NAME}`,
+  title: { absolute: `About Us | ${SITE_NAME}` },
   description:
     "Corruption Files is an independent, fact‑driven newsroom dedicated to exposing wrongdoing, holding power accountable, and delivering transparent investigative journalism.",
   alternates: { canonical: `${SITE_URL}/about` },

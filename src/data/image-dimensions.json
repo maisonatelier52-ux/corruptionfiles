@@ -1,19 +1,4 @@
 {
-  "/Davenport4-2-1024x683.jpg": {
-    "width": 1024,
-    "height": 683,
-    "bytes": 72906
-  },
-  "/Davenport4-6.jpg": {
-    "width": 1359,
-    "height": 924,
-    "bytes": 129793
-  },
-  "/about-page.webp": {
-    "width": 1200,
-    "height": 248,
-    "bytes": 152032
-  },
   "/abramovich-chelsea-sale-proceeds-uk-sanctions-dispute.webp": {
     "width": 850,
     "height": 501,
@@ -43,6 +28,16 @@
     "width": 560,
     "height": 373,
     "bytes": 35444
+  },
+  "/apple-spyware-alerts-99-countries-german-lawmakers-iphones-compromised.webp": {
+    "width": 1672,
+    "height": 941,
+    "bytes": 115806
+  },
+  "/arlington-police-propose-30-day-bodycam-release-rule-after-fatal-shooting-2026.webp": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 201098
   },
   "/asio-foils-aukus-submarine-espionage-plot.webp": {
     "width": 1200,
@@ -74,10 +69,10 @@
     "height": 540,
     "bytes": 49174
   },
-  "/bny-named-financial-agent-trump-accounts-asset-program.webp": {
-    "width": 1479,
-    "height": 986,
-    "bytes": 51520
+  "/calgary-officers-charged-manslaughter-jon-wells-alberta-ends-mandatory-custody-inquiries.webp": {
+    "width": 1672,
+    "height": 941,
+    "bytes": 168608
   },
   "/canadian-wildfire-smoke-causes-dangerous-air-pollution-across-us-regions.webp": {
     "width": 1200,
@@ -109,6 +104,11 @@
     "height": 799,
     "bytes": 50148
   },
+  "/cop31-climate-talks-collapse-without-deal-fossil-fuels-antalya-pact.webp": {
+    "width": 1536,
+    "height": 864,
+    "bytes": 115190
+  },
   "/corruptionfiles-quote-hor.webp": {
     "width": 1200,
     "height": 198,
@@ -124,6 +124,16 @@
     "height": 949,
     "bytes": 49470
   },
+  "/democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires.webp": {
+    "width": 1020,
+    "height": 574,
+    "bytes": 87652
+  },
+  "/democrats-win-midterms-promise-oversight-of-trump-administration.webp": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 139690
+  },
   "/detroit-zoo-6855-tadpoles-puerto-rican-crested-toad-rio-encantado.webp": {
     "width": 750,
     "height": 500,
@@ -138,6 +148,11 @@
     "width": 960,
     "height": 640,
     "bytes": 49894
+  },
+  "/eu-boards-russian-shadow-fleet-tanker-mv-midag-false-flag-new-sanctions.webp": {
+    "width": 1672,
+    "height": 941,
+    "bytes": 156670
   },
   "/eu-critical-minerals-mining-water-stressed-regions.webp": {
     "width": 800,
@@ -183,11 +198,6 @@
     "width": 1050,
     "height": 697,
     "bytes": 50248
-  },
-  "/green-party-s-hannah-spencer-officially-enters-house-of-commons.webp": {
-    "width": 1200,
-    "height": 800,
-    "bytes": 59664
   },
   "/hawaii-medicaid-fraud-unit-federal-funding-cut-hhs.webp": {
     "width": 960,
@@ -284,10 +294,20 @@
     "height": 551,
     "bytes": 49822
   },
+  "/minnesota-couple-convicted-15-million-medicare-medicaid-neurofeedback-fraud.webp": {
+    "width": 1672,
+    "height": 941,
+    "bytes": 110040
+  },
   "/minnesota-gop-derek-chauvin-moment-of-silence-backlash.webp": {
     "width": 1200,
     "height": 960,
     "bytes": 49268
+  },
+  "/mississippi-businessman-sentenced-10-years-19-million-medicare-brace-fraud.webp": {
+    "width": 850,
+    "height": 477,
+    "bytes": 41440
   },
   "/mississippi-protesters-demand-bodycam-footage-after-childs-fatal-shooting.webp": {
     "width": 1200,
@@ -308,6 +328,11 @@
     "width": 1200,
     "height": 684,
     "bytes": 50202
+  },
+  "/nvidia-ceo-jensen-huang-resigns-congress-probes-alleged-chinese-intelligence-ties.webp": {
+    "width": 1200,
+    "height": 675,
+    "bytes": 143258
   },
   "/og-twitter.webp": {
     "width": 1200,
@@ -339,6 +364,16 @@
     "height": 630,
     "bytes": 47393
   },
+  "/og/apple-spyware-alerts-99-countries-german-lawmakers-iphones-compromised.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 127289
+  },
+  "/og/arlington-police-propose-30-day-bodycam-release-rule-after-fatal-shooting-2026.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 172722
+  },
   "/og/asio-foils-aukus-submarine-espionage-plot.jpg": {
     "width": 1200,
     "height": 630,
@@ -369,6 +404,11 @@
     "height": 630,
     "bytes": 110925
   },
+  "/og/calgary-officers-charged-manslaughter-jon-wells-alberta-ends-mandatory-custody-inquiries.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 126472
+  },
   "/og/canadian-wildfire-smoke-causes-dangerous-air-pollution-across-us-regions.jpg": {
     "width": 1200,
     "height": 630,
@@ -389,6 +429,21 @@
     "height": 630,
     "bytes": 45869
   },
+  "/og/cop31-climate-talks-collapse-without-deal-fossil-fuels-antalya-pact.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 114175
+  },
+  "/og/democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 161246
+  },
+  "/og/democrats-win-midterms-promise-oversight-of-trump-administration.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 162165
+  },
   "/og/detroit-zoo-6855-tadpoles-puerto-rican-crested-toad-rio-encantado.jpg": {
     "width": 1200,
     "height": 630,
@@ -403,6 +458,11 @@
     "width": 1200,
     "height": 630,
     "bytes": 86250
+  },
+  "/og/eu-boards-russian-shadow-fleet-tanker-mv-midag-false-flag-new-sanctions.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 114445
   },
   "/og/eu-critical-minerals-mining-water-stressed-regions.jpg": {
     "width": 1200,
@@ -524,10 +584,20 @@
     "height": 630,
     "bytes": 31611
   },
+  "/og/minnesota-couple-convicted-15-million-medicare-medicaid-neurofeedback-fraud.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 120222
+  },
   "/og/minnesota-gop-derek-chauvin-moment-of-silence-backlash.jpg": {
     "width": 1200,
     "height": 630,
     "bytes": 39920
+  },
+  "/og/mississippi-businessman-sentenced-10-years-19-million-medicare-brace-fraud.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 137892
   },
   "/og/mississippi-protesters-demand-bodycam-footage-after-childs-fatal-shooting.jpg": {
     "width": 1200,
@@ -544,6 +614,11 @@
     "height": 630,
     "bytes": 79292
   },
+  "/og/nvidia-ceo-jensen-huang-resigns-congress-probes-alleged-chinese-intelligence-ties.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 180129
+  },
   "/og/privacy-backtrack-instagram-scraps-encrypted-dm-feature-under-fire.jpg": {
     "width": 1200,
     "height": 630,
@@ -558,6 +633,11 @@
     "width": 1200,
     "height": 630,
     "bytes": 53362
+  },
+  "/og/puerto-rico-family-secretary-suzanne-roig-resigns-amid-contract-corruption-probes.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 137484
   },
   "/og/puerto-rico-power-operator-countersues-government.jpg": {
     "width": 1200,
@@ -584,6 +664,11 @@
     "height": 630,
     "bytes": 75218
   },
+  "/og/queens-adult-day-care-director-pleads-guilty-127-million-medicare-medicaid-fraud.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 228284
+  },
   "/og/seattle-police-chief-resigns-after-criticism-over-delayed-shooting-response.jpg": {
     "width": 1200,
     "height": 630,
@@ -603,6 +688,11 @@
     "width": 1200,
     "height": 630,
     "bytes": 49542
+  },
+  "/og/senate-confirms-anna-st-john-fifth-circuit-republicans-race-to-fill-courts.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 132187
   },
   "/og/senate-intelligence-committee-prepares-hearing-for-new-spy-chief-nominee.jpg": {
     "width": 1200,
@@ -699,6 +789,11 @@
     "height": 630,
     "bytes": 94943
   },
+  "/og/uk-tribunal-forces-government-to-confirm-secret-order-targeting-apple-encrypted-data.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 80996
+  },
   "/og/uk-warns-ecosystem-collapse-threatens-food-security-national-safety.jpg": {
     "width": 1200,
     "height": 630,
@@ -749,10 +844,20 @@
     "height": 630,
     "bytes": 51737
   },
+  "/og/van-hollen-challenges-schumer-senate-democrats-leadership-showdown.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 124350
+  },
   "/og/westchester-county-license-plate-readers-lawsuit.jpg": {
     "width": 1200,
     "height": 630,
     "bytes": 87316
+  },
+  "/og/wigan-illegal-waste-site-cleanup-begins-waste-crime-crackdown.jpg": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 193892
   },
   "/og/wolverine-peptide-bpc-157-rise-limited-safety-evidence.jpg": {
     "width": 1200,
@@ -779,6 +884,11 @@
     "height": 489,
     "bytes": 49906
   },
+  "/puerto-rico-family-secretary-suzanne-roig-resigns-amid-contract-corruption-probes.webp": {
+    "width": 960,
+    "height": 540,
+    "bytes": 74354
+  },
   "/puerto-rico-power-operator-countersues-government.webp": {
     "width": 960,
     "height": 640,
@@ -804,6 +914,11 @@
     "height": 477,
     "bytes": 33114
   },
+  "/queens-adult-day-care-director-pleads-guilty-127-million-medicare-medicaid-fraud.webp": {
+    "width": 850,
+    "height": 477,
+    "bytes": 80370
+  },
   "/ruth-anselmi.webp": {
     "width": 887,
     "height": 938,
@@ -828,6 +943,11 @@
     "width": 960,
     "height": 640,
     "bytes": 49402
+  },
+  "/senate-confirms-anna-st-john-fifth-circuit-republicans-race-to-fill-courts.webp": {
+    "width": 678,
+    "height": 381,
+    "bytes": 29494
   },
   "/senate-intelligence-committee-prepares-hearing-for-new-spy-chief-nominee.webp": {
     "width": 960,
@@ -894,11 +1014,6 @@
     "height": 570,
     "bytes": 49568
   },
-  "/uk-delays-russian-fuel-import-ban-middle-east-supply-crunch.webp": {
-    "width": 960,
-    "height": 640,
-    "bytes": 49526
-  },
   "/uk-doubles-penalties-targets-russian-offshore-sanctions-evasion-network.webp": {
     "width": 960,
     "height": 536,
@@ -943,6 +1058,11 @@
     "width": 960,
     "height": 518,
     "bytes": 49904
+  },
+  "/uk-tribunal-forces-government-to-confirm-secret-order-targeting-apple-encrypted-data.webp": {
+    "width": 1292,
+    "height": 727,
+    "bytes": 41298
   },
   "/uk-warns-ecosystem-collapse-threatens-food-security-national-safety.webp": {
     "width": 850,
@@ -994,10 +1114,20 @@
     "height": 527,
     "bytes": 50004
   },
+  "/van-hollen-challenges-schumer-senate-democrats-leadership-showdown.webp": {
+    "width": 1020,
+    "height": 574,
+    "bytes": 63104
+  },
   "/westchester-county-license-plate-readers-lawsuit.webp": {
     "width": 979,
     "height": 653,
     "bytes": 49504
+  },
+  "/wigan-illegal-waste-site-cleanup-begins-waste-crime-crackdown.webp": {
+    "width": 1606,
+    "height": 900,
+    "bytes": 177080
   },
   "/william-stephen-muldrow-official-portrait.webp": {
     "width": 256,

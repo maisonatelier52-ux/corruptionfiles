@@ -8,7 +8,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `Corrections Policy | ${SITE_NAME}`,
+  title: { absolute: `Corrections Policy | ${SITE_NAME}` },
   description:
     "How Corruption Files handles errors: reporting, investigation, and transparent correction. We own our mistakes.",
   alternates: { canonical: `${SITE_URL}/corrections-policy` },

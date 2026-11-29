@@ -9,7 +9,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `Our Team | ${SITE_NAME}`,
+  title: { absolute: `Our Team | ${SITE_NAME}` },
   description:
     "Meet the journalists, editors, and investigators behind Corruption Files. A distributed team united by a commitment to truth and accountability.",
   alternates: { canonical: `${SITE_URL}/our-team` },
@@ -234,7 +234,7 @@ export default function OurTeamPage() {
                   {member.bio}
                 </p>
                 <div className="mt-3 flex gap-3">
-                  {member.social.x && (
+                  {/^https?:\/\//i.test(member.social.x || "") && (
                     <Link
                       href={member.social.x}
                       target="_blank"
@@ -247,7 +247,7 @@ export default function OurTeamPage() {
                       </svg>
                     </Link>
                   )}
-                  {member.social.instagram && (
+                  {/^https?:\/\//i.test(member.social.instagram || "") && (
                     <Link
                       href={member.social.instagram}
                       target="_blank"
@@ -260,7 +260,7 @@ export default function OurTeamPage() {
                       </svg>
                     </Link>
                   )}
-                  {member.social.substack && (
+                  {/^https?:\/\//i.test(member.social.substack || "") && (
                     <Link
                       href={member.social.substack}
                       target="_blank"
@@ -273,7 +273,7 @@ export default function OurTeamPage() {
                       </svg>
                     </Link>
                   )}
-                  {member.social.medium && (
+                  {/^https?:\/\//i.test(member.social.medium || "") && (
                     <Link
                       href={member.social.medium}
                       target="_blank"

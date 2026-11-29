@@ -162,7 +162,7 @@ for (const key of cardKeys) {
 }
 for (const a of articles) {
   if (a.slug && a.category && !cardKeys.has(articleKey(a))) {
-    warn(`article ${a.slug}`, "has no card in homepage.json, so it is not listed on the home, category or author pages");
+    warn(`article ${a.slug}`, "has no homepage card (it is still listed in the category and author archives)");
   }
 }
 

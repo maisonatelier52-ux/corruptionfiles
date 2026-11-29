@@ -30,7 +30,7 @@ const SocialIcon = ({ platform }) => {
 
 // Social link metadata — labels live here, not scattered in JSX
 const SOCIAL_LINKS = [
-  { id: 'x',         href: 'https://x.com',                                    label: 'Follow us on X (Twitter)' },
+  { id: 'x',         href: '#',                                    label: 'Follow us on X (Twitter)' },
   { id: 'instagram', href: 'https://www.instagram.com/_corruptionfiles/',       label: 'Follow us on Instagram'   },
   { id: 'substack',  href: '#',                                                 label: 'Read us on Substack'      },
   { id: 'medium',    href: '#',                                                 label: 'Read us on Medium'        },
@@ -52,7 +52,7 @@ const NAV_LINKS = [
   { name: 'Offshore',      href: '/offshore'      },
 ];
 
-const Header = ({ latestArticles = [] }) => {
+const Header = ({ latestArticles = [], navLinks = NAV_LINKS }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [dateInfo, setDateInfo]     = useState({ display: "", iso: "" });
   const [tickerIndex, setTickerIndex] = useState(0);
@@ -202,7 +202,7 @@ const Header = ({ latestArticles = [] }) => {
           {/* Social links */}
           <nav aria-label="Social media links">
             <ul className="hidden sm:flex gap-4 items-center list-none m-0 p-0">
-              {SOCIAL_LINKS.map((site) => (
+              {SOCIAL_LINKS.filter(({ href }) => /^https?:\/\//i.test(href)).map((site) => (
                 <li key={site.id}>
                   <a
                     href={site.href}
@@ -229,7 +229,7 @@ const Header = ({ latestArticles = [] }) => {
       >
         <div className="max-w-7xl mx-auto px-4">
           <ul className="flex justify-center items-center gap-12 py-4 font-bold uppercase text-[13px] tracking-[0.15em] list-none m-0 p-0">
-            {NAV_LINKS.map((link) => (
+            {navLinks.map((link) => (
               <li key={link.name}>
                 <Link href={link.href} className="text-black hover:text-blue-600 transition-colors">
                   {link.name}
@@ -260,7 +260,7 @@ const Header = ({ latestArticles = [] }) => {
 
         <nav aria-label="Mobile navigation">
           <ul className="list-none m-0 p-0">
-            {NAV_LINKS.map((link) => (
+            {navLinks.map((link) => (
               <li key={link.name}>
                 <Link
                   href={link.href}

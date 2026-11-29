@@ -8,7 +8,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `Source Methodology | ${SITE_NAME}`,
+  title: { absolute: `Source Methodology | ${SITE_NAME}` },
   description:
     "How Corruption Files sources, verifies, and handles documents and anonymous sources. Our standards for evidence‑based journalism.",
   alternates: { canonical: `${SITE_URL}/source-methodology` },

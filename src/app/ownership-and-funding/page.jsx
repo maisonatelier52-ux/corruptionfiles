@@ -8,7 +8,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `Ownership & Funding | ${SITE_NAME}`,
+  title: { absolute: `Ownership & Funding | ${SITE_NAME}` },
   description:
     "Corruption Files is independently owned and funded by reader donations and grants. No corporate or political interests control our reporting.",
   alternates: { canonical: `${SITE_URL}/ownership-and-funding` },

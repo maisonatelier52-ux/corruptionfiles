@@ -8,7 +8,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `Terms and Conditions | ${SITE_NAME}`,
+  title: { absolute: `Terms and Conditions | ${SITE_NAME}` },
   description:
     "The ground rules for using Corruption Files: content usage, liability, and reader obligations. Simple and transparent.",
   alternates: { canonical: `${SITE_URL}/terms-and-conditions` },

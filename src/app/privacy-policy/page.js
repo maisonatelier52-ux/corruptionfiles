@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ldJson, publisherNode } from "@/lib/seo";
+import { ldJson, publisherNode, INDEXABLE_ROBOTS } from "@/lib/seo";
 
 // ─── CONSTANTS ───────────────────────────────────────────────────────────────
 
@@ -14,7 +14,7 @@ const LAST_UPDATED_DISPLAY = "May 27, 2026";
 // ─── METADATA ─────────────────────────────────────────────────────────────────
 
 export const metadata = {
-  title: `Privacy Policy | ${SITE_NAME}`,
+  title: { absolute: `Privacy Policy | ${SITE_NAME}` },
   description:
     "Learn how Corruption Files collects, uses, and protects your personal information. We are committed to transparency and safeguarding reader privacy.",
 
@@ -25,11 +25,7 @@ export const metadata = {
     canonical: `${SITE_URL}/privacy-policy`,
   },
 
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true },
-  },
+  robots: INDEXABLE_ROBOTS,
 
   openGraph: {
     type: "website",

@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Bell, Calendar, Facebook, Twitter, Instagram, Youtube, Tag } from "lucide-react";
-import homepageData from "@/data/homepage.json";
+import { getAuthorArticleCards } from "@/lib/article-archive";
+import { INDEXABLE_ROBOTS } from "@/lib/seo";
 import authorsData from "@/data/authors.json";
 import SiteSidebar from "@/components/SiteSidebar";
 import { getImageInfo, ldJson, publisherNode } from "@/lib/seo";
@@ -116,44 +117,7 @@ function getAuthorByName(name) {
 // ─── ARTICLE COLLECTION ───────────────────────────────────────────────────────
 
 function getArticlesByAuthorName(displayName) {
-  const lower = displayName?.toLowerCase().trim();
-  const all = [];
-  const pushFiltered = (arr) => {
-    if (!Array.isArray(arr)) return;
-    arr.forEach((a) => {
-      if (a?.author?.toLowerCase().trim() === lower && a?.slug) all.push(a);
-    });
-  };
-  pushFiltered(homepageData.newsCards);
-  pushFiltered(homepageData.politicsNews);
-  pushFiltered(homepageData.secondaryNews);
-  pushFiltered(homepageData.inOtherNews?.grid);
-  pushFiltered(homepageData.discoveryMiddle);
-  pushFiltered(homepageData.discoveryRight);
-  pushFiltered(homepageData.technologyNews);
-  pushFiltered(homepageData.trendingSectionData);
-  pushFiltered(homepageData.healthcareNews);
-  pushFiltered(homepageData.worldNews?.sidebar);
-  [
-    homepageData.discoveryMain,
-    homepageData.worldNews?.main,
-    homepageData.inOtherNews?.featured,
-  ].forEach((a) => {
-    if (a?.author?.toLowerCase().trim() === lower && a?.slug) all.push(a);
-  });
-  const seen = new Set();
-  const unique = all.filter((a) => {
-    if (!a.slug || seen.has(a.slug)) return false;
-    seen.add(a.slug);
-    return true;
-  });
-
-  // FIX: homepage.json sections are merged in a fixed order (with the
-  // featured / main cards appended last), so an author's newest article could
-  // end up at the bottom of their list. Always sort newest → oldest.
-  // Array.prototype.sort is stable, so articles that share the same date
-  // keep their existing relative order.
-  return unique.sort((a, b) => toTimestamp(b.date) - toTimestamp(a.date));
+  return getAuthorArticleCards(displayName);
 }
 
 // ─── ARTICLE NORMALISER ───────────────────────────────────────────────────────
@@ -396,7 +360,7 @@ function AuthorHeader({ author, articleCount }) {
             {author.bio}
           </p>
           <div className="flex items-center gap-5 text-gray-700">
-            {Object.keys(author.social || {}).map((platformKey) => {
+            {Object.keys(author.social || {}).filter((key) => /^https?:\/\//i.test(author.social[key])).map((platformKey) => {
               const platformLabel =
                 platformKey.charAt(0).toUpperCase() + platformKey.slice(1);
               return (
@@ -440,7 +404,7 @@ export async function generateMetadata({ params }) {
   const avatarInfo = getImageInfo(data?.avatar || "/og-twitter.webp");
 
   return {
-    title: `${name} — ${catLabel || "Author"} | ${SITE_NAME}`,
+    title: { absolute: `${name} — ${catLabel || "Author"} | ${SITE_NAME}` },
     description: bio,
 
     // FIX: keywords per author
@@ -452,11 +416,7 @@ export async function generateMetadata({ params }) {
     },
 
     // FIX: explicit robots
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: { index: true, follow: true },
-    },
+    robots: INDEXABLE_ROBOTS,
 
     // FIX: complete Open Graph block
     // "profile" type is correct for author/person pages

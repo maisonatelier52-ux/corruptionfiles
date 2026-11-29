@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Source_Serif_4 } from "next/font/google";
 import { ChevronRight, Clock, ExternalLink } from "lucide-react";
 import ShareBar from "@/components/ShareBar";
+import { getImageInfo, INDEXABLE_ROBOTS } from "@/lib/seo";
 
 const articleSerif = Source_Serif_4({
   subsets: ["latin"],
@@ -298,17 +299,14 @@ function estimateReadingMinutes(blocks) {
 export async function generateMetadata() {
   const isoDate = toISODate(ARTICLE.date);
   const ogImageUrl = absoluteImageUrl(ARTICLE.heroImage);
+  const imageInfo = getImageInfo(ARTICLE.heroImage);
 
   return {
-    title: ARTICLE.metaTitle,
+    title: { absolute: ARTICLE.metaTitle },
     description: ARTICLE.metaDescription,
     keywords: ARTICLE.metaKeywords.join(", "),
     alternates: { canonical: PAGE_URL },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: { index: true, follow: true },
-    },
+    robots: INDEXABLE_ROBOTS,
     openGraph: {
       type: "article",
       url: PAGE_URL,
@@ -324,8 +322,8 @@ export async function generateMetadata() {
         {
           url: ogImageUrl,
           secureUrl: ogImageUrl,
-          width: 1200,
-          height: 630,
+          width: imageInfo?.width,
+          height: imageInfo?.height,
           alt: ARTICLE.alt,
           type: "image/webp",
         },

@@ -6,7 +6,7 @@ const SITE_URL =
 const SITE_NAME = "Corruption Files";
 
 export const metadata = {
-  title: `Contact Us | ${SITE_NAME}`,
+  title: { absolute: `Contact Us | ${SITE_NAME}` },
   description:
     "Reach Corruption Files with news tips, corrections, questions, or feedback. We value reader input and take confidentiality seriously.",
   alternates: { canonical: `${SITE_URL}/contact` },

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ORG_ID, WEBSITE_ID, ldJson } from "@/lib/seo";
+import { ORG_ID, WEBSITE_ID, ldJson, INDEXABLE_ROBOTS } from "@/lib/seo";
 import Image from "next/image";
 import { Share2, Bell, Calendar } from "lucide-react";
 import homepageData from "@/data/homepage.json";
@@ -16,7 +16,7 @@ const SITE_NAME = "Corruption Files";
 // ─── METADATA ────────────────────────────────────────────────────────────────
 
 export const metadata = {
-  title: `${SITE_NAME} | Investigative News & Accountability`,
+  title: { absolute: `${SITE_NAME} | Investigative News & Accountability` },
   description:
     "Investigative reporting on corruption, surveillance, misconduct, fraud, and environmental abuse.",
   keywords:
@@ -24,11 +24,7 @@ export const metadata = {
   alternates: {
     canonical: SITE_URL,
   },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true },
-  },
+  robots: INDEXABLE_ROBOTS,
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -40,7 +36,7 @@ export const metadata = {
       {
         url: `${SITE_URL}/og-twitter.webp`,
         width: 1200,
-        height: 630,
+        height: 675,
         alt: `${SITE_NAME} — Investigative Journalism`,
       },
     ],

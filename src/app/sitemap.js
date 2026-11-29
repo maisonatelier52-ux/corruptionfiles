@@ -1,5 +1,6 @@
 import articlesData from "@/data/articles.json";
 import authorsData from "@/data/authors.json";
+import homepageData from "@/data/homepage.json";
 import { SITE_URL, absoluteUrl, newestDate } from "@/lib/seo";
 
 // Every real static page in src/app/ that should be indexed.
@@ -30,16 +31,16 @@ export default function sitemap() {
   // Home: as fresh as the newest article
   add({
     url: SITE_URL,
-    lastModified: newestDate(articles.map((a) => a.date)),
+    lastModified: newestDate(articles.map((a) => a.updated || a.date)),
   });
 
   // Categories come from the data, so a new category appears automatically.
-  const categories = [...new Set(articles.map((a) => a.category).filter(Boolean))];
+  const categories = [...new Set((homepageData.categories || []).map((c) => c.category).filter(Boolean))];
   categories.forEach((category) => {
     add({
       url: `${SITE_URL}/${category}`,
       lastModified: newestDate(
-        articles.filter((a) => a.category === category).map((a) => a.date)
+        articles.filter((a) => a.category === category).map((a) => a.updated || a.date)
       ),
     });
   });
@@ -63,7 +64,7 @@ export default function sitemap() {
       lastModified: newestDate(
         articles
           .filter((a) => (a.author?.slug || a.author?.name) && (a.author.slug === author.slug || a.author.name === author.name))
-          .map((a) => a.date)
+          .map((a) => a.updated || a.date)
       ),
     });
   });

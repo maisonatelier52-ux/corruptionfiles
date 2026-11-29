@@ -9,7 +9,7 @@ import authorsData from "@/data/authors.json";
 import SiteSidebar from "@/components/SiteSidebar";
 import ShareBar from "@/components/ShareBar";
 import MoreInCategory from "@/components/MoreInCategory";
-import { getImageInfo, ldJson, publisherNode, socialImage } from "@/lib/seo";
+import { getImageInfo, ldJson, publisherNode, socialImage, INDEXABLE_ROBOTS } from "@/lib/seo";
 
 // Serif face for the article body. Exposed as the CSS variable --font-article,
 // which .article-content in globals.css picks up.
@@ -148,10 +148,11 @@ function normalizeSources(raw) {
   return raw
     .map((item) => {
       const entry = typeof item === "string" ? { url: item } : item;
-      if (!entry || typeof entry.url !== "string") return null;
+      const sourceUrl = entry?.url || entry?.href;
+      if (typeof sourceUrl !== "string") return null;
       let parsed;
       try {
-        parsed = new URL(entry.url.trim());
+        parsed = new URL(sourceUrl.trim());
       } catch {
         return null;
       }
@@ -275,7 +276,7 @@ export async function generateMetadata({ params }) {
       ? article.metaKeywords.join(", ")
       : article.metaKeywords,
     alternates: { canonical: url },
-    robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
+    robots: INDEXABLE_ROBOTS,
     openGraph: {
       type: "article",
       url,
@@ -421,7 +422,12 @@ export default async function ArticlePage({ params }) {
     detailedAuthor.slug || nameToSlug(detailedAuthor.name || "");
 
   const { body, relatedPosts } = article;
-  const sources = normalizeSources(article.sources);
+  // Preserve source references embedded by older publishing tools inside
+  // article body blocks rather than silently dropping their metadata links.
+  const inlineSources = (body?.blocks || [])
+    .map((block) => block?.metadata)
+    .filter((meta) => meta?.href || meta?.url);
+  const sources = normalizeSources([...(article.sources || []), ...inlineSources]);
 
   const pageUrl = canonicalUrl(category, slug);
   const isoDate = toISODate(article.date);
@@ -494,7 +500,7 @@ export default async function ArticlePage({ params }) {
   };
 
   const readMinutes = estimateReadingMinutes(body);
-  const socialKeys = Object.keys(detailedAuthor.social || {});
+  const socialKeys = Object.keys(detailedAuthor.social || {}).filter((key) => /^https?:\/\//i.test(detailedAuthor.social[key]));
 
   return (
     <div className={`${articleSerif.variable} min-h-screen bg-white`}>

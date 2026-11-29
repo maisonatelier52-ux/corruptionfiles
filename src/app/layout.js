@@ -3,6 +3,8 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { getTickerArticles } from "@/lib/latest-articles";
+import { SITE_URL, INDEXABLE_ROBOTS } from "@/lib/seo";
+import homepageData from "@/data/homepage.json";
 
 // Inter is not used by any element today (only the CSS variable is defined), so it
 // must not be preloaded: the preload made every page download ~48 KB of font at
@@ -27,12 +29,12 @@ export const viewport = {
 };
 
 export const metadata = {
-  metadataBase: new URL('https://www.corruptionfiles.com'),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Corruption Files | Breaking Headlines",
     template: "%s | Corruption Files", 
   },
-  description: "A corruptionfiles newspaper project featuring breaking news, politics, business, and world events.",
+  description: "Investigative reporting on government accountability, police misconduct, surveillance, medical fraud, sanctions, and environmental exploitation.",
   keywords: ["News", "corruptionfiles", "Politics", "World News", "Business", "Tech"],
   openGraph: {
     title: "Corruption Files",
@@ -49,17 +51,7 @@ export const metadata = {
     description: "Breaking news and in-depth analysis.",
     images: ['/og-twitter.webp'],
   },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
-  },
+  robots: INDEXABLE_ROBOTS,
 };
 
 // layout.js check
@@ -67,6 +59,8 @@ export default function RootLayout({ children }) {
   // Picked on the server so the 57 KB homepage.json is no longer bundled into the
   // browser JavaScript just to show 4 headlines in the "LATEST" ticker.
   const tickerArticles = getTickerArticles(4);
+  const shortNavLabels = { pa: "P.A.", tech: "Tech", eco: "Eco", offshore: "Offshore" };
+  const navLinks = (homepageData.categories || []).map(({ category, label }) => ({ name: shortNavLabels[category] || label, href: `/${category}` }));
 
   return (
     <html lang="en">
@@ -79,7 +73,7 @@ export default function RootLayout({ children }) {
           Skip to content
         </a>
         <link rel="alternate" type="application/rss+xml" title="Corruption Files" href="/feed.xml" />
-        <Header latestArticles={tickerArticles} />
+        <Header latestArticles={tickerArticles} navLinks={navLinks} />
         <main id="main-content" className="flex-grow">
           {children}
         </main>

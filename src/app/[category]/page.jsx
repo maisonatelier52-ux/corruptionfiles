@@ -1,8 +1,10 @@
 import Link from "next/link";
-import { ldJson, publisherNode } from "@/lib/seo";
+import { ldJson, publisherNode, getImageInfo } from "@/lib/seo";
 import Image from "next/image";
 import { Bell, Calendar } from "lucide-react";
 import homepageData from "@/data/homepage.json";
+import { getCategoryArticleCards } from "@/lib/article-archive";
+import { INDEXABLE_ROBOTS } from "@/lib/seo";
 import SiteSidebar from "@/components/SiteSidebar";
 
 // ─── CONSTANTS ───────────────────────────────────────────────────────────────
@@ -128,50 +130,7 @@ function getCategoryMeta(slug) {
 // ─── ARTICLE COLLECTION ───────────────────────────────────────────────────────
 
 function getArticlesByCategory(categorySlug) {
-  const all = [];
-  const push = (arr) => {
-    if (!Array.isArray(arr)) return;
-    arr.forEach((a) => {
-      if (a?.category === categorySlug && a?.slug) all.push(a);
-    });
-  };
-  push(homepageData.politicsNews);
-  push(homepageData.secondaryNews);
-  push(homepageData.inOtherNews?.grid);
-  push(homepageData.healthcareNews);
-  push(homepageData.worldNews?.sidebar);
-  push(homepageData.discoveryMiddle);
-  push(homepageData.discoveryRight);
-  push(homepageData.technologyNews);
-  push(homepageData.trendingSectionData);
-  push(homepageData.newsCards);
-  if (homepageData.discoveryMain?.category === categorySlug)
-    all.push(homepageData.discoveryMain);
-  if (homepageData.worldNews?.main?.category === categorySlug)
-    all.push(homepageData.worldNews.main);
-  if (
-    homepageData.inOtherNews?.featured?.categories?.some(
-      (c) => labelToSlug(c.label) === categorySlug
-    )
-  ) {
-    all.push({
-      ...homepageData.inOtherNews.featured,
-      category: categorySlug,
-    });
-  }
-  const seen = new Set();
-  const unique = all.filter((a) => {
-    if (seen.has(a.slug)) return false;
-    seen.add(a.slug);
-    return true;
-  });
-
-  // FIX: homepage.json sections are merged in a fixed order (with the
-  // featured / main cards appended last), so the newest article could end up
-  // at the bottom of the category list. Always sort newest → oldest.
-  // Array.prototype.sort is stable, so articles that share the same date
-  // keep their existing relative order.
-  return unique.sort((a, b) => toTimestamp(b.date) - toTimestamp(a.date));
+  return getCategoryArticleCards(categorySlug);
 }
 
 function normalizeArticle(a) {
@@ -204,7 +163,7 @@ function normalizeArticle(a) {
 // pages at build time — critical for SEO (static HTML, no TTFB delay).
 
 export async function generateStaticParams() {
-  return Object.keys(CATEGORY_META).map((slug) => ({ category: slug }));
+  return (homepageData.categories || []).map(({ category }) => ({ category }));
 }
 
 // Unknown categories (e.g. /anything) now return a real 404 instead of an empty page.
@@ -226,9 +185,10 @@ export async function generateMetadata({ params }) {
     articles[0]?.image || articles[0]?.heroImage || "/og-twitter.webp";
   const ogImageUrl = absoluteImageUrl(firstImage);
   const ogImageAlt = `${meta.label} — ${SITE_NAME}`;
+  const firstImageInfo = getImageInfo(firstImage);
 
   return {
-    title: `${meta.label} News | ${SITE_NAME}`,
+    title: { absolute: `${meta.label} News | ${SITE_NAME}` },
     description: meta.description,
 
     // FIX: keywords from CATEGORY_META map
@@ -240,11 +200,7 @@ export async function generateMetadata({ params }) {
     },
 
     // FIX: explicit robots directive
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: { index: true, follow: true },
-    },
+    robots: INDEXABLE_ROBOTS,
 
     // FIX: complete Open Graph block with absolute image URL
     openGraph: {
@@ -257,8 +213,8 @@ export async function generateMetadata({ params }) {
         {
           url: ogImageUrl,
           secureUrl: ogImageUrl,
-          width: 1200,
-          height: 630,
+          width: firstImageInfo?.width,
+          height: firstImageInfo?.height,
           alt: ogImageAlt,
         },
       ],

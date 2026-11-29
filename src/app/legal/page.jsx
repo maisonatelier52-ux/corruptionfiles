@@ -8,7 +8,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `Legal Information | ${SITE_NAME}`,
+  title: { absolute: `Legal Information | ${SITE_NAME}` },
   description:
     "Legal policies for Corruption Files: copyright, fair use, complaints, third‑party links, and formal requests.",
   alternates: { canonical: `${SITE_URL}/legal` },

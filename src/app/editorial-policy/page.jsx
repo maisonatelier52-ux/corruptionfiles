@@ -8,7 +8,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `Editorial Policy | ${SITE_NAME}`,
+  title: { absolute: `Editorial Policy | ${SITE_NAME}` },
   description:
     "Corruption Files' editorial policy: independence, accuracy, transparency, and accountability. How we report and correct the record.",
   alternates: { canonical: `${SITE_URL}/editorial-policy` },

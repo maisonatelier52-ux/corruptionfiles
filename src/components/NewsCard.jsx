@@ -11,11 +11,11 @@ const NewsCard = ({
   author, 
   description, 
   isSponsored,
-  slug = "#" // NEW: You need to pass the article ID or Slug here
+  slug
 }) => {
   return (
     // 1. LINK WRAPPER: Makes the whole card clickable for GoogleBot
-    <Link href={`/news/${slug}`} className="group block h-full">
+    <Link href={`/${category}/${slug}`} className="group block h-full">
       
       {/* 2. SEMANTIC TAG: <article> helps Google understand this is a news entry */}
       <article className="flex flex-col border border-gray-200 p-4 bg-white hover:shadow-md transition-shadow duration-300 h-full">

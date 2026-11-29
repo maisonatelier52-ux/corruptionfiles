@@ -6,6 +6,21 @@ export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://www.corruptionfiles.com";
 export const SITE_NAME = "Corruption Files";
 
+// Reuse on every page that sets a robots directive. Nested page metadata
+// replaces (rather than deeply merges with) the root robots/googleBot config.
+export const INDEXABLE_ROBOTS = {
+  index: true,
+  follow: true,
+  googleBot: {
+    index: true,
+    follow: true,
+    "max-video-preview": -1,
+    "max-image-preview": "large",
+    "max-snippet": -1,
+  },
+};
+
+
 // Fixed identifiers so every page refers to the same publisher and site entities.
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;

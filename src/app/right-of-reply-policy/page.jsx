@@ -8,7 +8,7 @@ const LAST_UPDATED = "2026-06-22";
 const LAST_UPDATED_DISPLAY = "June 22, 2026";
 
 export const metadata = {
-  title: `Right of Reply | ${SITE_NAME}`,
+  title: { absolute: `Right of Reply | ${SITE_NAME}` },
   description:
     "Corruption Files offers individuals and organisations named in our reporting a fair opportunity to respond before publication and afterwards.",
   alternates: { canonical: `${SITE_URL}/right-of-reply-policy` },

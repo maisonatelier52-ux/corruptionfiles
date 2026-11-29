@@ -4,7 +4,9 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Instagram } from 'lucide-react';
+import { getArticleCards } from "@/lib/article-archive";
 import homepageData from "@/data/homepage.json";
+import authorsData from "@/data/authors.json";
 
 // Footer Shared Icon Helper
 const FooterSocialIcon = ({ platform }) => {
@@ -28,41 +30,7 @@ const FooterSocialIcon = ({ platform }) => {
 // ─── COMPUTED ONCE AT MODULE LEVEL ───────────────────────────────────────────
 
 function getLatestArticle() {
-  const all = [];
-
-  const push = (arr) => {
-    if (!Array.isArray(arr)) return;
-    arr.forEach((a) => { if (a?.slug && a?.title && a?.date && a?.image) all.push(a); });
-  };
-
-  push(homepageData.politicsNews);
-  push(homepageData.secondaryNews);
-  push(homepageData.inOtherNews?.grid);
-  push(homepageData.healthcareNews);
-  push(homepageData.worldNews?.sidebar);
-  push(homepageData.discoveryMiddle);
-  push(homepageData.discoveryRight);
-  push(homepageData.technologyNews);
-  push(homepageData.trendingSectionData);
-  push(homepageData.newsCards);
-
-  [
-    homepageData.discoveryMain,
-    homepageData.worldNews?.main,
-    homepageData.inOtherNews?.featured,
-  ].forEach((a) => { if (a?.slug && a?.title && a?.date && a?.image) all.push(a); });
-
-  // Deduplicate
-  const seen = new Set();
-  const unique = all.filter((a) => {
-    if (seen.has(a.slug)) return false;
-    seen.add(a.slug);
-    return true;
-  });
-
-  // Sort newest → oldest, return top 1
-  unique.sort((a, b) => new Date(b.date) - new Date(a.date));
-  return unique[0] ?? null;
+  return getArticleCards()[0] || null;
 }
 
 const LATEST_ARTICLE = getLatestArticle();
@@ -83,14 +51,11 @@ const Footer = () => {
               Categories
             </h3>
             <ul className="flex flex-col gap-3 text-[13px] font-medium text-gray-600">
-              <li><Link href="/govt"          className="hover:text-blue-500 transition-colors">Government</Link></li>
-              <li><Link href="/puerto-rico"   className="hover:text-blue-500 transition-colors">Puerto Rico</Link></li>
-              <li><Link href="/pa"            className="hover:text-blue-500 transition-colors">P.A.</Link></li>
-              <li><Link href="/tech"          className="hover:text-blue-500 transition-colors">Tech</Link></li>
-              <li><Link href="/medical-fraud" className="hover:text-blue-500 transition-colors">Medical Fraud</Link></li>
-              <li><Link href="/eco"           className="hover:text-blue-500 transition-colors">Eco</Link></li>
-              <li><Link href="/intelligence"  className="hover:text-blue-500 transition-colors">Intelligence</Link></li>
-              <li><Link href="/offshore"      className="hover:text-blue-500 transition-colors">Offshore</Link></li>
+              {(homepageData.categories || []).map((cat) => (
+                <li key={cat.category}>
+                  <Link href={`/${cat.category}`} className="hover:text-blue-500 transition-colors">{cat.label}</Link>
+                </li>
+              ))}
             </ul>
           </nav>
 
@@ -121,14 +86,11 @@ const Footer = () => {
               Authors
             </h3>
             <ul className="flex flex-col gap-3 text-[13px] font-medium text-gray-600">
-              <li><Link href="/authors/margaret-holloway"  className="hover:text-blue-500 transition-colors">Margaret Holloway</Link></li>
-              <li><Link href="/authors/carlos-medina-reyes" className="hover:text-blue-500 transition-colors">Carlos Medina Reyes</Link></li>
-              <li><Link href="/authors/darnell-hutchins"   className="hover:text-blue-500 transition-colors">Darnell Hutchins</Link></li>
-              <li><Link href="/authors/simone-varlette"    className="hover:text-blue-500 transition-colors">Simone Varlette</Link></li>
-              <li><Link href="/authors/ruth-anselmi"       className="hover:text-blue-500 transition-colors">Ruth Anselmi</Link></li>
-              <li><Link href="/authors/thomas-aldgate"     className="hover:text-blue-500 transition-colors">Thomas Aldgate</Link></li>
-              <li><Link href="/authors/naomi-vosburgh"     className="hover:text-blue-500 transition-colors">Naomi Vosburgh</Link></li>
-              <li><Link href="/authors/felix-draper"       className="hover:text-blue-500 transition-colors">Felix Draper</Link></li>
+              {(authorsData.corruptionfiles || []).map((author) => (
+                <li key={author.slug}>
+                  <Link href={`/authors/${author.slug}`} className="hover:text-blue-500 transition-colors">{author.name}</Link>
+                </li>
+              ))}
             </ul>
           </nav>
 
@@ -191,11 +153,11 @@ const Footer = () => {
 
           <nav aria-label="Social Media Links" className="flex gap-5">
             {[
-              { id: 'x', href: 'https://x.com', hover: 'hover:text-black', label: 'Follow us on X (Twitter)' },
+              { id: 'x', href: '#', hover: 'hover:text-black', label: 'Follow us on X (Twitter)' },
               { id: 'instagram', href: 'https://www.instagram.com/_corruptionfiles/', hover: 'hover:text-pink-600', label: 'Follow us on Instagram' },
               { id: 'substack', href: '#', hover: '', label: 'Corruption Files on Substack' },
               { id: 'medium', href: '#', hover: '', label: 'Corruption Files on Medium' }
-            ].map((site) => (
+            ].filter(({ href }) => /^https?:\/\//i.test(href)).map((site) => (
               <a 
                 key={site.id} 
                 href={site.href} 
