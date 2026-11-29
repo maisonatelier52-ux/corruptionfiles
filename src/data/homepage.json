@@ -1,6 +1,18 @@
 {
   "politicsNews": [
     {
+      "id": 217,
+      "slug": "democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires",
+      "category": "govt",
+      "image": "/democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires.webp",
+      "categoryLabel": "Government",
+      "categoryColor": "bg-[#ff9800]",
+      "date": "November 29, 2026",
+      "author": "Margaret Holloway",
+      "title": "Democrats Prepare 2027 Investigations Into Trump-Allied Tech and Crypto Billionaires",
+      "description": "Democrats who won Congress are planning 2027 investigations into Musk, Huang and crypto figures tied to Trump, as the White House warns of possible criminal scrutiny."
+    },
+    {
       "id": 216,
       "slug": "van-hollen-challenges-schumer-senate-democrats-leadership-showdown",
       "category": "govt",
@@ -23,7 +35,9 @@
       "author": "Margaret Holloway",
       "title": "Senate Confirms Anna St. John to Fifth Circuit as Republicans Race to Fill Courts",
       "description": "The Senate confirmed Anna St. John to the Fifth Circuit 52-46 on Tuesday as Republicans race to fill lifetime court seats before Democrats take control in January."
-    },
+    }
+  ],
+  "secondaryNews": [
     {
       "id": 214,
       "slug": "democrats-win-midterms-promise-oversight-of-trump-administration",
@@ -35,9 +49,7 @@
       "author": "Margaret Holloway",
       "title": "Democrats Win the Midterms and Promise Tough Oversight of Trump's Administration",
       "description": "Democrats flipped the House and were projected to take the Senate after Tuesday's midterms, and party leaders are already talking about investigations into the Trump administration."
-    }
-  ],
-  "secondaryNews": [
+    },
     {
       "id": 102,
       "slug": "labour-defeats-greens-in-holborn-and-st-pancras-by-election",
@@ -51,18 +63,6 @@
       "description": "Labour's Sagal Abdi-Wali beat Green leader Zack Polanski to win the Holborn and St Pancras by-election, giving PM Andy Burnham an early boost."
     },
     {
-      "id": 203,
-      "slug": "hillsborough-law-nears-final-approval-uk-parliament",
-      "category": "govt",
-      "image": "/hillsborough-law-nears-final-approval-uk-parliament.webp",
-      "categoryLabel": "Government",
-      "categoryColor": "bg-[#ff9800]",
-      "date": "July 14, 2026",
-      "author": "Margaret Holloway",
-      "title": "Hillsborough Law Nears Final Approval in Westminster After Decades of Campaigning",
-      "description": "The UK Parliament is expected to pass the landmark Hillsborough Law, showing a legal duty of candour for public officials following years of campaigning by victims' families."
-    },
-    {
       "id": 202,
       "slug": "congress-returns-republican-leadership-uncertainty-lindsey-graham-death",
       "category": "govt",
@@ -73,6 +73,18 @@
       "author": "Margaret Holloway",
       "title": "Congress Returns to Capitol as Republicans Face Leadership Uncertainty After Lindsey Graham's Death",
       "description": "Republican lawmakers return to Capitol Hill facing a packed legislative agenda and fresh leadership challenges following Senator Lindsey Graham's death."
+    },
+    {
+      "id": 203,
+      "slug": "hillsborough-law-nears-final-approval-uk-parliament",
+      "category": "govt",
+      "image": "/hillsborough-law-nears-final-approval-uk-parliament.webp",
+      "categoryLabel": "Government",
+      "categoryColor": "bg-[#ff9800]",
+      "date": "July 14, 2026",
+      "author": "Margaret Holloway",
+      "title": "Hillsborough Law Nears Final Approval in Westminster After Decades of Campaigning",
+      "description": "The UK Parliament is expected to pass the landmark Hillsborough Law, showing a legal duty of candour for public officials following years of campaigning by victims' families."
     },
     {
       "id": 201,
