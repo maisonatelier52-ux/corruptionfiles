@@ -1,6 +1,165 @@
 {
   "articles": [
     {
+      "id": 812,
+      "slug": "dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force",
+      "category": "pa",
+      "categoryLabel": "Police Accountability",
+      "categoryColor": "bg-[#e91e63]",
+      "metaTitle": "DC Council Weighs Permanent Bodycam Rule for Federal Agents",
+      "metaDescription": "The D.C. Council holds its first vote on making permanent a rule forcing MPD to release body-camera footage when federal agents use serious force.",
+      "metaKeywords": [
+        "D.C. Council",
+        "body-worn cameras",
+        "Metropolitan Police Department",
+        "federal agents",
+        "National Guard in D.C.",
+        "Brooke Pinto",
+        "police accountability",
+        "use of force",
+        "Phillip Brown"
+      ],
+      "heading": "D.C. Council Takes Up Permanent Body-Camera Release Rule for Federal Agents' Use of Force",
+      "excerpt": "The D.C. Council is set to take the first of two votes on a bill that would permanently require police to release body-camera footage and officer names when federal agents or National Guard troops use serious force in the District.",
+      "date": "December 1, 2026",
+      "image": "/dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force.webp",
+      "heroImage": "/dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force.webp",
+      "alt": "A Metropolitan Police Department officer's body-worn camera in the foreground, with federal agents in tactical vests blurred behind on a Washington, D.C. street.",
+      "author": {
+        "name": "Darnell Hutchins",
+        "slug": "darnell-hutchins",
+        "avatar": "/darnell-hutchins.webp",
+        "bio": "Darnell started his career as a public defender and saw early on that the courtroom was only one part of the problem. He transitioned into journalism after a case that should have been open-and-shut was buried under paperwork and departmental loyalty. He has since covered police accountability across three continents.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The D.C. Council is scheduled on Tuesday, December 1, to take the first of two votes on legislation that would permanently require the Metropolitan Police Department (MPD) to release its body-worn camera footage when it captures a serious use of force or a death involving federal agents, National Guard members or any other outside law enforcement officer. The bill would turn into lasting law a set of emergency and temporary rules the council adopted in the spring, after at least three incidents in which federal agents fired their guns at residents while working alongside District police."
+          },
+          {
+            "type": "paragraph",
+            "text": "The measure was originally introduced as the Body-Worn Camera Transparency for Use of Force Amendment Act of 2026 and is now known as the Trust in Local Law Enforcement and Federal Accountability Omnibus Amendment Act of 2026. Ward 2 Councilmember Brooke Pinto, who chairs the council's Judiciary and Public Safety Committee, introduced the proposal, and it has passed in her committee. The outcome of the full council's vote had not been reported at the time of publication."
+          },
+          {
+            "type": "heading",
+            "text": "What the Bill Would Require"
+          },
+          {
+            "type": "paragraph",
+            "text": "District law has long required MPD to make body-camera footage public within five days when one of its own officers fires a weapon. The emergency law the council passed unanimously in March extended that approach to cases in which a federal agent uses serious force while MPD officers are on the scene. The new bill would make that extension permanent and widen it, so that footage must also be released when the force is used by National Guard members or any other law enforcement officer."
+          },
+          {
+            "type": "paragraph",
+            "text": "The omnibus goes beyond footage. It would require MPD officers to record the name and agency of any officer involved in a use of force in arrest reports and probable cause affidavits, and it would require federal agents to join MPD's daily roll call so the department can track who is deployed and where during joint patrols. It also contains immigration provisions: the mayor would have to issue guidance to District agencies and schools on handling encounters with immigration enforcement, MPD would be barred in law from asking about a person's immigration status for immigration enforcement purposes, and the bill states that the District cannot take part in immigration enforcement activity."
+          },
+          {
+            "type": "heading",
+            "text": "The Incidents Driving the Push"
+          },
+          {
+            "type": "paragraph",
+            "text": "Much of the pressure traces back to an October 2025 traffic stop involving Phillip Brown, an unarmed Black man who was shot at by a Homeland Security Investigations (HSI) agent during a stop that involved MPD and federal agents. According to WUSA9, the initial charging documents left out the fact that an HSI officer had fired at Brown. City Cast DC reported that an MPD officer later testified he had been instructed to exclude the shooting from the record, and that MPD eventually released its own body-camera footage of the incident when HSI did not."
+          },
+          {
+            "type": "paragraph",
+            "text": "More than 80 people registered to testify at a council hearing on the federal accountability bills in early November, nearly all of them in support, City Cast DC reported. Speakers repeatedly named Brown and three others: Julian Bailey, who was fatally shot by a U.S. marshal after a joint task force responded to a call from a woman saying he had threatened her with a gun; Nolberto Meza, a bystander killed in a U.S. Park Police pursuit; and Mayker Enrique Salas-Araujo, who was stopped by D.C. police near a school and handed to a masked man whom a Department of Homeland Security official later identified as an ICE officer, according to the outlet."
+          },
+          {
+            "type": "heading",
+            "text": "MPD Defends Its Role as Critics Say the Bill Falls Short"
+          },
+          {
+            "type": "paragraph",
+            "text": "Interim Police Chief Jeffery Carroll told the council that MPD officers do not patrol with ICE and do not take part in civil immigration enforcement, and that the department has found no violations among officers accused of doing so. He testified that MPD cannot control or oversee the federal task force units, some of which operate without any D.C. officers, and argued that the department's involvement helps steer federal resources toward high-crime areas. Carroll said officers have recorded federal agents' presence at more than 2,600 arrests since March, and that he would not support rescinding a departmental executive order, signed by former chief Pamela Smith, that lets officers share information with immigration authorities about people who are not in custody."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ward 5 Councilmember Zachary Parker called it \"disingenuous\" for the department to say its officers do not participate in immigration enforcement while patrolling beside federal agents who do. Some advocates argue the bill does too little. Merawi Gerima, an organizer with the DC Alliance Against Racist and Political Repression, told WUSA9 the city needs \"a stronger mechanism of accountability\" aimed at federal agents, and pointed to Chicago's \"ICE on notice\" legislation, which, as he described it, directs police there to investigate and charge federal agents who break city laws."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mayor Muriel Bowser opposed the emergency measures in March, urging the council in a letter to vote them down on the grounds that this is a federal issue Congress should handle. Councilmembers pointed out that MPD already uses body cameras and that the bill only expands the footage that can be made public. The council passed the emergency bills unanimously and also overrode Bowser's veto of the companion bill requiring MPD to document and release the names of federal agents involved in use-of-force incidents."
+          },
+          {
+            "type": "heading",
+            "text": "Political Backdrop and What Comes Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "The debate is unfolding amid a large federal and National Guard presence in the District. City Cast DC reported that 3,097 Guard members were deployed in D.C. as of early November. President Donald Trump has extended the Guard's presence until 2029, and D.C. Attorney General Brian Schwalb's lawsuit argues the deployment is unlawful. A three-judge panel heard arguments in October, and WUSA9 reported it is unclear whether the court will rule only on the D.C. Guard or also on troops sent from other states."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bowser's executive order after last year's 30-day federal surge allows continued cooperation between D.C. and federal agencies. It leaves out ICE but covers other federal immigration agencies such as HSI. Mayor-elect Janeese Lewis George has said she will end MPD's cooperation with all federal immigration agencies under that order when she takes office in January, and WUSA9 reported that some question how relevant the council's bill will be once she does."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tuesday's vote is the first of two the council must take to make the rule permanent, and like other D.C. legislation the measure would still be subject to mayoral action and congressional review. Carroll told the council the department will keep working with federal partners for as long as the District participates in the Safe and Beautiful task force."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "WJLA (7News)",
+          "title": "DC Council to take first vote on permanent MPD body-cam rule involving feds' use of force",
+          "url": "https://wjla.com/news/local/dc-council-first-vote-permanent-mpd-body-camera-rule-involving-federal-use-of-force-worn-camtransparency-act-2026-national-guard-law-enforcement-jeffery-carroll-police-crime-recording-public-safety"
+        },
+        {
+          "label": "WUSA9",
+          "title": "DC council considers increasing scrutiny over federal agents and National Guard members",
+          "url": "https://www.wusa9.com/article/news/politics/dc-council-considers-increasing-scrutiny-over-federal-agents-and-national-guard-members-pinto/65-437402e6-7535-457e-9324-d40dfab5fac9"
+        },
+        {
+          "label": "City Cast DC",
+          "title": "D.C. Lawmakers Urge Newly Elected Democratic Governors to Withdraw National Guard",
+          "url": "https://dc.citycast.fm/dc-politics/pinto-dc-national-guard-withdrawal"
+        },
+        {
+          "label": "WUSA9",
+          "title": "DC Council approves emergency bill to release MPD body-camera footage in use of force cases involving federal agents",
+          "url": "https://www.wusa9.com/article/news/local/dc/dc-council-approves-emergency-bill-release-mpd-body-camera-footage-in-use-of-force-cases-involving-federal-agents/65-373ce31f-9e65-4568-89c2-7fe353c821ae"
+        },
+        {
+          "label": "The 51st",
+          "title": "Moves toward transparency for federal agents in D.C.",
+          "url": "https://51st.news/dc-police-oversight-foie-gras-disposable-wipes/"
+        }
+      ],
+      "relatedPosts": [
+        {
+          "id": 414,
+          "slug": "calgary-officers-charged-manslaughter-jon-wells-alberta-ends-mandatory-custody-inquiries",
+          "category": "pa",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/calgary-officers-charged-manslaughter-jon-wells-alberta-ends-mandatory-custody-inquiries.webp",
+          "date": "November 25, 2026",
+          "author": "Darnell Hutchins",
+          "title": "Three Calgary Officers Charged With Manslaughter in Jon Wells Death as Alberta Moves to End Mandatory Inquiries",
+          "excerpt": "Alberta's police watchdog has charged three Calgary constables with manslaughter in the 2024 death of Blood Tribe rodeo champion Jon Wells, on the same day the province tabled a bill that would end mandatory public inquiries into deaths in police and prison custody."
+        },
+        {
+          "id": 810,
+          "slug": "arlington-police-propose-30-day-bodycam-release-rule-after-fatal-shooting-2026",
+          "category": "pa",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/arlington-police-propose-30-day-bodycam-release-rule-after-fatal-shooting-2026.webp",
+          "date": "November 6, 2026",
+          "author": "Darnell Hutchins",
+          "title": "Arlington Police Propose 30-Day Bodycam Release Rule After Fatal 7-Eleven Shooting",
+          "excerpt": "Arlington County Police are seeking public feedback on a proposed 30-day deadline for releasing body-worn camera footage after critical incidents, a change prompted by months-long delays following a fatal May shooting inside a Columbia Pike 7-Eleven."
+        }
+      ]
+    },
+    {
       "id": 613,
       "slug": "cop31-climate-talks-collapse-without-deal-fossil-fuels-antalya-pact",
       "category": "eco",

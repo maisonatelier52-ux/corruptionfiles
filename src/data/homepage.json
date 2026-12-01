@@ -393,6 +393,21 @@
   },
   "healthcareNews": [
     {
+      "id": 812,
+      "slug": "dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force",
+      "image": "/dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force.webp",
+      "category": "pa",
+      "badges": [
+        {
+          "text": "Police Accountability",
+          "color": "bg-[#e91e63]"
+        }
+      ],
+      "title": "D.C. Council Takes Up Permanent Body-Camera Release Rule for Federal Agents' Use of Force",
+      "date": "December 1, 2026",
+      "author": "Darnell Hutchins"
+    },
+    {
       "id": 414,
       "slug": "calgary-officers-charged-manslaughter-jon-wells-alberta-ends-mandatory-custody-inquiries",
       "image": "/calgary-officers-charged-manslaughter-jon-wells-alberta-ends-mandatory-custody-inquiries.webp",
@@ -450,21 +465,6 @@
       ],
       "title": "ICE Officers to Get Body Cameras as Calls for Police Accountability Grow",
       "date": "August 9, 2026",
-      "author": "Darnell Hutchins"
-    },
-    {
-      "id": 404,
-      "slug": "seattle-police-chief-resigns-after-criticism-over-delayed-shooting-response",
-      "image": "/seattle-police-chief-resigns-after-criticism-over-delayed-shooting-response.webp",
-      "category": "pa",
-      "badges": [
-        {
-          "text": "Police Accountability",
-          "color": "bg-[#e91e63]"
-        }
-      ],
-      "title": "Seattle Police Chief Resigns After Criticism Over Delayed Shooting Response",
-      "date": "July 31, 2026",
       "author": "Darnell Hutchins"
     },
     {
