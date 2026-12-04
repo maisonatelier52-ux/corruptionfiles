@@ -1,6 +1,203 @@
 {
   "articles": [
     {
+      "id": 312,
+      "slug": "puerto-rico-names-luma-transition-committee-after-supreme-court-voids-grid-contract",
+      "category": "puerto-rico",
+      "categoryLabel": "Puerto Rico",
+      "categoryColor": "bg-[#2196f3]",
+      "metaTitle": "Puerto Rico Names LUMA Transition Committee After Ruling",
+      "metaDescription": "Puerto Rico named a grid transition committee days after the Supreme Court voided LUMA Energy’s contract extension, as LUMA seeks reconsideration.",
+      "metaKeywords": [
+        "LUMA Energy",
+        "Puerto Rico Supreme Court",
+        "Puerto Rico power grid",
+        "Jenniffer González Colón",
+        "Energy Transition Committee",
+        "Carlos Pesquera",
+        "PREPA",
+        "Financial Oversight and Management Board",
+        "Puerto Rico corruption"
+      ],
+      "heading": "Puerto Rico Names LUMA Transition Committee as Grid Contract Ruling Revives Judicial Pressure Allegations",
+      "excerpt": "Gov. Jenniffer González Colón has named a four-member committee to steer Puerto Rico’s power grid to a new private operator, just over a week after a 5-4 Supreme Court ruling voided LUMA Energy’s contract extension, while LUMA prepares to seek reconsideration and unproven claims of pressure on the justices remain denied.",
+      "date": "December 4, 2026",
+      "image": "/puerto-rico-names-luma-transition-committee-after-supreme-court-voids-grid-contract.webp",
+      "heroImage": "/puerto-rico-names-luma-transition-committee-after-supreme-court-voids-grid-contract.webp",
+      "alt": "Utility poles and power lines in Puerto Rico, where the Supreme Court has voided the contract extension of grid operator LUMA Energy and the government is preparing a transition to a new operator.",
+      "author": {
+        "name": "Carlos Medina Reyes",
+        "slug": "carlos-medina-reyes",
+        "avatar": "/carlos-medina-reyes.webp",
+        "bio": "Born in Ponce and raised between San Juan and New York, Carlos has spent the better part of a decade documenting what federal neglect and local corruption look like when they share the same zip code.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Puerto Rico Gov. Jenniffer González Colón on Thursday named a four-member Energy Transition Committee to help move the island’s power transmission and distribution grid to a new private operator, just over a week after the Supreme Court of Puerto Rico voided the 2022 letter that extended LUMA Energy’s contract. LUMA says it will ask the court to reconsider on Monday, December 7, the last day of its window, and is weighing further appeals, including in federal court. The 5-4 ruling has opened a fight over who will run the grid next, and it has revived public allegations that justices were pressured, claims the governor calls false and that no reporting reviewed by Corruption Files has substantiated."
+          },
+          {
+            "type": "heading",
+            "text": "What the Supreme Court Decided"
+          },
+          {
+            "type": "paragraph",
+            "text": "The court’s opinion, more than 200 pages long and made public on November 25, declared the extension letter void because it radically altered the original contractual relationship between the government and LUMA. Puerto Rican press reports on the opinion say the letter did not carry the votes of the two public-interest representatives on the board of the Public-Private Partnerships Authority. The court left the original operating agreement and the supplemental agreement in place and ruled that their transition provisions are binding and must be followed in full."
+          },
+          {
+            "type": "paragraph",
+            "text": "The judgment orders an orderly handover of up to one year, supervised by the San Juan Court of First Instance, and LUMA must keep operating the system until a successor takes over. The court did not say who that successor will be or how it will be chosen. The governor, who sued LUMA in December 2025 and made its removal a campaign promise, told reporters the grid will not return to the Puerto Rico Electric Power Authority, known as PREPA."
+          },
+          {
+            "type": "heading",
+            "text": "The Government’s Case Against LUMA"
+          },
+          {
+            "type": "paragraph",
+            "text": "According to the Associated Press, González has argued that the extension letter gave LUMA indefinite control and violated the law and the principles of sound public administration. When she filed suit, she said LUMA had nearly $11 billion in federal funds available to rebuild the grid but had recovered only about $550 million in reimbursements from the Federal Emergency Management Agency. LUMA, a consortium of Atco of Calgary and Quanta Services of Houston that took over the system in June 2021, said it disagrees with the ruling and is evaluating all legal alternatives. The AP also notes that Genera PR, the separate private company that runs the island’s power plants, has been blamed for ongoing outages."
+          },
+          {
+            "type": "heading",
+            "text": "Dissents and Concerns Over Continuity"
+          },
+          {
+            "type": "paragraph",
+            "text": "Two of the four dissenting justices issued sharp opinions. Justice Rafael Martínez Torres warned that the collateral consequences of ending the contract had to be weighed. Justice Ángel Colón Pérez wrote that the outcome reflected “an excessive eagerness to satisfy a capricious request from the leader currently in power,” which the AP described as an apparent reference to the governor. Justice Roberto Feliberti Cintrón, who voted with the majority, rejected claims that colleagues were pressured, saying the court does not yield to intimidation or smear campaigns."
+          },
+          {
+            "type": "paragraph",
+            "text": "The federal Financial Oversight and Management Board said its immediate concern is continuity of service and criticized the decision to end the contract without a clear plan or successor, warning of setbacks to maintenance, federal disaster-recovery funding and PREPA’s distressed finances. The board added that Puerto Rico law requires the grid to be run by private operators and that it will use its contract-review power under the federal PROMESA law. The Puerto Rico Association of Industries told the AP it feared the ruling could erode investor confidence. González answered that there will be “no chaos.”"
+          },
+          {
+            "type": "heading",
+            "text": "Allegations of Pressure on the Court"
+          },
+          {
+            "type": "paragraph",
+            "text": "The ruling followed a public dispute that began on November 10, when lawyer and commentator Eddie López said on TeleOnce’s program Nación that a source had told him the governor personally called Supreme Court justices to get them to change their votes. López said he was relaying what a source told him and was not accusing the justices of misconduct, and Metro Puerto Rico reported that the claims had not been independently corroborated. Other outlets described the alleged calls as including offers of benefits. None of the coverage reviewed presents evidence for the claim."
+          },
+          {
+            "type": "paragraph",
+            "text": "González called the allegations “totally false” and said any improper contact came from LUMA’s side, noting that former Supreme Court justices are part of the company’s legal team. LUMA chief executive Janisse Quiñones asked for an immediate, rigorous and transparent investigation while stressing that her concern was not directed at the justices. Chief Justice Maite Oronoz Rodríguez said no one, whatever their office, may interfere in a judicial decision. The reports reviewed describe no formal investigation, and no wrongdoing has been established."
+          },
+          {
+            "type": "heading",
+            "text": "The Transition Committee and LUMA’s Response"
+          },
+          {
+            "type": "paragraph",
+            "text": "In a televised address on Thursday, the governor named Carlos Pesquera, whom she had already designated special coordinator for drinking-water stability, together with Miguel Cordero and Héctor Rosario, both former PREPA executive directors, and Francisco López, a former PREPA planning director. She said the panel will provide technical advice for an orderly and transparent transition. El Nuevo Día reported that the process will begin once the judgment becomes final and the case returns to the San Juan court, starting with a formal request for proposals from companies that want to run the grid under Puerto Rico’s public-private partnership and electric-system transformation laws."
+          },
+          {
+            "type": "paragraph",
+            "text": "González called the ruling a victory for the people against LUMA’s abuses and suggested that those who had defended keeping the company for supposed economic interests had lost their advantage, without naming anyone. She said LUMA remains contractually bound to keep the system running, repair outages and hand over its information, technology and know-how until the handover is complete."
+          },
+          {
+            "type": "paragraph",
+            "text": "LUMA said it will file its reconsideration motion on Monday. Quiñones told El Nuevo Día the court allowed only 10 calendar days instead of the usual ten working days, and that the company has not ruled out going to the U.S. Supreme Court. Vice President José Pérez said LUMA will cooperate with a transition, that Quiñones has not been able to secure a meeting with the governor since early in the administration despite weekly requests, and that being rehired as operator would be possible but is a decision for the company’s owners. LUMA has also argued that cancelling its contract will not lower electricity costs."
+          },
+          {
+            "type": "heading",
+            "text": "What to Watch Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "The reconsideration filing is the next marker, because the court’s answer determines when the judgment becomes final and when the government can open its search for a successor. Still unresolved are who will bid, how the Oversight Board uses its review power over any new contract, and whether maintenance and federal recovery money keep flowing during the handover. LUMA disputes the court’s conclusion, the governor denies any improper contact with justices, and no finding of illegality against any official or company has been announced."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 307,
+          "slug": "puerto-rico-power-operator-countersues-government",
+          "category": "puerto-rico",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/puerto-rico-power-operator-countersues-government.webp",
+          "date": "June 24, 2026",
+          "author": "Carlos Medina Reyes",
+          "title": "Puerto Rico Power Operator Countersues Government Amid Growing Legal Dispute",
+          "excerpt": "A private company that oversees the transmission and distribution of power in Puerto Rico has countersued the U.S. territory's government, escalating a legal battle that threatens to deepen the island's energy crisis."
+        },
+        {
+          "id": 311,
+          "slug": "puerto-rico-family-secretary-suzanne-roig-resigns-amid-contract-corruption-probes",
+          "category": "puerto-rico",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/puerto-rico-family-secretary-suzanne-roig-resigns-amid-contract-corruption-probes.webp",
+          "date": "November 17, 2026",
+          "author": "Carlos Medina Reyes",
+          "title": "Puerto Rico Family Secretary Suzanne Roig Resigns Amid Contract Corruption Probes",
+          "excerpt": "Puerto Rico’s Family Secretary Suzanne Roig will resign on December 31 after months of Senate, Justice Department and federal inspector general scrutiny over contracts funded with federal money, allegations she denies."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Associated Press (via ABC News)",
+          "title": "Puerto Rico’s Supreme Court cancels a key power contract and many wonder what’s next",
+          "url": "https://abcnews.com/International/wireStory/puerto-ricos-supreme-court-cancels-key-power-contract-138448039"
+        },
+        {
+          "label": "Al Jazeera",
+          "title": "Puerto Rico’s Supreme Court cancels major power contract",
+          "url": "https://www.aljazeera.com/news/2026/11/26/puerto-ricos-supreme-court-cancels-major-power-contract"
+        },
+        {
+          "label": "Supreme Court of Puerto Rico",
+          "title": "Opinion and judgment on the LUMA Energy contract extension, 2026 TSPR 118 (in Spanish)",
+          "url": "https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf"
+        },
+        {
+          "label": "Financial Oversight and Management Board for Puerto Rico",
+          "title": "Statement: PR Supreme Court decision on LUMA",
+          "url": "https://oversightboard.pr.gov/fomb-statement-pr-supreme-court-decision-on-luma/"
+        },
+        {
+          "label": "El Nuevo Día",
+          "title": "Jenniffer González names transition committee after annulment of LUMA Energy contract (in Spanish)",
+          "url": "https://www.elnuevodia.com/noticias/gobierno/notas/jenniffer-gonzalez-nombra-comite-de-transicion-tras-anulacion-del-contrato-de-luma-energy/"
+        },
+        {
+          "label": "Primera Hora",
+          "title": "Governor details how the transition will work after LUMA’s exit (in Spanish)",
+          "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/gobernadora-detalla-como-sera-la-transicion-tras-la-salida-de-luma/"
+        },
+        {
+          "label": "NotiCel",
+          "title": "LUMA will seek reconsideration from the Supreme Court on Monday (in Spanish)",
+          "url": "https://noticel.com/en/ultima-hora/20261203/luma-solicitara-reconsideracion-al-supremo-el-lunes/"
+        },
+        {
+          "label": "Metro Puerto Rico",
+          "title": "LUMA will go to the Supreme Court to seek reconsideration of the cancellation (in Spanish)",
+          "url": "https://www.metro.pr/noticias/2026/12/03/luma-acudira-al-supremo-para-solicitar-reconsideracion-por-la-cancelacion/"
+        },
+        {
+          "label": "Metro Puerto Rico",
+          "title": "“Totally false”: Governor rejects allegations in the LUMA case (in Spanish)",
+          "url": "https://www.metro.pr/noticias/2026/11/11/totalmente-falsas-gobernadora-niega-alegaciones-en-el-caso-de-luma/"
+        },
+        {
+          "label": "Metro Puerto Rico",
+          "title": "Oronoz warns that no one can pressure the Supreme Court amid allegations in the LUMA case (in Spanish)",
+          "url": "https://www.metro.pr/noticias/2026/11/11/oronoz-advierte-que-nadie-puede-presionar-al-supremo-en-medio-de-alegaciones-sobre-el-caso-de-luma/"
+        },
+        {
+          "label": "NotiCel",
+          "title": "LUMA chief asks for investigation of allegations of interference with Supreme Court justices (in Spanish)",
+          "url": "https://noticel.com/en/ultima-hora/20261111/jefa-de-luma-pide-que-se-investiguen-alegaciones-sobre-intervencion-con-jueces-del-supremo/"
+        }
+      ]
+    },
+    {
       "id": 812,
       "slug": "dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force",
       "category": "pa",
