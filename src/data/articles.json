@@ -1,6 +1,203 @@
 {
   "articles": [
     {
+      "id": 813,
+      "slug": "flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse",
+      "category": "tech",
+      "categoryLabel": "Big Tech & Surveillance",
+      "categoryColor": "bg-[#00008b]",
+      "metaTitle": "Flock Safety Cuts 28% of Staff Amid License Plate Backlash",
+      "metaDescription": "Flock Safety is cutting 28% of its staff after contract losses and police misuse cases, as an Illinois sheriff suspends its license plate cameras.",
+      "metaKeywords": [
+        "Flock Safety layoffs",
+        "license plate readers",
+        "ALPR surveillance",
+        "Flock Safety backlash",
+        "police misuse Flock cameras",
+        "Saline County Flock suspension",
+        "Flock Aerodome drones",
+        "cities cancel Flock contracts"
+      ],
+      "heading": "Flock Safety Lays Off 28% of Staff as Backlash Over License Plate Surveillance and Police Misuse Grows",
+      "excerpt": "Flock Safety, the maker of the nationwide license plate reader network, is cutting about 28% of its workforce after a year of contract cancellations and police misuse cases, and an Illinois sheriff has now suspended its cameras after a deputy was indicted over alleged unauthorized searches.",
+      "date": "December 7, 2026",
+      "image": "/flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse.webp",
+      "heroImage": "/flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse.webp",
+      "alt": "A pole-mounted automated license plate reader camera beside a city road at dusk, with a faint grid of tracked vehicle plates fading into the sky, as Flock Safety cuts 28% of its staff amid the surveillance backlash.",
+      "author": {
+        "name": "Simone Varlette",
+        "slug": "simone-varlette",
+        "avatar": "/simone-varlette2.webp",
+        "bio": "Simone worked in network security for six years before she realized the bigger threat wasn't coming from outside corporate firewalls. She now writes about the companies that have built entire business models on the quiet collection of personal data.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Flock Safety, the company behind one of the largest automated license plate reader networks in the United States, is cutting about 28% of its workforce after what its own founders called the most challenging year the company has faced. The layoffs were announced on Wednesday, December 2, and they follow months of lost city contracts, a string of criminal cases against police officers accused of misusing the system, and a growing political backlash against the cameras."
+          },
+          {
+            "type": "paragraph",
+            "text": "The cuts came just as another Illinois law enforcement agency pulled the plug on its own Flock cameras. On Thursday, December 3, the Saline County Sheriff's Office announced it was suspending the system after a former deputy was indicted over alleged unauthorized searches, according to Capitol News Illinois."
+          },
+          {
+            "type": "heading",
+            "text": "The Layoffs"
+          },
+          {
+            "type": "paragraph",
+            "text": "The Record reported that about 390 employees are being let go, and Axios, which first reported the cuts with 404 Media, put the figure at more than 350. TechSpot reported that a notice filed under federal labor law lists 391 of the company's 1,409 employees as affected. The company's founders, Garrett Langley and Paige Todd, announced the decision in a memo that was also posted on Flock's website."
+          },
+          {
+            "type": "paragraph",
+            "text": "Departing staff will receive at least nine weeks of severance plus two weeks for each year of service, along with a COBRA health insurance stipend, according to The Record and CBS News Atlanta. TechSpot added that stock option exercise windows will be extended to two years after termination."
+          },
+          {
+            "type": "paragraph",
+            "text": "This is the company's second round of cuts in roughly two months. In October, Flock offered voluntary buyouts that reduced its headcount by about 18%, or some 270 employees, TechCrunch reported. TechSpot said the company had about 1,600 employees before that reduction. Investors valued Flock at $8.4 billion in April, a figure The Record said is expected to fall given the company's more recent troubles."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the memo, Langley and Todd said some of the challenges were industry-wide and some were specific to Flock, while insisting that the cameras deliver a real benefit to thousands of communities. According to The Record, the blog post also said the reductions would make Flock about the size of its competitors, which it noted have stayed profitable and kept growing with smaller workforces."
+          },
+          {
+            "type": "heading",
+            "text": "A Year of Backlash"
+          },
+          {
+            "type": "paragraph",
+            "text": "The Record traced the company's troubles to a series of overlapping pressures. Flock has been hit by dozens of scandals in which police officers allegedly used the system to stalk people they knew, organized citizen protests, critical national press coverage, and rebukes from law enforcement over alleged improper data sharing. The company had been losing customers slowly since reports in May 2025 that federal immigration agents were using its network, the outlet said, but the problems accelerated this summer."
+          },
+          {
+            "type": "paragraph",
+            "text": "In July, the Los Angeles Police Department paused its Flock contract over questions about whether the company could claim ownership of its data, and the city has since cut ties and signed with a rival, Axon, The Record reported. In September, officials in Florida and Texas sharply curtailed Flock use in their states after Florida Gov. Ron DeSantis criticized the network as an invasion of privacy. The nonprofit Secure Justice documented more than 90 cities and counties ending Flock contracts in August alone."
+          },
+          {
+            "type": "paragraph",
+            "text": "404 Media noted that the controversy dates to its earlier reporting that local police were running lookups in Flock on behalf of Immigration and Customs Enforcement, and that a Texas officer searched Flock cameras nationwide for a woman who had self-administered an abortion. The outlet described the cameras as logging the plate, color, make and other features of every passing vehicle, creating timestamped records of a car's movements that police typically search without a warrant."
+          },
+          {
+            "type": "paragraph",
+            "text": "CBS News Atlanta reported that the backlash has been strong in the company's home state, where the station has tracked more than 45 officers and officials who have been fired, resigned or come under investigation over alleged misuse of Flock cameras since July. Both parties' candidates criticized the company ahead of the November midterms, the station said. TechCrunch added that Flock is also facing a class action lawsuit in California alleging violations of state privacy law."
+          },
+          {
+            "type": "heading",
+            "text": "What Flock Says It Will Do Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "Flock said it will put more resources into preventing abuse of its license plate readers, with a new product designed to curb misuse due to launch within weeks, according to CBS News Atlanta and TechSpot. The company has previously introduced an audit tool intended to flag abnormal search behavior. The Record said the blog post described the cameras as the best crime-fighting tool built in decades while acknowledging the risk of abuse."
+          },
+          {
+            "type": "paragraph",
+            "text": "The company is also shifting its emphasis. Flock said drones are its fastest-growing product line and will operate its drone business, Aerodome, as an independent brand with its own engineering team. It also plans to introduce a suite of products aimed at helping municipalities create safety beyond solving crime. TechSpot reported that Langley has said he supports state regulation and has argued that part of the backlash comes from misunderstandings about how the technology works."
+          },
+          {
+            "type": "heading",
+            "text": "Illinois Sheriff Suspends Its Cameras"
+          },
+          {
+            "type": "paragraph",
+            "text": "The same week, the Saline County Sheriff's Office in southern Illinois said it was suspending its Flock license plate readers while it reviews policies and conducts additional audits and safeguards. The announcement came three days after State's Attorney Walden Morris filed a 44-count indictment against Trevor L. Jolly, 38, of Harrisburg, charging him with official misconduct and computer tampering for alleged misuse of Flock while he was a sheriff's deputy, ABC7 Chicago reported in a story produced with Capitol News Illinois."
+          },
+          {
+            "type": "paragraph",
+            "text": "The charging documents allege that Jolly accessed the system beyond the authority granted to him 11 times between January and February 2026, repeatedly looking up the same license plate, at one point as many as four times in a single day. Prosecutors allege he did so with the intent to obtain a personal advantage. Jolly was issued a summons rather than taken into custody and is due to make his first court appearance on December 15. He could not be reached for comment, and the allegations have not been tested in court."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Illinois State Police, which is handling the criminal investigation, said the sheriff's office requested the probe on October 19 after an internal audit. The report noted that similar cases have been rising across Illinois this year, with officers in several jurisdictions charged over alleged misuse of Flock and the state's LEADS database. A November Pew Research Center analysis counted more than 5,300 Flock readers in Illinois, about 42 for every 100,000 residents."
+          },
+          {
+            "type": "heading",
+            "text": "Why It Matters"
+          },
+          {
+            "type": "paragraph",
+            "text": "Flock told The Washington Post in August that it operates more than 120,000 cameras in about 6,000 communities, and Engadget reported that the cameras were scanning plates more than 20 billion times a month at that point. Supporters, including many police agencies, say the technology helps solve crimes and find missing people. Critics, including civil liberties groups, say a searchable national database of vehicle movements amounts to warrantless mass surveillance that is easy for insiders to abuse."
+          },
+          {
+            "type": "paragraph",
+            "text": "The layoffs do not remove a single camera from the road. Many cities that drop Flock simply move to another vendor, and the underlying technology remains widely used by law enforcement. What the cuts show is that the company that made automated license plate reading a fixture of American policing is now under financial pressure from the controversy. The next tests are Flock's promised anti-misuse tools, the criminal cases moving through the courts, and whether more local governments decide the benefits are worth the risk."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 98,
+          "slug": "uk-tribunal-forces-government-to-confirm-secret-order-targeting-apple-encrypted-data",
+          "category": "tech",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/uk-tribunal-forces-government-to-confirm-secret-order-targeting-apple-encrypted-data.webp",
+          "date": "November 20, 2026",
+          "author": "Simone Varlette",
+          "title": "UK Tribunal Forces Government to Confirm Secret Order Targeting Apple's Encrypted Data",
+          "excerpt": "A UK tribunal has rejected the Home Office's claim that confirming its secret order to Apple would harm national security, ending nearly two years of official silence over demands for access to encrypted iCloud data."
+        },
+        {
+          "id": 94,
+          "slug": "london-police-expand-facial-recognition-public-streets",
+          "category": "tech",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/london-police-expand-facial-recognition-public-streets.webp",
+          "date": "May 27, 2026",
+          "author": "Simone Varlette",
+          "title": "London Police Expand Facial Recognition Across Public Streets",
+          "excerpt": "The Metropolitan Police are deploying live facial recognition cameras across every London borough following a High Court ruling last month clearing the technology's use — triggering a fierce civil liberties debate after the system was used at a protest for the first time and the government announced plans for a nationwide rollout."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Record",
+          "title": "Flock announces major staff reduction amid ongoing backlash",
+          "url": "https://therecord.media/flock-safety-cameras-layoffs"
+        },
+        {
+          "label": "404 Media",
+          "title": "Flock to Layoff More Than a Quarter of Staff After the Company's 'Most Challenging' Year Yet",
+          "url": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/"
+        },
+        {
+          "label": "Axios",
+          "title": "Exclusive: Flock is laying off 28% of its staff",
+          "url": "https://axios.com/2026/12/02/flock-safety-layoffs"
+        },
+        {
+          "label": "CBS News Atlanta",
+          "title": "Flock Safety laying off more than a quarter of staff amid growing backlash to license plate readers",
+          "url": "https://www.cbsnews.com/atlanta/news/flock-safety-staff-layoffs-atlanta-license-plate-reader-backlash/"
+        },
+        {
+          "label": "TechSpot",
+          "title": "Flock is cutting over a quarter of its workforce after a year of controversy",
+          "url": "https://techspot.com/news/114805-flock-cutting-more-than-quarter-workforce-after-year.html"
+        },
+        {
+          "label": "Engadget",
+          "title": "Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras",
+          "url": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/"
+        },
+        {
+          "label": "TechCrunch",
+          "title": "Flock to lay off 28% of its staff",
+          "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
+        },
+        {
+          "label": "ABC7 Chicago (Capitol News Illinois)",
+          "title": "Illinois sheriff's office suspends use of Flock system after deputy charged with alleged misuse",
+          "url": "https://abc7chicago.com/post/saline-county-illinois-sheriffs-office-suspends-use-flock-camera-system-deputy-trevor-jolly-charged-alleged-misuse/20115989/"
+        }
+      ]
+    },
+    {
       "id": 312,
       "slug": "puerto-rico-names-luma-transition-committee-after-supreme-court-voids-grid-contract",
       "category": "puerto-rico",

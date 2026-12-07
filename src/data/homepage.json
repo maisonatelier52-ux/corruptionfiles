@@ -650,6 +650,22 @@
     },
     "sidebar": [
       {
+        "id": 813,
+        "slug": "flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse",
+        "categories": [
+          {
+            "label": "Big Tech & Surveillance",
+            "color": "bg-[#00008b]"
+          }
+        ],
+        "category": "tech",
+        "author": "Simone Varlette",
+        "date": "December 7, 2026",
+        "title": "Flock Safety Lays Off 28% of Staff as Backlash Over License Plate Surveillance and Police Misuse Grows",
+        "description": "Flock Safety, the maker of the nationwide license plate reader network, is cutting about 28% of its workforce after a year of contract cancellations and police misuse cases, and an Illinois sheriff has now suspended its cameras after a deputy was indicted over alleged unauthorized searches.",
+        "image": "/flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse.webp"
+      },
+      {
         "id": 98,
         "slug": "uk-tribunal-forces-government-to-confirm-secret-order-targeting-apple-encrypted-data",
         "categories": [
@@ -664,21 +680,6 @@
         "title": "UK Tribunal Forces Government to Confirm Secret Order Targeting Apple's Encrypted Data",
         "description": "A UK tribunal has rejected the Home Office's claim that confirming its secret order to Apple would harm national security, ending nearly two years of official silence over demands for access to encrypted iCloud data.",
         "image": "/uk-tribunal-forces-government-to-confirm-secret-order-targeting-apple-encrypted-data.webp"
-      },
-      {
-        "id": 92,
-        "slug": "huawei-trial-reopens-us-security-debate-technology-surveillance",
-        "category": "tech",
-        "image": "/huawei-trial-reopens-us-security-debate-technology-surveillance.webp",
-        "categories": [
-          {
-            "label": "Big Tech & Surveillance",
-            "color": "bg-[#00008b]"
-          }
-        ],
-        "date": "September 10, 2026",
-        "author": "Simone Varlette",
-        "title": "Huawei Trial Reopens U.S. Security Debate Over Technology and Surveillance"
       },
       {
         "id": 91,
@@ -713,34 +714,20 @@
         "description": "The UK has introduced stricter oversight rules for major cloud providers including Amazon, Microsoft, Google and Oracle as regulators address growing concerns over digital infrastructure risks and dependency on Big Tech."
       },
       {
-        "id": 93,
-        "slug": "privacy-backtrack-instagram-scraps-encrypted-dm-feature-under-fire",
+        "id": 96,
+        "slug": "supreme-court-geofence-warrants-privacy-ruling",
         "category": "tech",
-        "image": "/privacy-backtrack-instagram-scraps-encrypted-dm-feature-under-fire.webp",
+        "image": "/supreme-court-geofence-warrants-privacy-ruling.webp",
         "categories": [
           {
             "label": "Big Tech & Surveillance",
             "color": "bg-[#00008b]"
           }
         ],
-        "date": "May 12, 2026",
+        "date": "June 29, 2026",
         "author": "Simone Varlette",
-        "title": "Privacy Backtrack: Instagram Scraps Encrypted DM Feature Under Fire"
-      },
-      {
-        "id": 94,
-        "slug": "london-police-expand-facial-recognition-public-streets",
-        "category": "tech",
-        "image": "/london-police-expand-facial-recognition-public-streets.webp",
-        "categories": [
-          {
-            "label": "Big Tech & Surveillance",
-            "color": "bg-[#00008b]"
-          }
-        ],
-        "date": "May 27, 2026",
-        "author": "Simone Varlette",
-        "title": "London Police Expand Facial Recognition Across Public Streets"
+        "title": "US Supreme Court Tightens Rules on Police Use of Smartphone Location Data in Major Privacy Ruling",
+        "description": "The U.S. Supreme Court ruled that police must meet stronger constitutional standards before using geofence warrants to obtain smartphone location data, marking a major victory for digital privacy."
       },
       {
         "id": 95,
@@ -759,20 +746,34 @@
         "description": "A new report says U.S. immigration agencies awarded more than $513 million in surveillance technology contracts in 2026, including AI-powered border systems, facial recognition, drones, and data analytics, raising fresh privacy concerns."
       },
       {
-        "id": 96,
-        "slug": "supreme-court-geofence-warrants-privacy-ruling",
+        "id": 94,
+        "slug": "london-police-expand-facial-recognition-public-streets",
         "category": "tech",
-        "image": "/supreme-court-geofence-warrants-privacy-ruling.webp",
+        "image": "/london-police-expand-facial-recognition-public-streets.webp",
         "categories": [
           {
             "label": "Big Tech & Surveillance",
             "color": "bg-[#00008b]"
           }
         ],
-        "date": "June 29, 2026",
+        "date": "May 27, 2026",
         "author": "Simone Varlette",
-        "title": "US Supreme Court Tightens Rules on Police Use of Smartphone Location Data in Major Privacy Ruling",
-        "description": "The U.S. Supreme Court ruled that police must meet stronger constitutional standards before using geofence warrants to obtain smartphone location data, marking a major victory for digital privacy."
+        "title": "London Police Expand Facial Recognition Across Public Streets"
+      },
+      {
+        "id": 93,
+        "slug": "privacy-backtrack-instagram-scraps-encrypted-dm-feature-under-fire",
+        "category": "tech",
+        "image": "/privacy-backtrack-instagram-scraps-encrypted-dm-feature-under-fire.webp",
+        "categories": [
+          {
+            "label": "Big Tech & Surveillance",
+            "color": "bg-[#00008b]"
+          }
+        ],
+        "date": "May 12, 2026",
+        "author": "Simone Varlette",
+        "title": "Privacy Backtrack: Instagram Scraps Encrypted DM Feature Under Fire"
       }
     ]
   },
