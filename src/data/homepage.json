@@ -779,6 +779,23 @@
   },
   "newsCards": [
     {
+      "id": 17,
+      "slug": "31-indicted-730-million-aca-obamacare-enrollment-fraud-scheme",
+      "category": "medical-fraud",
+      "categoryLabel": "Medical Fraud",
+      "date": "December 7, 2026",
+      "title": "31 Indicted in Alleged $730 Million ACA Fraud Built on Phantom Enrollees and Fake Brokers",
+      "author": "Ruth Anselmi",
+      "excerpt": "Federal prosecutors allege that 31 foreign nationals used other people's identities to obtain Missouri broker licenses, then enrolled at least 536,000 fictitious people in subsidized Affordable Care Act plans, drawing about $730 million in premium payments from the U.S. Treasury.",
+      "image": "/31-indicted-730-million-aca-obamacare-enrollment-fraud-scheme.webp",
+      "tags": [
+        {
+          "label": "Medical Fraud",
+          "color": "bg-[#e91e63]"
+        }
+      ]
+    },
+    {
       "id": 16,
       "slug": "minnesota-couple-convicted-15-million-medicare-medicaid-neurofeedback-fraud",
       "category": "medical-fraud",
@@ -847,15 +864,32 @@
       ]
     },
     {
-      "id": 5,
-      "slug": "fda-warning-letters-telehealth-weight-loss-drugs",
+      "id": 9,
+      "slug": "icon-clinical-trials-faces-fraud-lawsuit-over-alleged-investor-misleading-claims",
       "category": "medical-fraud",
       "categoryLabel": "Medical Fraud",
-      "date": "June 17, 2026",
-      "title": "FDA Warns Telehealth Firms Over Misleading Weight-Loss Drug Claims",
+      "date": "July 19, 2026",
+      "title": "Icon Clinical Trials Faces Fraud Lawsuit Over Alleged Investor Misleading Claims",
       "author": "Ruth Anselmi",
-      "excerpt": "The FDA has issued warning letters to 25 telehealth companies accused of making false and misleading claims about compounded versions of popular weight-loss and diabetes medications.",
-      "image": "/fda-warning-letters-telehealth-weight-loss-drugs.webp",
+      "excerpt": "U.S. investors have filed a lawsuit against clinical trials company Icon, alleging financial misreporting, inflated revenue claims, and misleading disclosures linked to pharmaceutical trial operations.",
+      "image": "/icon-clinical-trials-faces-fraud-lawsuit-over-alleged-investor-misleading-claims.webp",
+      "tags": [
+        {
+          "label": "Medical Fraud",
+          "color": "bg-[#e91e63]"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "fbi-captures-herbert-leon-kimble-1-2-billion-medicare-fraud",
+      "category": "medical-fraud",
+      "categoryLabel": "Medical Fraud",
+      "date": "June 21, 2026",
+      "title": "FBI Captures Fugitive Linked to $1.2 Billion Medicare Fraud Scheme",
+      "author": "Ruth Anselmi",
+      "excerpt": "Federal authorities arrested Herbert Leon Kimble in the Philippines for allegedly masterminding a $1.2 billion Medicare fraud operation involving unnecessary orthopedic braces.",
+      "image": "/fbi-captures-herbert-leon-kimble-1-2-billion-medicare-fraud.webp",
       "tags": [
         {
           "label": "Medical Fraud",
@@ -898,32 +932,15 @@
       ]
     },
     {
-      "id": 8,
-      "slug": "fbi-captures-herbert-leon-kimble-1-2-billion-medicare-fraud",
+      "id": 5,
+      "slug": "fda-warning-letters-telehealth-weight-loss-drugs",
       "category": "medical-fraud",
       "categoryLabel": "Medical Fraud",
-      "date": "June 21, 2026",
-      "title": "FBI Captures Fugitive Linked to $1.2 Billion Medicare Fraud Scheme",
+      "date": "June 17, 2026",
+      "title": "FDA Warns Telehealth Firms Over Misleading Weight-Loss Drug Claims",
       "author": "Ruth Anselmi",
-      "excerpt": "Federal authorities arrested Herbert Leon Kimble in the Philippines for allegedly masterminding a $1.2 billion Medicare fraud operation involving unnecessary orthopedic braces.",
-      "image": "/fbi-captures-herbert-leon-kimble-1-2-billion-medicare-fraud.webp",
-      "tags": [
-        {
-          "label": "Medical Fraud",
-          "color": "bg-[#e91e63]"
-        }
-      ]
-    },
-    {
-      "id": 9,
-      "slug": "icon-clinical-trials-faces-fraud-lawsuit-over-alleged-investor-misleading-claims",
-      "category": "medical-fraud",
-      "categoryLabel": "Medical Fraud",
-      "date": "July 19, 2026",
-      "title": "Icon Clinical Trials Faces Fraud Lawsuit Over Alleged Investor Misleading Claims",
-      "author": "Ruth Anselmi",
-      "excerpt": "U.S. investors have filed a lawsuit against clinical trials company Icon, alleging financial misreporting, inflated revenue claims, and misleading disclosures linked to pharmaceutical trial operations.",
-      "image": "/icon-clinical-trials-faces-fraud-lawsuit-over-alleged-investor-misleading-claims.webp",
+      "excerpt": "The FDA has issued warning letters to 25 telehealth companies accused of making false and misleading claims about compounded versions of popular weight-loss and diabetes medications.",
+      "image": "/fda-warning-letters-telehealth-weight-loss-drugs.webp",
       "tags": [
         {
           "label": "Medical Fraud",

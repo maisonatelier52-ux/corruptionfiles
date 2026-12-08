@@ -1,0 +1,234 @@
+/* Equal side columns keep the masthead centered independently of its controls. */
+.masthead {
+  display: grid;
+  grid-template-columns: minmax(42px, 1fr) auto minmax(42px, 1fr);
+  align-items: center;
+  gap: 8px;
+  padding: 20px 12px;
+  overflow: visible;
+}
+
+.leftSlot {
+  display: flex;
+  justify-content: flex-start;
+  min-width: 0;
+}
+
+.menuButton,
+.searchTrigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.logo {
+  display: block;
+  justify-self: center;
+  white-space: nowrap;
+  text-align: center;
+  font-size: clamp(1.375rem, 7.1vw, 2.25rem);
+  line-height: 1.15;
+}
+
+.rightSlot {
+  /* The form is anchored to this column, never to the entire masthead. */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  min-width: 0;
+  height: 42px;
+}
+
+.socialLinks {
+  display: none;
+  flex: 0 0 auto;
+}
+
+.searchControl {
+  /* The trigger reserves the same space whether search is open or closed. */
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+}
+
+.searchTrigger {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  color: #111827;
+  transition: background-color 150ms, border-color 150ms, color 150ms;
+}
+
+.searchTrigger:hover,
+.searchControl[data-open="true"] .searchTrigger {
+  border-color: #111827;
+  background: #111827;
+  color: #fff;
+}
+
+.searchPanel {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  top: calc(100% + 10px);
+  width: min(22rem, calc(100vw - 24px));
+  color: #111827;
+}
+
+.searchForm {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgb(15 23 42 / 8%);
+  transition: border-color 150ms, box-shadow 150ms;
+}
+
+.searchForm:focus-within {
+  border-color: #64748b;
+  box-shadow: 0 0 0 2px rgb(100 116 139 / 13%), 0 4px 16px rgb(15 23 42 / 8%);
+}
+
+.searchGlyph {
+  flex: 0 0 auto;
+  color: #64748b;
+}
+
+.searchInput {
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  /* 16px prevents automatic focus zoom in iOS Safari. */
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #111827;
+}
+
+.searchInput::placeholder {
+  color: #6b7280;
+  opacity: 1;
+}
+
+.searchClose {
+  display: none; /* On smaller screens the trigger itself becomes the close button. */
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.searchClose:hover {
+  background: #f1f5f9;
+  color: #111827;
+}
+
+.searchResults {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 100%;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  text-align: left;
+  box-shadow: 0 12px 32px rgb(15 23 42 / 15%);
+}
+
+.resultList {
+  max-height: min(48vh, 28rem);
+  max-height: min(48dvh, 28rem);
+}
+
+@media (min-width: 640px) {
+  .socialLinks {
+    display: block;
+  }
+}
+
+@media (min-width: 768px) {
+  .masthead {
+    gap: 16px;
+    padding: 32px 16px;
+  }
+
+  .menuButton {
+    display: none;
+  }
+
+  .logo {
+    font-size: clamp(2.75rem, 6vw, 4.5rem);
+    line-height: 1;
+  }
+
+  .searchPanel {
+    width: min(22rem, calc(100vw - 32px));
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Replace the icon in place, expanding left only within the right column. */
+  .searchPanel {
+    top: 0;
+    width: min(100%, 19rem);
+  }
+
+  .searchForm {
+    height: 42px;
+    gap: 8px;
+    padding: 0 7px 0 12px;
+    background: #f8fafc;
+    box-shadow: none;
+  }
+
+  .searchInput {
+    font-size: 14px;
+  }
+
+  .searchClose {
+    display: flex;
+  }
+
+  .searchControl[data-open="true"] .searchTrigger,
+  .rightSlot[data-search-open="true"] .socialLinks {
+    visibility: hidden;
+  }
+
+  /* Results may be wider than the input, but remain aligned to its right edge. */
+  .searchResults {
+    width: min(26rem, calc(100vw - 32px));
+  }
+
+  .resultList {
+    max-height: min(60vh, 28rem);
+    max-height: min(60dvh, 28rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .searchTrigger,
+  .searchForm {
+    transition: none;
+  }
+}

@@ -6,6 +6,8 @@ import Image from 'next/image';
 import {
   Instagram, ChevronLeft, ChevronRight, Menu, X, ChevronRight as ArrowRight
 } from 'lucide-react';
+import HeaderSearch from './HeaderSearch';
+import styles from './Header.module.css';
 
 // Shared Icon Helper
 const SocialIcon = ({ platform }) => {
@@ -54,6 +56,7 @@ const NAV_LINKS = [
 
 const Header = ({ latestArticles = [], navLinks = NAV_LINKS }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [dateInfo, setDateInfo]     = useState({ display: "", iso: "" });
   const [tickerIndex, setTickerIndex] = useState(0);
   const [visible, setVisible]       = useState(true);
@@ -167,17 +170,19 @@ const Header = ({ latestArticles = [], navLinks = NAV_LINKS }) => {
       </div>
 
       {/* ── 2. MAIN LOGO AREA ────────────────────────────────────── */}
-      <div className="w-full bg-white relative z-20">
-        <div className="max-w-7xl mx-auto px-4 py-6 md:py-8 flex justify-between items-center">
+      {/* Raised above the navigation while searching, so the suggestions are not covered. */}
+      <div className={`w-full bg-white relative ${isSearchOpen ? "z-[105]" : "z-20"}`}>
+        <div className={`max-w-7xl mx-auto ${styles.masthead}`}>
 
           {/* Mobile hamburger */}
-          <div className="md:hidden">
+          <div className={styles.leftSlot}>
             <button
+              type="button"
               onClick={toggleMenu}
               aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-nav"
-              className="p-2 border border-gray-300 text-black"
+              className={`${styles.menuButton} border border-gray-300 text-black transition-colors hover:border-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1565c0]`}
             >
               {isMenuOpen
                 ? <X size={24} aria-hidden="true" />
@@ -186,37 +191,37 @@ const Header = ({ latestArticles = [], navLinks = NAV_LINKS }) => {
             </button>
           </div>
 
-          {/* Spacer (desktop only) */}
-          <div className="hidden md:block w-[160px]" aria-hidden="true" />
-
           {/* Logo */}
           <Link
             href="/"
             aria-label="Corruption Files — home"
-            className="text-4xl md:text-7xl font-normal text-black hover:opacity-90 transition-opacity"
+            className={`${styles.logo} font-normal text-black hover:opacity-90 transition-opacity`}
             style={{ fontFamily: 'var(--font-corruptionfiles)' }}
           >
             Corruption Files
           </Link>
 
-          {/* Social links */}
-          <nav aria-label="Social media links">
-            <ul className="hidden sm:flex gap-4 items-center list-none m-0 p-0">
-              {SOCIAL_LINKS.filter(({ href }) => /^https?:\/\//i.test(href)).map((site) => (
-                <li key={site.id}>
-                  <a
-                    href={site.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={site.label}
-                    className="group text-gray-700 transition-colors duration-200 hover:text-blue-600"
-                  >
-                    <SocialIcon platform={site.id} />
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          {/* Social links and search */}
+          <div className={styles.rightSlot} data-search-open={isSearchOpen}>
+            <nav aria-label="Social media links" className={styles.socialLinks}>
+              <ul className="flex gap-3 items-center list-none m-0 p-0">
+                {SOCIAL_LINKS.filter(({ href }) => /^https?:\/\//i.test(href)).map((site) => (
+                  <li key={site.id}>
+                    <a
+                      href={site.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={site.label}
+                      className="group text-gray-700 transition-colors duration-200 hover:text-blue-600"
+                    >
+                      <SocialIcon platform={site.id} />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <HeaderSearch open={isSearchOpen} onOpenChange={setIsSearchOpen} />
+          </div>
 
         </div>
       </div>

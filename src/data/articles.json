@@ -1,6 +1,166 @@
 {
   "articles": [
     {
+      "id": 17,
+      "slug": "31-indicted-730-million-aca-obamacare-enrollment-fraud-scheme",
+      "category": "medical-fraud",
+      "categoryLabel": "Medical Fraud",
+      "categoryColor": "bg-[#e91e63]",
+      "metaTitle": "31 Indicted in $730 Million ACA Enrollment Fraud Scheme",
+      "metaDescription": "Prosecutors allege 31 foreign nationals enrolled 536,000 mostly fictitious people in ACA plans, drawing $730 million in federal premium payments.",
+      "metaKeywords": [
+        "ACA enrollment fraud",
+        "Obamacare fraud",
+        "health insurance broker fraud",
+        "phantom enrollees",
+        "Western District of Missouri indictment",
+        "Health Insurance Marketplace",
+        "identity theft",
+        "HHS-OIG"
+      ],
+      "heading": "31 Indicted in Alleged $730 Million ACA Fraud Built on Phantom Enrollees and Fake Brokers",
+      "excerpt": "Federal prosecutors allege that 31 foreign nationals used other people's identities to obtain Missouri broker licenses, then enrolled at least 536,000 fictitious people in subsidized Affordable Care Act plans, drawing about $730 million in premium payments from the U.S. Treasury.",
+      "date": "December 7, 2026",
+      "image": "/31-indicted-730-million-aca-obamacare-enrollment-fraud-scheme.webp",
+      "heroImage": "/31-indicted-730-million-aca-obamacare-enrollment-fraud-scheme.webp",
+      "alt": "Health insurance application forms and blank ID cards spread across a desk with a laptop, a broker license folder and a judge's gavel, illustrating an alleged $730 million Affordable Care Act enrollment fraud.",
+      "author": {
+        "name": "Ruth Anselmi",
+        "slug": "ruth-anselmi",
+        "avatar": "/ruth-anselmi.webp",
+        "bio": "Ruth trained as a pharmacist and then spent a decade watching the gap between clinical trial data and real-world outcomes grow wider every year. She now covers healthcare fraud and pharmaceutical litigation, tracking billions in taxpayer dollars lost to waste and abuse.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Federal prosecutors have charged 31 foreign nationals with taking part in a scheme to enroll people who largely did not exist in government-subsidized health insurance. The 92-count indictment, announced at the White House on December 7, alleges that the U.S. Treasury paid about $730 million in premiums on the strength of those enrollments."
+          },
+          {
+            "type": "paragraph",
+            "text": "A federal grand jury in Kansas City, Missouri, returned the indictment on November 19, and it was unsealed after a law enforcement operation spanning four states and seven federal districts. The charges are conspiracy to commit wire fraud, wire fraud, conspiracy to commit aggravated identity theft and aggravated identity theft. They are allegations only, and every defendant is presumed innocent unless proven guilty."
+          },
+          {
+            "type": "heading",
+            "text": "How the Alleged Scheme Worked"
+          },
+          {
+            "type": "paragraph",
+            "text": "According to the indictment, the defendants and their co-conspirators used identities belonging to other people to obtain 333 health insurance broker licenses from the State of Missouri. The Associated Press reported that some of them are accused of disguising themselves while taking the licensing exam, and Vice President JD Vance said the scheme involved men wearing wigs, makeup and dresses."
+          },
+          {
+            "type": "paragraph",
+            "text": "With those licenses, prosecutors say, the group enrolled at least 536,000 people, most of them fictitious, into roughly 144,800 policies sold through the Health Insurance Marketplace created by the Affordable Care Act (ACA). Although the licenses came from Missouri, the AP reported that policies were allegedly sold across the country."
+          },
+          {
+            "type": "heading",
+            "text": "Following the Commissions"
+          },
+          {
+            "type": "paragraph",
+            "text": "The alleged prize was the broker commission. Insurers pay the originating broker a monthly fee for each person enrolled, and the indictment says the federal government fully subsidized the premiums in most, if not all, of these cases. A policy for a person who did not exist could therefore keep generating money without an enrollee ever receiving a premium bill."
+          },
+          {
+            "type": "paragraph",
+            "text": "Prosecutors say the defendants collected at least $9 million in commissions from multiple insurance companies. The far larger sum, about $730 million, went out from the Treasury as premium payments. Had the policies run for their full terms, the government says it would have paid about $1.69 billion."
+          },
+          {
+            "type": "heading",
+            "text": "Racehorses, Real Estate and Crypto"
+          },
+          {
+            "type": "paragraph",
+            "text": "The indictment alleges that commission money bought houses, vehicles, a horse farm and thoroughbred racehorses. Prosecutors are seeking forfeiture of two cryptocurrency wallets, 49 bank accounts, six vehicles, five properties and seven thoroughbred horses. Vance said the spending also included Ferrari sports cars."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vance said the government will try to recover as much as it can, while cautioning that money already spent is difficult to claw back. He also argued that the scheme was not sophisticated and pointed to weak controls over federal benefit programs."
+          },
+          {
+            "type": "heading",
+            "text": "Who Has Been Charged"
+          },
+          {
+            "type": "paragraph",
+            "text": "Thirty of the defendants are Venezuelan nationals and one is Colombian. Attorney General Todd Blanche said 16 have been arrested and the rest are being sought, including some who have left the United States. The Justice Department says immigration records indicate that most either overstayed visitor visas or entered the country without inspection."
+          },
+          {
+            "type": "paragraph",
+            "text": "The FBI and the Department of Health and Human Services Office of Inspector General (HHS-OIG) investigated the case, with help from agencies including the U.S. Postal Inspection Service, Immigration and Customs Enforcement, the Missouri Department of Commerce and Insurance, and testing company Pearson VUE. The FBI said its team completed the investigation in 15 months after the fraud was first identified."
+          },
+          {
+            "type": "heading",
+            "text": "Officials Point to Marketplace Safeguards"
+          },
+          {
+            "type": "paragraph",
+            "text": "HHS Inspector General T. March Bell said the marketplace exists to help eligible people obtain affordable coverage, not to enrich fraudsters. Mehmet Oz, administrator of the Centers for Medicare & Medicaid Services (CMS), said the agency would keep working with law enforcement and strengthen safeguards intended to stop fraudulent payments before the money is sent."
+          },
+          {
+            "type": "paragraph",
+            "text": "The case lands amid a wider anti-fraud drive led by Vance. The AP reported that since his task force began, the administration has removed 760,000 people from ACA enrollment and delayed more than $1 billion in Medicaid payments to Minnesota and California over what it called suspected fraud and noncompliance."
+          },
+          {
+            "type": "heading",
+            "text": "What Happens Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "The defendants who have been arrested face proceedings in federal court, with the case brought in the Western District of Missouri, while authorities continue to search for the others. Any evidence supporting the charges will have to be presented to a federal jury, which alone decides guilt or innocence."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 16,
+          "slug": "minnesota-couple-convicted-15-million-medicare-medicaid-neurofeedback-fraud",
+          "category": "medical-fraud",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/minnesota-couple-convicted-15-million-medicare-medicaid-neurofeedback-fraud.webp",
+          "date": "November 24, 2026",
+          "author": "Ruth Anselmi",
+          "title": "Federal Jury Convicts Minnesota Couple in $15 Million Medicare and Medicaid Fraud Scheme",
+          "excerpt": "A federal jury has found Gabriel Luthor and Elizabeth Brown guilty on all seven counts after prosecutors showed their neurofeedback company billed Medicare, Medicaid and private insurers for services that mostly never happened, including claims for more than 24 hours of care on 586 separate days."
+        },
+        {
+          "id": 15,
+          "slug": "mississippi-businessman-sentenced-10-years-19-million-medicare-brace-fraud",
+          "category": "medical-fraud",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/mississippi-businessman-sentenced-10-years-19-million-medicare-brace-fraud.webp",
+          "date": "November 19, 2026",
+          "author": "Ruth Anselmi",
+          "title": "Mississippi Businessman Sentenced to 10 Years in Prison for $19 Million Medicare Brace Fraud",
+          "excerpt": "Willie De Gibbs, who owned or controlled seven medical equipment companies, was sentenced to 10 years after paying kickbacks for fraudulent doctors' orders and billing Medicare more than $19 million for orthotic braces patients did not need."
+        }
+      ],
+      "sources": [
+        {
+          "label": "U.S. Attorney's Office, Western District of Missouri",
+          "title": "31 Foreign Nationals Indicted in $730 Million ACA Enrollment Fraud Scheme",
+          "url": "https://www.justice.gov/usao-wdmo/pr/31-foreign-nationals-indicted-730-million-aca-enrollment-fraud-scheme"
+        },
+        {
+          "label": "Associated Press (via KSHB 41)",
+          "title": "ACA fraud scheme helped some foreign nationals buy Ferraris and racehorses, Vance says",
+          "url": "https://www.kshb.com/news/local-news/aca-fraud-scheme-helped-some-foreign-nationals-buy-ferraris-and-racehorses-vance-says"
+        },
+        {
+          "label": "Deseret News",
+          "title": "DOJ busts 31 foreign nationals for alleged ACA enrollment fraud",
+          "url": "https://www.deseret.com/politics/2026/12/07/doj-arrests-foreign-nationals-suspicion-healthcare-fraud-aca/"
+        }
+      ]
+    },
+    {
       "id": 813,
       "slug": "flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse",
       "category": "tech",
