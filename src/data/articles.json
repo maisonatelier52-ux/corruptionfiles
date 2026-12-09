@@ -1,6 +1,195 @@
 {
   "articles": [
     {
+      "id": 614,
+      "slug": "dow-hahnville-record-dioxane-release-mississippi-river-drinking-water",
+      "category": "eco",
+      "categoryLabel": "Environmental Exploitation",
+      "categoryColor": "bg-[#2196f3]",
+      "metaTitle": "Dow Released Record 40 Tons of Likely Carcinogen in 2024",
+      "metaDescription": "A Floodlight investigation finds a Dow plant near New Orleans released a record 40 tons of 1,4-dioxane into the air and the Mississippi River.",
+      "metaKeywords": [
+        "Dow Chemical",
+        "1,4-dioxane",
+        "Hahnville",
+        "Mississippi River",
+        "Cancer Alley",
+        "Floodlight investigation",
+        "LDEQ",
+        "EPA Clean Air Act violations",
+        "Louisiana drinking water",
+        "Troy Carter"
+      ],
+      "heading": "Dow Plant Released Record 40 Tons of Likely Carcinogen Into Air and Mississippi River, Investigation Finds",
+      "excerpt": "A Floodlight and Guardian investigation found a Dow plant outside New Orleans released more than 40 tons of the likely carcinogen 1,4-dioxane into the air and the Mississippi River in 2024, upstream of drinking water for about a million Louisianans, with no fine issued so far.",
+      "date": "December 9, 2026",
+      "image": "/dow-hahnville-record-dioxane-release-mississippi-river-drinking-water.webp",
+      "heroImage": "/dow-hahnville-record-dioxane-release-mississippi-river-drinking-water.webp",
+      "alt": "Aerial view of a large petrochemical plant with smokestacks, storage tanks and open wastewater ponds beside the Mississippi River at dusk, with a faint pale plume drifting over the water, illustrating the Dow Hahnville 1,4-dioxane release.",
+      "author": {
+        "name": "Thomas Aldgate",
+        "slug": "thomas-aldgate",
+        "avatar": "/thomas-aldgate.webp",
+        "bio": "Thomas has filed dispatches from mining towns, river communities, and coastal villages where the damage tends to arrive before the permits do. With a background in environmental law and fifteen years of field reporting, he specializes in tracing the money behind extraction projects.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A Dow Chemical plant outside New Orleans released more than 40 tons of the likely carcinogen 1,4-dioxane into the air and the Mississippi River in 2024, the largest discharge of the chemical reported to the U.S. Environmental Protection Agency in almost 30 years, according to an investigation by the nonprofit newsroom Floodlight in partnership with The Guardian. The findings, published on 7 December, describe a release that Dow reported to authorities more than two years ago but that regulators never assessed publicly, and that escaped public notice until now."
+          },
+          {
+            "type": "paragraph",
+            "text": "Floodlight reports that more than 55,000 pounds of 1,4-dioxane entered the air at Dow's Hahnville facility in St. Charles Parish and about 25,000 pounds went into the river. Roughly a million Louisianans draw drinking water downstream, including more than 380,000 people in New Orleans, and over 18,000 people live within five miles of the site. No other U.S. facility has released more of the chemical to air in a single year over the past three decades, and only three have released more into waterways since 1999."
+          },
+          {
+            "type": "heading",
+            "text": "A Chemical That Water Treatment Cannot Remove"
+          },
+          {
+            "type": "paragraph",
+            "text": "1,4-dioxane is a byproduct of making plastics, detergents and other consumer products. The EPA classifies it as likely to be carcinogenic to humans, says it can damage the liver and kidneys, and has found that it poses an unreasonable risk to workers and the general population. Vasilis Vasiliou, director of the Yale Superfund Research Center, told Floodlight that \"people should not be drinking it.\" The chemical spreads widely through soil and water, and ordinary drinking-water treatment cannot remove it."
+          },
+          {
+            "type": "paragraph",
+            "text": "The monitoring gap compounds the concern. Floodlight found that Dow is not required to test the wastewater it sends into the Mississippi for the chemical, that no Louisiana government air monitor measures it, and that no one has tested nearby tap water for it since the incident. More than 40 states have adopted rules to protect public water supplies from 1,4-dioxane, and Louisiana is not among them."
+          },
+          {
+            "type": "heading",
+            "text": "How the Release Went Unnoticed"
+          },
+          {
+            "type": "paragraph",
+            "text": "EPA inspectors first flagged a problem in September 2024, when an optical gas imaging camera showed a cloud of volatile chemicals rising from Dow's wastewater tanks. More than a month passed before Dow tested its wastewater and found extraordinarily high 1,4-dioxane levels, and the company then spent another two weeks validating the results before shutting down the faulty system and notifying emergency coordinators. Dow later told regulators it did not know how long the problem had been running."
+          },
+          {
+            "type": "paragraph",
+            "text": "The wastewater system was permitted to release less than a ton of the chemical to air each year, yet the company's own tests showed that limit was being exceeded roughly every four and a half days. Before the shutdown, Dow estimated in its regulatory filings that 319 pounds of 1,4-dioxane was evaporating into the air each day from the open tanks and ponds that sit near the end of its treatment process. According to the reporting, neither Dow nor the Louisiana Department of Environmental Quality logged the release as a threat to the community, although Dow says it reported the findings to the state and the National Response Center on 19 November 2024 and began shutting the unit down."
+          },
+          {
+            "type": "heading",
+            "text": "Limits Loosened Instead of Fines Issued"
+          },
+          {
+            "type": "paragraph",
+            "text": "No penalty has followed. The EPA notified Dow that it had committed 14 Clean Air Act violations, six of them tied to the 1,4-dioxane release, but an EPA database shows no fine or meaningful enforcement action from either the agency or the state. The EPA told The Hill that it remains actively engaged with the facility and described the matter as ongoing enforcement."
+          },
+          {
+            "type": "paragraph",
+            "text": "State regulators moved in the opposite direction. In October 2025, Dow asked LDEQ to raise the facility's annual air limit for the chemical from about 8 tons to more than 35 tons, citing a new emissions modelling method, and the agency agreed. Kimberly Terrell, a research scientist at the Environmental Integrity Project, said LDEQ relied on a decades-old air standard far above the cancer-risk thresholds recommended by the EPA and the CDC. LDEQ did not respond to Floodlight's request for comment."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dow also went on the offensive. Just weeks after the incident, it sued the EPA to force the agency to withdraw its finding that 1,4-dioxane poses an unreasonable risk. Floodlight notes that the three other facilities that released more of the chemical into waterways in a single year all faced consequences: a West Virginia plant was fined and had its permit tightened, while plants in Tennessee and South Carolina were sued."
+          },
+          {
+            "type": "heading",
+            "text": "What Dow Says"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dow spokesperson Glynna Mayers said the company made all required notifications and addressed the matter in discussions with the local community. In statements carried by WDSU, Dow and its Union Carbide subsidiary, which runs the site, said the elevated levels were found through internal sampling for an air permit renewal, that the Higher Glycols unit was shut down, and that its wastewater has been collected and treated off site since the unit restarted in January 2025. The company says modelled 2025 emissions were about 97 percent lower than in 2024 and that the episode was not a spill."
+          },
+          {
+            "type": "paragraph",
+            "text": "The wider record is harder to wave away. Floodlight's analysis of EPA data shows that Dow and Union Carbide plants reported releasing about 115 million pounds of listed chemicals across 14 states between 2014 and 2024, including 14 million pounds of carcinogens. Dow's latest emissions report shows it has continued to release 1,4-dioxane into both wastewater and the air over St. Charles Parish."
+          },
+          {
+            "type": "heading",
+            "text": "Officials Demand Testing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Representative Troy Carter, a Louisiana Democrat, called on 7 December for the EPA and state regulators to test the air near the plant, downstream drinking-water intakes and finished tap water, and to publish the results promptly. Carter said EPA records show the agency cited Dow for failing to promptly notify affected communities."
+          },
+          {
+            "type": "paragraph",
+            "text": "St. Charles Parish President Matthew Jewell said the parish emergency operations center was told of the exceedance on 19 November 2024, that Dow reported no off-site impacts, and that the matter was therefore never escalated to him. He has now ordered independent third-party testing at Dow's expense, and the Louisiana Department of Health has agreed to carry out its own expanded testing, with results to be made public. Jewell said there have been no drinking-water advisories and that the water remains safe on the information currently available."
+          },
+          {
+            "type": "paragraph",
+            "text": "Downstream, Jefferson Parish officials said they were not notified in 2024 and first learned of the release from the report, though they saw nothing unusual in routine organic-compound monitoring and expect their activated-carbon system to remove some of the chemical. Parish councilman Tim Kerner Jr. said he will push for Louisiana to require direct notice to downstream water systems after any release that could affect their supply. Sewerage and Water Board official Randy Hayman said the board expects the testing to go ahead and will step in and run its own if it does not."
+          },
+          {
+            "type": "heading",
+            "text": "What Remains Unanswered"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nothing published so far establishes that the Hahnville release caused cancer or other illness in any individual or community, and regulators have not publicly detailed how far the contamination spread or whether other water systems were affected. Residents say that gap is the point. Winona Champagne, who grew up less than 1,000 feet from the plant's fence line and has had melanoma, told Floodlight she was not surprised by the findings and could name five neighbors who died of cancer. Her account describes a lifetime beside heavy industry, not a proven link to this release."
+          },
+          {
+            "type": "paragraph",
+            "text": "The next answers will come from the tap-water results promised by St. Charles Parish and the state health department, from whether the EPA or LDEQ finally penalizes Dow, and from whether Louisiana follows more than 40 other states in setting a standard for 1,4-dioxane. Until then, about a million people downstream are drinking water that nobody has yet tested for the chemical."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 601,
+          "slug": "us-data-centers-water-pollution-scrutiny",
+          "category": "eco",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/us-data-centers-water-pollution-scrutiny.webp",
+          "date": "September 8, 2026",
+          "author": "Thomas Aldgate",
+          "title": "U.S. Data Centers Face Growing Scrutiny Over Water Pollution and Environmental Impact",
+          "excerpt": "Environmental groups are raising concerns over pollution risks from expanding U.S. data centers, with reports of wastewater issues, toxic pollutants, and heavy water usage linked to AI-driven infrastructure growth."
+        },
+        {
+          "id": 607,
+          "slug": "thames-water-rescue-plan-backlash-pollution-environment",
+          "category": "eco",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/thames-water-rescue-plan-backlash-pollution-environment.webp",
+          "date": "June 16, 2026",
+          "author": "Thomas Aldgate",
+          "title": "Thames Water Rescue Plan Faces Backlash Over Pollution and Environmental Concerns in UK",
+          "excerpt": "The UK government has raised concerns over Thames Water's proposed £10 billion rescue plan, citing risks to consumers and delays to environmental improvements as scrutiny grows over sewage pollution and ageing infrastructure."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Floodlight",
+          "title": "REVEALED: Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River",
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+        },
+        {
+          "label": "Louisiana Illuminator",
+          "title": "Dow's Hahnville plant quietly dumped tons of likely cancer-causing toxin into Mississippi River",
+          "url": "https://lailluminator.com/2026/12/07/dow-river-dioxane/"
+        },
+        {
+          "label": "WDSU",
+          "title": "Hahnville plant accused of largest toxic release into air and Mississippi River in 30 years, report says",
+          "url": "https://www.wdsu.com/article/hahnville-plant-accused-toxic-dumping/74635518"
+        },
+        {
+          "label": "The Hill",
+          "title": "Dow dumped record amount of toxic chemical into Mississippi River: Report",
+          "url": "https://thehill.com/policy/energy-environment/6264088-dow-chemical-mississippi-river-pollution/"
+        },
+        {
+          "label": "Newsweek",
+          "title": "Fears Raised Over Toxic Chemical Threat to Mississippi River Drinking Water",
+          "url": "https://www.newsweek.com/dow-toxic-chemical-release-louisiana-mississippi-river-drinking-water-12802919"
+        },
+        {
+          "label": "Mother Jones",
+          "title": "\"This Is Huge\": Dow Released 40 Tons of a Nasty Toxin Into the Air and Mississippi River in 2024",
+          "url": "https://www.motherjones.com/environment/2026/12/dow-dumped-40-tons-carcinogen-cancer-causing-chemical-air-mississippi-river/"
+        }
+      ]
+    },
+    {
       "id": 17,
       "slug": "31-indicted-730-million-aca-obamacare-enrollment-fraud-scheme",
       "category": "medical-fraud",

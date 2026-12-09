@@ -1130,6 +1130,24 @@
   },
   "discoveryMiddle": [
     {
+      "id": 514,
+      "slug": "dow-hahnville-record-dioxane-release-mississippi-river-drinking-water",
+      "category": "eco",
+      "categoryLabel": "Environmental Exploitation",
+      "categoryColor": "bg-[#2196f3]",
+      "date": "December 9, 2026",
+      "title": "Dow Plant Released Record 40 Tons of Likely Carcinogen Into Air and Mississippi River, Investigation Finds",
+      "author": "Thomas Aldgate",
+      "excerpt": "A Floodlight and Guardian investigation found a Dow plant outside New Orleans released more than 40 tons of the likely carcinogen 1,4-dioxane into the air and the Mississippi River in 2024, upstream of drinking water for about a million Louisianans, with no fine issued so far.",
+      "image": "/dow-hahnville-record-dioxane-release-mississippi-river-drinking-water.webp",
+      "tags": [
+        {
+          "label": "Environmental Exploitation",
+          "color": "bg-[#2196f3]"
+        }
+      ]
+    },
+    {
       "id": 513,
       "slug": "cop31-climate-talks-collapse-without-deal-fossil-fuels-antalya-pact",
       "category": "eco",
