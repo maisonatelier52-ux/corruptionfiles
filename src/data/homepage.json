@@ -1506,6 +1506,22 @@
   ],
   "trendingSectionData": [
     {
+      "id": 814,
+      "slug": "us-sanctions-shell-network-iranian-oil-treasury-targets-officials-overseas-assets",
+      "category": "offshore",
+      "categoryLabel": "Offshore Wealth & Sanctions",
+      "title": "US Sanctions Shell Network Moving Iranian Oil as Treasury Vows to Target Iranian Officials’ Overseas Assets",
+      "image": "/us-sanctions-shell-network-iranian-oil-treasury-targets-officials-overseas-assets.webp",
+      "author": "Felix Draper",
+      "date": "December 10, 2026",
+      "categories": [
+        {
+          "label": "Offshore Wealth & Sanctions",
+          "color": "bg-[#e91e63]"
+        }
+      ]
+    },
+    {
       "id": 811,
       "slug": "eu-boards-russian-shadow-fleet-tanker-mv-midag-false-flag-new-sanctions",
       "category": "offshore",
@@ -1562,22 +1578,6 @@
       "image": "/china-offshore-trust-tax-crackdown-bofa-single-stocks-risk.webp",
       "author": "Felix Draper",
       "date": "September 22, 2026",
-      "categories": [
-        {
-          "label": "Offshore Wealth & Sanctions",
-          "color": "bg-[#e91e63]"
-        }
-      ]
-    },
-    {
-      "id": 805,
-      "slug": "iran-frozen-assets-us-ceasefire-deal",
-      "category": "offshore",
-      "categoryLabel": "Offshore Wealth & Sanctions",
-      "title": "Iran Seeks Access to Frozen Overseas Assets in Proposed U.S. Ceasefire Deal",
-      "image": "/iran-frozen-assets-us-ceasefire-deal.webp",
-      "author": "Felix Draper",
-      "date": "June 16, 2026",
       "categories": [
         {
           "label": "Offshore Wealth & Sanctions",
@@ -1658,6 +1658,22 @@
       "image": "/uk-seizure-russian-shadow-fleet-tanker-smyrtos.webp",
       "author": "Felix Draper",
       "date": "June 17, 2026",
+      "categories": [
+        {
+          "label": "Offshore Wealth & Sanctions",
+          "color": "bg-[#e91e63]"
+        }
+      ]
+    },
+    {
+      "id": 805,
+      "slug": "iran-frozen-assets-us-ceasefire-deal",
+      "category": "offshore",
+      "categoryLabel": "Offshore Wealth & Sanctions",
+      "title": "Iran Seeks Access to Frozen Overseas Assets in Proposed U.S. Ceasefire Deal",
+      "image": "/iran-frozen-assets-us-ceasefire-deal.webp",
+      "author": "Felix Draper",
+      "date": "June 16, 2026",
       "categories": [
         {
           "label": "Offshore Wealth & Sanctions",
