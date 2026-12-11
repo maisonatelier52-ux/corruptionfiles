@@ -1,6 +1,18 @@
 {
   "politicsNews": [
     {
+      "id": 218,
+      "slug": "senate-takes-up-house-stopgap-avert-shutdown-thune-drops-year-end-package",
+      "category": "govt",
+      "image": "/senate-takes-up-house-stopgap-avert-shutdown-thune-drops-year-end-package.webp",
+      "categoryLabel": "Government",
+      "categoryColor": "bg-[#ff9800]",
+      "date": "December 11, 2026",
+      "author": "Margaret Holloway",
+      "title": "Senate Turns to House Stopgap to Avert Shutdown as Thune Drops Year-End Package",
+      "description": "Senate Majority Leader John Thune has dropped his year-end megabill and set a Friday vote on the House's stopgap, which would fund the government through March 19 and avert a shutdown."
+    },
+    {
       "id": 217,
       "slug": "democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires",
       "category": "govt",
@@ -23,7 +35,9 @@
       "author": "Margaret Holloway",
       "title": "Senate Democrats Brace for Leadership Showdown as Van Hollen Challenges Schumer",
       "description": "Democrats won the Senate in November, but Sen. Chris Van Hollen is now challenging Chuck Schumer for leader, setting up a December 1 secret-ballot vote."
-    },
+    }
+  ],
+  "secondaryNews": [
     {
       "id": 215,
       "slug": "senate-confirms-anna-st-john-fifth-circuit-republicans-race-to-fill-courts",
@@ -35,9 +49,7 @@
       "author": "Margaret Holloway",
       "title": "Senate Confirms Anna St. John to Fifth Circuit as Republicans Race to Fill Courts",
       "description": "The Senate confirmed Anna St. John to the Fifth Circuit 52-46 on Tuesday as Republicans race to fill lifetime court seats before Democrats take control in January."
-    }
-  ],
-  "secondaryNews": [
+    },
     {
       "id": 214,
       "slug": "democrats-win-midterms-promise-oversight-of-trump-administration",

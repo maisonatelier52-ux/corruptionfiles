@@ -1,6 +1,195 @@
 {
   "articles": [
     {
+      "id": 218,
+      "slug": "senate-takes-up-house-stopgap-avert-shutdown-thune-drops-year-end-package",
+      "category": "govt",
+      "categoryLabel": "Government",
+      "categoryColor": "bg-[#ff9800]",
+      "metaTitle": "Senate Takes Up House Stopgap to Avert Shutdown",
+      "metaDescription": "The Senate is set to vote Friday on a House-passed bill funding the government through March 19 after Thune dropped his sweeping year-end package.",
+      "metaKeywords": [
+        "government shutdown",
+        "House stopgap bill",
+        "John Thune",
+        "Chuck Schumer",
+        "continuing resolution",
+        "March 19 funding deadline",
+        "Iran war powers",
+        "farm bill",
+        "FISA Section 702",
+        "Mike Johnson"
+      ],
+      "heading": "Senate Turns to House Stopgap to Avert Shutdown as Thune Drops Year-End Package",
+      "excerpt": "With federal funding due to lapse at midnight Friday, Senate Majority Leader John Thune has dropped his sweeping year-end package and teed up a vote on the House's narrower stopgap, leaving the farm bill, defense policy and surveillance renewal in doubt.",
+      "date": "December 11, 2026",
+      "image": "/senate-takes-up-house-stopgap-avert-shutdown-thune-drops-year-end-package.webp",
+      "heroImage": "/senate-takes-up-house-stopgap-avert-shutdown-thune-drops-year-end-package.webp",
+      "alt": "The U.S. Capitol dome at night beside a wall clock approaching midnight, with a stack of stopgap spending bill folders on a Senate desk, illustrating the Friday shutdown deadline.",
+      "author": {
+        "name": "Margaret Holloway",
+        "slug": "margaret-holloway",
+        "avatar": "/margaret-holloway.webp",
+        "bio": "Margaret spent fourteen years covering the Hill before she stopped believing in coincidences. A former congressional staffer turned investigative journalist, she has sat in more closed-door briefings than she cares to count and developed a particular eye for what gets left out of the official record.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Senate is set to vote Friday on a House-passed stopgap bill that would keep the federal government funded through March 19, after Majority Leader John Thune abandoned a sweeping year-end package that Democrats had blocked. Federal funding is due to lapse at midnight Friday, December 11, and the Associated Press reported that the Senate was poised to pass the House measure before then. A lapse would have been the fourth partial federal shutdown since President Donald Trump returned to the White House in January 2025, according to Reuters."
+          },
+          {
+            "type": "heading",
+            "text": "How the Senate Ended Up With the House Bill"
+          },
+          {
+            "type": "paragraph",
+            "text": "The House passed its bill on Wednesday, December 9, by a vote of 344 to 74, CBS News reported. The measure would fund most federal agencies through March 19, 2027, and provide full-year money for the Department of Veterans Affairs, military construction projects and the legislative branch, the Associated Press reported. The remaining spending decisions for the fiscal year would fall to the next Congress, which Democrats will control after it is sworn in on January 3."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thune had wanted something much larger. His plan would have bundled the stopgap with a bipartisan farm bill, the annual defense policy bill, a series of health provisions, supplemental defense money and an extension of a warrantless surveillance program, CBS News reported. On Wednesday evening, Senate Democrats blocked a procedural vote on the vehicle for that package, 45 to 50, saying they wanted to see its full language. Senate Democratic Leader Chuck Schumer accused Thune of forcing a vote on a sprawling package \"without bipartisan agreement\" on its scope or path forward."
+          },
+          {
+            "type": "paragraph",
+            "text": "House Republican leaders urged the Senate to take up their bill. House Appropriations Chairman Tom Cole of Oklahoma said senators could pick up an easy bill to pass instead of sending over a giant package, and Speaker Mike Johnson said the House measure would give both chambers room to keep negotiating on the other priorities, CBS News reported. House Democratic Leader Hakeem Jeffries said the bill leaves out the billions in supplemental defense funding that Republicans wanted and funds health care and other services for veterans, according to the same report."
+          },
+          {
+            "type": "heading",
+            "text": "The Iran War Fight Behind the Stalemate"
+          },
+          {
+            "type": "paragraph",
+            "text": "A central sticking point was the war with Iran. Democrats pushed for language barring Pentagon money from being used for offensive operations in the conflict, which they made a condition of supporting additional defense funding, CBS News reported. Reuters described the war as unpopular and said it has driven up energy costs and helped Democrats win control of Congress in last month's midterm elections."
+          },
+          {
+            "type": "paragraph",
+            "text": "The House bill carries no such restriction. Sen. Tim Kaine of Virginia told USA TODAY that because the White House had approved the slimmed-down bill, it would not include his Iran language, which meant no shutdown, and that the discussion would continue. Sen. Tammy Duckworth of Illinois, who led the Iran negotiations with Kaine, said she would vote against the funding bill without concessions but would not ask colleagues to follow her. Democrats told USA TODAY they could attach their proposals to other legislation, including the annual defense policy bill, which could move next week, the Senate's last scheduled week in session this year."
+          },
+          {
+            "type": "heading",
+            "text": "Thune Concedes, Schumer Signals Support"
+          },
+          {
+            "type": "paragraph",
+            "text": "Thune told reporters Thursday that the Senate would \"play the hand we're dealt\" and keep the government open, according to the Associated Press. He filed a procedural motion to set up Friday's vote, The Hill reported, and said Democrats had blocked the \"shell bill\" he had hoped to use to move his broader package. The Hill also reported that the House bill does not include the emergency supplemental defense funding the White House had requested."
+          },
+          {
+            "type": "paragraph",
+            "text": "Schumer, who is set to lead the Senate's new Democratic majority, endorsed the House bill in a statement, acknowledging that it is far from perfect while calling it a workable way to avoid a shutdown weeks before his party takes office, the Washington Post reported. He also backed the bipartisan farm bill and said the Senate should pass it if the House sends it over, the Associated Press reported."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trump has signaled he will go along. He called the House plan a simple extension and said he expected a shutdown to be avoided, telling reporters that nobody wants one, ABC News reported. USA TODAY reported that Trump endorsed the House approach while acknowledging that it leaves some priorities out."
+          },
+          {
+            "type": "paragraph",
+            "text": "Passage will require roughly a half-dozen Democrats to join Republicans, USA TODAY reported, since most measures need 60 votes to advance in the Senate. Independent Sen. Angus King of Maine, who caucuses with the Democrats, told the newspaper he would vote to keep the government open. Rep. Rosa DeLauro of Connecticut, the top Democrat on the House Appropriations Committee, said the bill would prevent a shutdown that would have disrupted air travel, cybersecurity and other public services during the busiest time of year, the Associated Press reported."
+          },
+          {
+            "type": "heading",
+            "text": "What Is Left on the Table"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dropping the single-package approach leaves a long list of unfinished business with about a week left in the 119th Congress. Thune said the priorities left out of the funding bill will now have to be handled separately, if at all, because of the time constraints, the Associated Press reported. Republicans are also trying to confirm a long list of nominations, including judges appointed by Trump, before they lose the majority."
+          },
+          {
+            "type": "paragraph",
+            "text": "The farm bill is the furthest along. House Democratic leaders took the unusual step of encouraging their members to help Republicans on a procedural vote to advance the compromise, USA TODAY reported. The agreement would delay for two years a requirement that states pay a larger share of food stamp costs and would require country-of-origin labeling for processed meats, though bipartisan criticism has focused on year-round E15 fuel sales. The last farm bill passed in 2018."
+          },
+          {
+            "type": "paragraph",
+            "text": "The outlook is murkier for Section 702 of the Foreign Intelligence Surveillance Act. The Associated Press reported that the program, which lets American spy agencies collect and examine the communications of foreigners abroad without a warrant, expired earlier this year, and it was unclear whether a renewal could pass the House, where many Republicans want an overhaul. Thune, for his part, said Democrats now have little incentive to work with Republicans on the leftover items, according to CBS News, while Schumer said his party remains ready to find a responsible path forward."
+          },
+          {
+            "type": "heading",
+            "text": "What Happens Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "The Senate was expected to hold its final vote on the House bill on Friday, hours before the deadline. To avoid a lapse, the bill must pass the Senate and be signed by the president before midnight, the Washington Post reported. At the time of writing, the Senate had not yet held that vote."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the bill clears, it will buy Congress until March 19, when a Democratic-led House and Senate will have to settle the rest of the year's spending with a Republican White House. In the meantime, the final days of this Congress will show how much of the Republican year-end agenda, from the farm bill to the surveillance renewal and the judicial nominees, survives the switch to separate votes."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Associated Press (via Federal News Network)",
+          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+          "url": "https://federalnewsnetwork.com/congress/2026/12/senate-poised-to-pass-bill-to-avoid-shutdown-before-midnight-friday-deadline/"
+        },
+        {
+          "label": "CBS News",
+          "title": "Thune says Senate will vote on House-passed bill to fund government and avoid shutdown",
+          "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+        },
+        {
+          "label": "CBS News",
+          "title": "House passes short-term funding bill to avoid shutdown as broader Senate deal stalls",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+        },
+        {
+          "label": "USA TODAY",
+          "title": "Senate closer to averting shutdown as frustrated Thune accepts House plan",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/10/senate-vote-government-funding-shutdown/93174824007/"
+        },
+        {
+          "label": "Reuters (via U.S. News)",
+          "title": "A Divided US Congress Lurches Toward a Weekend Government Shutdown",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-10/a-divided-us-congress-lurches-toward-a-weekend-government-shutdown"
+        },
+        {
+          "label": "The Hill",
+          "title": "Thune prepares to vote on House-passed stopgap to avoid shutdown",
+          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+        },
+        {
+          "label": "ABC News",
+          "title": "Senate Majority Leader John Thune signals government shutdown is all but averted",
+          "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+        },
+        {
+          "label": "The Washington Post",
+          "title": "What to know if lawmakers can't avert a government shutdown",
+          "url": "https://www.washingtonpost.com/politics/2026/12/10/what-know-if-lawmakers-cant-avert-government-shutdown/"
+        }
+      ],
+      "relatedPosts": [
+        {
+          "id": 217,
+          "slug": "democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires",
+          "category": "govt",
+          "categoryColor": "bg-[#ff9800]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires.webp",
+          "author": "Margaret Holloway",
+          "title": "Democrats Prepare 2027 Investigations Into Trump-Allied Tech and Crypto Billionaires",
+          "excerpt": "Incoming Democratic committee chairs are planning House and Senate investigations in 2027 into Elon Musk, Jensen Huang and Changpeng Zhao, even as the White House warns lawmakers that aggressive oversight could draw criminal scrutiny of their own."
+        },
+        {
+          "id": 216,
+          "slug": "van-hollen-challenges-schumer-senate-democrats-leadership-showdown",
+          "category": "govt",
+          "categoryColor": "bg-[#ff9800]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/van-hollen-challenges-schumer-senate-democrats-leadership-showdown.webp",
+          "author": "Margaret Holloway",
+          "title": "Senate Democrats Brace for Leadership Showdown as Van Hollen Challenges Schumer",
+          "excerpt": "Sen. Chris Van Hollen is challenging Chuck Schumer to lead Senate Democrats ahead of a December 1 secret-ballot vote, forcing a public fight just weeks after the party won the chamber back."
+        }
+      ]
+    },
+    {
       "id": 614,
       "slug": "dow-hahnville-record-dioxane-release-mississippi-river-drinking-water",
       "category": "eco",
