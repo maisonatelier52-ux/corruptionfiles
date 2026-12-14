@@ -417,6 +417,21 @@
   },
   "healthcareNews": [
     {
+      "id": 815,
+      "slug": "boston-officers-plead-not-guilty-dorchester-apartment-door-shooting",
+      "image": "/boston-officers-plead-not-guilty-dorchester-apartment-door-shooting.webp",
+      "category": "pa",
+      "badges": [
+        {
+          "text": "Police Accountability",
+          "color": "bg-[#e91e63]"
+        }
+      ],
+      "title": "Two Boston Officers Plead Not Guilty After Firing 13 Shots Through Apartment Door",
+      "date": "December 14, 2026",
+      "author": "Darnell Hutchins"
+    },
+    {
       "id": 812,
       "slug": "dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force",
       "image": "/dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force.webp",
@@ -519,21 +534,6 @@
       ],
       "title": "Mississippi Protesters Demand Police Bodycam Footage After Child's Fatal Shooting",
       "date": "June 27, 2026",
-      "author": "Darnell Hutchins"
-    },
-    {
-      "id": 408,
-      "slug": "former-louisville-officer-indicted-manslaughter-fatal-shooting",
-      "image": "/former-louisville-officer-indicted-manslaughter-fatal-shooting.webp",
-      "category": "pa",
-      "badges": [
-        {
-          "text": "Police Accountability",
-          "color": "bg-[#e91e63]"
-        }
-      ],
-      "title": "Former Louisville Officer Charged in Fatal Shooting of Unarmed Man as Accountability Questions Resurface",
-      "date": "June 18, 2026",
       "author": "Darnell Hutchins"
     },
     {
