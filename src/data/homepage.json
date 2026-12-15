@@ -1324,6 +1324,22 @@
   ],
   "technologyNews": [
     {
+      "id": 816,
+      "slug": "house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline",
+      "category": "intelligence",
+      "title": "House Heads Into Second Vote on FISA Section 702 as Freedom Caucus Demands Warrants",
+      "excerpt": "The House Rules Committee shortened the proposed FISA Section 702 renewal to September 2027, but Freedom Caucus members still demand a warrant requirement as intelligence chiefs warn of a year-end deadline.",
+      "author": "Naomi Vosburgh",
+      "date": "December 15, 2026",
+      "image": "/house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline.webp",
+      "categories": [
+        {
+          "label": "Intelligence",
+          "color": "bg-[#00008b]"
+        }
+      ]
+    },
+    {
       "id": 712,
       "slug": "nvidia-ceo-jensen-huang-resigns-congress-probes-alleged-chinese-intelligence-ties",
       "category": "intelligence",

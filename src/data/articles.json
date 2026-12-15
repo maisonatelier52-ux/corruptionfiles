@@ -14220,6 +14220,203 @@
           "excerpt": "The Senate confirmed Anna St. John to the Fifth Circuit on Tuesday, one day after seating a Tenth Circuit judge, as Republicans race to fill lifetime seats before Democrats take control of the chamber in January."
         }
       ]
+    },
+    {
+      "id": 816,
+      "slug": "house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline",
+      "category": "intelligence",
+      "categoryLabel": "Intelligence",
+      "categoryColor": "bg-[#00008b]",
+      "metaTitle": "House Faces Second Vote on FISA 702 as Warrant Fight Grows",
+      "metaDescription": "The House Rules Committee cut the FISA Section 702 renewal to September 2027, but conservatives still demand warrants as spy chiefs warn of a deadline.",
+      "metaKeywords": [
+        "FISA Section 702 renewal",
+        "House Rules Committee FISA",
+        "Freedom Caucus warrant requirement",
+        "Jay Clayton Section 702",
+        "Section 702 March 17 2027",
+        "NDAA FISA 702 vote",
+        "warrantless surveillance Americans",
+        "Scott Bessent FISA 702"
+      ],
+      "heading": "House Heads Into Second Vote on FISA Section 702 as Freedom Caucus Demands Warrants and Spy Chiefs Warn of Year-End Deadline",
+      "excerpt": "After a failed first attempt, the House Rules Committee shortened the proposed Section 702 renewal to September 2027, but Freedom Caucus members still demand a warrant requirement as intelligence chiefs press Congress to act before the holidays.",
+      "date": "December 15, 2026",
+      "image": "/house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline.webp",
+      "heroImage": "/house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline.webp",
+      "alt": "The U.S. Capitol dome at dusk with a classified document folder and a gavel in the foreground, illustrating the House fight over FISA Section 702 surveillance powers.",
+      "author": {
+        "name": "Naomi Vosburgh",
+        "slug": "naomi-vosburgh",
+        "avatar": "/naomi-vosburgh.webp",
+        "bio": "Naomi spent seven years writing about national security before she started noticing how much of the story was being managed rather than reported. She has reviewed thousands of declassified documents, interviewed former intelligence officers, and developed a working knowledge of the specific ways that state secrecy is used not to protect national interests but to protect institutional ones.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The House is set to try again on Tuesday, December 15, to advance a renewal of Section 702 of the Foreign Intelligence Surveillance Act, five days after a procedural vote on the surveillance authority collapsed. On Monday, the House Rules Committee shortened the proposed extension so that it runs to September 30, 2027, instead of through the end of 2029, in an effort to win over conservative Republicans, The Hill reported. Members of the House Freedom Caucus say the change is not enough and planned a noon press conference to demand a warrant requirement."
+          },
+          {
+            "type": "heading",
+            "text": "How the First Attempt Failed"
+          },
+          {
+            "type": "paragraph",
+            "text": "On Thursday, December 10, the House voted 197 to 224 against a rule that would have opened debate on the National Defense Authorization Act alongside a three-year Section 702 renewal, according to The Hill. Fourteen Republicans, among them Andy Biggs, Lauren Boebert, Andrew Clyde, Thomas Massie and Nancy Mace, joined Democrats in opposing it. Progressive Democrats and Freedom Caucus members both argued that the government should need a warrant before accessing information swept up on Americans."
+          },
+          {
+            "type": "paragraph",
+            "text": "The opposition had been building. Al Jazeera reported that 46 House members, 26 Democrats and 20 Republicans, wrote to congressional leaders days earlier objecting to a Section 702 renewal being attached to must-pass bills such as the defense bill without privacy reforms."
+          },
+          {
+            "type": "heading",
+            "text": "What Changed in the Rules Committee"
+          },
+          {
+            "type": "paragraph",
+            "text": "On Monday the committee approved three separate rules for three measures, among them the defense bill and the Section 702 bill, rather than the single combined rule that failed last week. The Hill reported that the shorter renewal period was part of a deal conservatives struck with Republican leaders. An amendment to add a warrant requirement was voted down in committee, in part because of absences; Representatives Ralph Norman and Morgan Griffith voted for it."
+          },
+          {
+            "type": "paragraph",
+            "text": "The House bill, as described by the Daily Caller News Foundation, would require an FBI attorney to be involved when the bureau searches Americans' communications, which falls short of what reformers want. An aide to Speaker Mike Johnson said a rule vote was expected Tuesday, with final passage likely Tuesday night. The Hill noted that the Freedom Caucus's planned press conference signaled the rule could be in trouble."
+          },
+          {
+            "type": "heading",
+            "text": "The Administration Presses Congress"
+          },
+          {
+            "type": "paragraph",
+            "text": "White House and intelligence officials have lobbied heavily. On Sunday, Director of National Intelligence Jay Clayton, Deputy CIA Director Michael Ellis and White House legislative affairs director Katie Bailey joined a call with congressional leaders, including Johnson, Democratic Leader Hakeem Jeffries, Senate Majority Leader John Thune and Senate Democratic Leader Chuck Schumer, the Daily Caller reported, citing Punchbowl News. Clayton said the chances of Section 702 \"going dark\" are serious if Congress does not act by the end of the year, and that information from the program has helped prevent dozens of terrorist attacks."
+          },
+          {
+            "type": "paragraph",
+            "text": "Treasury Secretary Scott Bessent also wrote to congressional leaders, saying the program helps Treasury trace sanctions-evasion networks and identify foreign cyber threats to financial infrastructure. Speaking at the Aspen Security Forum on Wednesday, Clayton said more than 60 percent of the material in the president's daily brief draws on Section 702, Al Jazeera reported. These claims come from officials, and none of the reports reviewed by Corruption Files independently verifies them."
+          },
+          {
+            "type": "heading",
+            "text": "Is the Deadline Real?"
+          },
+          {
+            "type": "paragraph",
+            "text": "The administration's argument rests on timing. Court orders certifying the program expire on March 17, 2027, and Clayton argues that waiting until January, when Democrats take control of Congress, leaves too little time for the surveillance court to review a new renewal, according to Al Jazeera and The Intercept."
+          },
+          {
+            "type": "paragraph",
+            "text": "Critics dispute that. Liza Goitein of the Brennan Center for Justice told reporters, as reported by The Intercept, that existing law automatically extends the program once the government applies for new court approvals, and she dismissed the urgency as manufactured. Officials say the program has kept producing intelligence since Congress let its statutory authority expire in June, The Intercept reported."
+          },
+          {
+            "type": "heading",
+            "text": "How Section 702 Got Here"
+          },
+          {
+            "type": "paragraph",
+            "text": "Enacted in 2008, Section 702 lets U.S. spy agencies collect the communications of foreigners located abroad without a warrant, although it can also capture their exchanges with Americans. The Daily Caller News Foundation reported that the authority lapsed in June after Democrats and 19 House Republicans voted against an extension, with Democrats protesting Bill Pulte's temporary role as acting director of national intelligence before the Senate confirmed Clayton."
+          },
+          {
+            "type": "paragraph",
+            "text": "Declassified surveillance-court opinions cited by Al Jazeera show the FBI improperly searched the database using identifiers for more than 19,000 donors to a congressional campaign, and using the Social Security number of a state judge who had reported alleged police misconduct. Those findings are central to the case for a warrant requirement."
+          },
+          {
+            "type": "heading",
+            "text": "Where Democrats and Senators Stand"
+          },
+          {
+            "type": "paragraph",
+            "text": "The dispute cuts across party lines. According to The Intercept, Senate Armed Services Committee leaders Roger Wicker and Jack Reed included a three-year extension in their draft defense bill, and House Intelligence Committee ranking member Jim Himes has been among the most steadfast Democratic supporters of renewing now. Neither the House bill nor the Senate Armed Services text includes a warrant requirement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Senator Ron Wyden accused Congress of preparing to sell out Americans' rights, while House Judiciary Committee ranking member Jamie Raskin said he and Himes were working on an alternative that could be ready in the first weeks of the new Congress. Incoming Democratic House members Brad Lander and Kristina Knickerbocker urged colleagues in a letter not to vote to extend Section 702 during the lame-duck session."
+          },
+          {
+            "type": "heading",
+            "text": "What to Watch Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tuesday's rule vote is the first test of whether a shorter renewal can pass without a warrant requirement, after Democrats and 14 Republicans together defeated the earlier rule. Even if the House acts, the Senate Armed Services Committee's defense bill carries its own three-year extension, so the chambers would still have to reconcile their approaches before lawmakers leave for the holidays."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the effort stalls, the program would keep operating under its existing certifications until March 17, 2027, leaving the question to a Congress with Democrats in charge. At the time of writing, the outcome of Tuesday's votes was not known."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 706,
+          "slug": "fisa-702-expiry-pulte-intelligence-deadline-june-2026",
+          "category": "intelligence",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/fisa-702-expiry-pulte-intelligence-deadline-june-2026.webp",
+          "date": "June 9, 2026",
+          "author": "Naomi Vosburgh",
+          "title": "U.S. Surveillance Program Faces Uncertainty After Trump Intelligence Appointment",
+          "excerpt": "With Section 702 set to expire Friday, bipartisan alarm is mounting that Bill Pulte's appointment as acting DNI has made renewal politically impossible — raising real questions about intelligence gaps ahead of the FIFA World Cup and the 250th anniversary of American independence."
+        },
+        {
+          "id": 709,
+          "slug": "senate-intelligence-committee-prepares-hearing-for-new-spy-chief-nominee",
+          "category": "intelligence",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/senate-intelligence-committee-prepares-hearing-for-new-spy-chief-nominee.webp",
+          "date": "July 8, 2026",
+          "author": "Naomi Vosburgh",
+          "title": "U.S. Senate Intelligence Committee Prepares Hearing for New Spy Chief Nominee",
+          "excerpt": "The Senate Intelligence Committee has scheduled a July 15 confirmation hearing for Jay Clayton, President Trump's nominee to serve as the next Director of National Intelligence."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Hill",
+          "title": "House Rules Committee tees up second try on FISA 702",
+          "url": "https://thehill.com/national-security/6280068-house-rules-shortens-section-702/"
+        },
+        {
+          "label": "The Hill",
+          "title": "GOP agenda survives House Rules Committee, but higher hurdles remain",
+          "url": "https://thehill.com/homenews/house/6280176-gop-agenda-lame-duck-hurdles/"
+        },
+        {
+          "label": "The Hill",
+          "title": "House fails to advance rule on NDAA, FISA Section 702 renewal",
+          "url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/"
+        },
+        {
+          "label": "Al Jazeera",
+          "title": "How an expired surveillance law became a defining fight in US Congress",
+          "url": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress"
+        },
+        {
+          "label": "The Intercept",
+          "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
+          "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/"
+        },
+        {
+          "label": "Daily Caller",
+          "title": "Congressional Leaders, Trump Officials Huddle In Last-Ditch Attempt To Push Warrantless Spying Tool",
+          "url": "https://dailycaller.com/2026/12/14/congressional-leaders-trump-officials-pass-warrantless-spying-tool-call-jay-clayton/"
+        },
+        {
+          "label": "Daily Caller",
+          "title": "Swamp’s Lame-Duck Push To ‘Rubber Stamp’ Warrantless Spy Powers Faces Conservative Wall",
+          "url": "https://dailycaller.com/2026/12/14/swamp-fisa-702-rubber-stamp-house-freedom-caucus/"
+        },
+        {
+          "label": "Daily Caller",
+          "title": "House’s Attempt To Debate Attaching Warrantless Spying To NDAA Fails In Procedural Vote",
+          "url": "https://dailycaller.com/2026/12/10/house-debate-fisa-ndaa-fails/"
+        }
+      ]
     }
   ]
 }
