@@ -1,6 +1,344 @@
 {
   "articles": [
     {
+      "id": 19,
+      "slug": "florida-louisiana-practices-5-million-cranial-ultrasound-fraud-settlement",
+      "category": "medical-fraud",
+      "categoryLabel": "Medical Fraud",
+      "categoryColor": "bg-[#e91e63]",
+      "metaTitle": "Four Practices Pay $5M+ in Cranial Ultrasound Fraud Case",
+      "metaDescription": "Four Florida and Louisiana practices agreed to pay over $5 million to resolve claims they billed Medicare and Medicaid for unneeded ultrasounds.",
+      "metaKeywords": [
+        "cranial ultrasound fraud",
+        "trans-cranial Doppler",
+        "False Claims Act settlement",
+        "Anti-Kickback Statute",
+        "Stark Law",
+        "Boynton Eye Institute",
+        "Louisiana Eye & Laser Center",
+        "Insight Radiology"
+      ],
+      "heading": "Florida and Louisiana Practices to Pay Over $5 Million in Alleged Cranial Ultrasound Fraud",
+      "excerpt": "Two eye care practices and two affiliated radiology practices have agreed to pay more than $5 million to resolve allegations that they billed Medicare and Medicaid for unnecessary brain blood-flow ultrasounds through a kickback arrangement with a testing company.",
+      "date": "December 15, 2026",
+      "image": "/florida-louisiana-practices-5-million-cranial-ultrasound-fraud-settlement.webp",
+      "heroImage": "/florida-louisiana-practices-5-million-cranial-ultrasound-fraud-settlement.webp",
+      "alt": "An ultrasound machine and Doppler probe in an eye clinic exam room beside medical billing forms, illustrating a cranial ultrasound False Claims Act settlement.",
+      "author": {
+        "name": "Ruth Anselmi",
+        "slug": "ruth-anselmi",
+        "avatar": "/ruth-anselmi.webp",
+        "bio": "Ruth trained as a pharmacist and then spent a decade watching the gap between clinical trial data and real-world outcomes grow wider every year. She now covers healthcare fraud and pharmaceutical litigation, tracking billions in taxpayer dollars lost to waste and abuse.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Four medical practices in Florida and Louisiana have agreed to pay a combined total of more than $5 million to settle allegations that they billed Medicare and Medicaid for brain ultrasound tests that patients did not need. The Justice Department announced the civil settlements on December 15."
+          },
+          {
+            "type": "paragraph",
+            "text": "The practices are Boynton Eye Institute, an ophthalmology practice in Florida; Alexandria Eye and Laser Center, which operates as Louisiana Eye & Laser Center; and two affiliated Florida radiology practices, iCare Radiology and Insight Radiology. The claims are allegations only, and there has been no determination of liability."
+          },
+          {
+            "type": "heading",
+            "text": "A Brain Test Ordered Through Eye Clinics"
+          },
+          {
+            "type": "paragraph",
+            "text": "The case centers on trans-cranial Doppler ultrasounds, known as TCDs, which use sound waves to measure blood flow in the vessels of the brain. According to the government, the eye practices performed the test on thousands of patients and billed Medicare and Medicaid hundreds of dollars each time."
+          },
+          {
+            "type": "paragraph",
+            "text": "The alleged problem lay in how patients qualified. The United States said that before patients had even received their results, the practices and an outside testing company identified them as having a serious diagnosis that could make the test reimbursable. Nearly all of those patients never had that diagnosis, according to the government, and it did not appear in their medical histories or in the test results."
+          },
+          {
+            "type": "heading",
+            "text": "How the Alleged Kickback Loop Worked"
+          },
+          {
+            "type": "paragraph",
+            "text": "The government's account describes money and referrals moving in a circle. The settling practices allegedly paid the testing company according to the volume or value of the tests they ordered. They then sent patients to the testing company's preferred radiology group, Insight Radiology, for the professional component of the test. Insight Radiology, in turn, allegedly made payments to the testing company to help secure those referrals."
+          },
+          {
+            "type": "paragraph",
+            "text": "The United States alleged that the resulting claims were medically unnecessary, rested on false diagnoses and stemmed from violations of the Anti-Kickback Statute and the Stark Law. The first bars paying to induce business that federal health programs cover. The second restricts physicians from referring certain services to entities with which they have a financial relationship."
+          },
+          {
+            "type": "heading",
+            "text": "Who Is Paying What"
+          },
+          {
+            "type": "paragraph",
+            "text": "Louisiana Eye & Laser Center will pay the largest share, $2.5 million. iCare Radiology and Insight Radiology will together pay $2,240,466, and Boynton Eye Institute will pay $490,000."
+          },
+          {
+            "type": "paragraph",
+            "text": "Because Medicaid is funded jointly by federal and state governments, part of the money goes to the states. Florida will receive $2,065,382 and Louisiana $320,695. All four practices have also agreed to cooperate with the Justice Department's continuing investigations of other participants in the alleged scheme."
+          },
+          {
+            "type": "heading",
+            "text": "A Whistleblower Lawsuit"
+          },
+          {
+            "type": "paragraph",
+            "text": "The settlements resolve claims brought in a lawsuit under the qui tam provision of the False Claims Act, which allows private parties to sue on the government's behalf and share in what is recovered. The whistleblower who filed the action will receive $893,707 in connection with these agreements."
+          },
+          {
+            "type": "heading",
+            "text": "Thirteen Practices and More Than $15.4 Million"
+          },
+          {
+            "type": "paragraph",
+            "text": "The latest agreements are not the first in this investigation. The Justice Department says it has now reached civil resolutions with 13 medical practices, which have agreed to pay more than $15.4 million in total."
+          },
+          {
+            "type": "paragraph",
+            "text": "In January 2026, five Florida ophthalmology practices agreed to pay nearly $6 million over similar allegations covering claims submitted between January 2018 and June 2022. In July, Fromer Eye Centers and Floral Park Ophthalmology in New York resolved related allegations for a combined $2.3 million, Becker's ASC Review reported. Earlier agreements also involved Brandon Eye Associates and Pinellas Eye Care, which does business as Gulfcoast Eye Care."
+          },
+          {
+            "type": "heading",
+            "text": "What Officials Said"
+          },
+          {
+            "type": "paragraph",
+            "text": "Acting Assistant Attorney General Jonathan Guynn of the Justice Department's Civil Division said improper payments and fraudulent claims push up health care costs and damage the trust that should guide medical decisions. Scott J. Lampert, Deputy Inspector General for Investigations at the Department of Health and Human Services Office of Inspector General (HHS-OIG), said care under Medicare and Medicaid should be driven by patients' needs rather than financial arrangements that \"encourage unnecessary services.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "The matter was handled by the Civil Division's Fraud Section and the U.S. Attorney's Office for the Middle District of Florida, with assistance from HHS-OIG and the FBI. Tips about suspected fraud, waste or abuse in federal health programs can be reported to HHS at 1-800-HHS-TIPS (800-447-8477)."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 18,
+          "slug": "florida-telemedicine-owner-convicted-784-million-medicare-brace-fraud",
+          "category": "medical-fraud",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/florida-telemedicine-owner-convicted-784-million-medicare-brace-fraud.webp",
+          "date": "December 10, 2026",
+          "author": "Ruth Anselmi",
+          "title": "Florida Telemedicine Owner Convicted in $784 Million Medicare Brace Fraud Scheme",
+          "excerpt": "A federal jury in New Jersey has convicted Creaghan Harry, a Florida telemedicine company owner, over a kickback scheme that used overseas call centers to push unneeded orthotic braces on elderly and disabled Americans, leading to more than $784 million in Medicare billing."
+        },
+        {
+          "id": 3,
+          "slug": "labcorp-pays-14-5-million-settlement-medicare-false-claims",
+          "category": "medical-fraud",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/labcorp-pays-14-5-million-settlement-medicare-false-claims.webp",
+          "date": "July 15, 2026",
+          "author": "Ruth Anselmi",
+          "title": "Labcorp Pays $14.5 Million Settlement Over Alleged Medicare False Claims for Medical Testing",
+          "excerpt": "Clinical laboratory giant Labcorp has agreed to pay $14.5 million to resolve allegations that it submitted false Medicare claims for medically unnecessary urine drug testing services, highlighting increased U.S. healthcare fraud enforcement."
+        }
+      ],
+      "sources": [
+        {
+          "label": "U.S. Department of Justice",
+          "title": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
+          "url": "https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve"
+        },
+        {
+          "label": "U.S. Department of Justice",
+          "title": "Five Ophthalmology Practices Agree to Pay Nearly $6M to Resolve Allegations of Fraudulent Claims to Medicare and Medicaid for Cranial Ultrasounds",
+          "url": "https://www.justice.gov/opa/pr/five-ophthalmology-practices-agree-pay-nearly-6m-resolve-allegations-fraudulent-claims"
+        },
+        {
+          "label": "Becker's ASC Review",
+          "title": "Stark law's $59M year of enforcement",
+          "url": "https://www.beckersasc.com/asc-coding-billing-and-collections/stark-laws-59m-year-of-enforcement/"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "florida-telemedicine-owner-convicted-784-million-medicare-brace-fraud",
+      "category": "medical-fraud",
+      "categoryLabel": "Medical Fraud",
+      "categoryColor": "bg-[#e91e63]",
+      "metaTitle": "Telemedicine Owner Convicted in $784M Medicare Fraud",
+      "metaDescription": "A New Jersey jury convicted a Florida telemedicine owner in a kickback scheme that billed Medicare over $784 million for braces patients did not need.",
+      "metaKeywords": [
+        "Creaghan Harry",
+        "Medicare fraud conviction",
+        "telemedicine fraud",
+        "orthotic brace scheme",
+        "durable medical equipment fraud",
+        "health care kickbacks",
+        "AffordADoc",
+        "HHS-OIG"
+      ],
+      "heading": "Florida Telemedicine Owner Convicted in $784 Million Medicare Brace Fraud Scheme",
+      "excerpt": "A federal jury in New Jersey has convicted Creaghan Harry, a Florida telemedicine company owner, over a kickback scheme that used overseas call centers to push unneeded orthotic braces on elderly and disabled Americans, leading to more than $784 million in Medicare billing.",
+      "date": "December 10, 2026",
+      "image": "/florida-telemedicine-owner-convicted-784-million-medicare-brace-fraud.webp",
+      "heroImage": "/florida-telemedicine-owner-convicted-784-million-medicare-brace-fraud.webp",
+      "alt": "Boxed orthopedic knee and back braces beside a telephone headset, Medicare claim forms and a judge's gavel, illustrating a $784 million telemedicine fraud conviction.",
+      "author": {
+        "name": "Ruth Anselmi",
+        "slug": "ruth-anselmi",
+        "avatar": "/ruth-anselmi.webp",
+        "bio": "Ruth trained as a pharmacist and then spent a decade watching the gap between clinical trial data and real-world outcomes grow wider every year. She now covers healthcare fraud and pharmaceutical litigation, tracking billions in taxpayer dollars lost to waste and abuse.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A federal jury in New Jersey has convicted a Florida telemedicine company owner over a scheme that led to more than $784 million in Medicare billing for orthotic braces and other items. The Justice Department announced on December 10 that Creaghan Harry had been found guilty the previous day, after a trial that traced how elderly and disabled Americans were talked into accepting equipment they did not want or need."
+          },
+          {
+            "type": "paragraph",
+            "text": "The jury convicted Harry of conspiracy to commit health care fraud, conspiracy to defraud the United States and receive kickbacks, four counts of soliciting and receiving kickbacks, and money laundering conspiracy. Assistant Attorney General Colin M. McDonald of the department's National Fraud Enforcement Division described him as an architect of \"one of the largest and most blatant telemedicine fraud schemes this country has seen.\""
+          },
+          {
+            "type": "heading",
+            "text": "From a Sales Call to a Medicare Claim"
+          },
+          {
+            "type": "paragraph",
+            "text": "According to court documents and trial evidence, the chain began on the telephone. Telemarketers in the Philippines and other countries encouraged Medicare beneficiaries to \"try\" as many orthotic braces as possible, telling them they would pay nothing for them."
+          },
+          {
+            "type": "paragraph",
+            "text": "Harry's telemedicine companies then paid physicians to write orders that were not medically necessary, for both braces and medications. Harry and his co-conspirators, in turn, solicited illegal kickbacks and bribes from brace suppliers, pharmacies and telemarketers in exchange for those orders. Medicare ultimately paid more than $247 million because of the fraudulent claims."
+          },
+          {
+            "type": "heading",
+            "text": "A Knee Brace for an Amputated Leg"
+          },
+          {
+            "type": "paragraph",
+            "text": "The effect on patients was visible in their mailboxes. Beneficiaries received an average of three orthotic devices as a result of the scheme, and some received as many as a dozen. In one example cited by the Justice Department, a beneficiary was sent a knee brace for a leg that had been amputated at the knee."
+          },
+          {
+            "type": "paragraph",
+            "text": "Unneeded equipment is not a victimless paperwork problem. Each claim drew money from a program that older Americans and people with disabilities depend on, and it was their Medicare coverage that the orders were billed against."
+          },
+          {
+            "type": "heading",
+            "text": "Shell Companies and Straw Owners"
+          },
+          {
+            "type": "paragraph",
+            "text": "Prosecutors showed that Harry took steps to hide where the money came from. He directed brace suppliers, pharmacies and marketers not to pay his telemedicine companies directly. Instead, payments went to shell companies opened in the names of straw owners in the United States and abroad, including in the Dominican Republic. Harry then moved the funds back to his telemedicine businesses, where they were used to pay the physicians writing the orders."
+          },
+          {
+            "type": "paragraph",
+            "text": "He also misrepresented the business to prospective investors, doctors and others. Harry claimed the companies had not received kickbacks and were earning about $10 million a year from fees paid by patients for telemedicine services. In fact, the Justice Department says, their revenue came from illegal kickbacks and bribes."
+          },
+          {
+            "type": "paragraph",
+            "text": "The proceeds funded a lavish lifestyle that included multiple homes, vacations, a 55-foot yacht, a high-end recreational vehicle and a red Ferrari California."
+          },
+          {
+            "type": "heading",
+            "text": "A Case Years in the Making"
+          },
+          {
+            "type": "paragraph",
+            "text": "The verdict closes the trial stage of a case that stretches back to an April 2019 enforcement action in which 24 defendants were charged in connection with brace fraud. Lester Stockett, the chief executive of the AffordADoc telemedicine business and an owner of Video Doctor USA, later pleaded guilty to a kickback conspiracy and money laundering conspiracy, and agreed to pay $200 million in restitution."
+          },
+          {
+            "type": "paragraph",
+            "text": "In August 2021, a federal grand jury in Newark returned a superseding indictment against Harry that put the value of the false claims at more than $784 million. At the time, the Justice Department called it one of the largest Medicare fraud schemes it had ever charged. Another co-defendant, Elliot Loewenstern, had also pleaded guilty by then."
+          },
+          {
+            "type": "heading",
+            "text": "What Happens at Sentencing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sentencing is scheduled for April 22, 2027, in Newark. The health care fraud conspiracy count carries a maximum of 10 years in prison and the money laundering conspiracy count a maximum of 20 years. The conspiracy to defraud the United States carries up to five years, three of the kickback counts up to five years each, and the fourth up to 10 years. A federal judge will decide the actual sentence after weighing the U.S. Sentencing Guidelines and other legal factors."
+          },
+          {
+            "type": "paragraph",
+            "text": "The FBI, the Department of Health and Human Services Office of Inspector General (HHS-OIG) and IRS Criminal Investigation investigated the case, which is being prosecuted by the Health Care Fraud Section of the Justice Department's Fraud Division."
+          },
+          {
+            "type": "heading",
+            "text": "A Wider Push Against Health Care Fraud"
+          },
+          {
+            "type": "paragraph",
+            "text": "The announcement came on the same day the Justice Department unveiled a new Health Care Fraud Task Force in the Southern District of New York, pairing federal prosecutors in Manhattan with the department's Health Care Fraud Section. The unit will target corporate health care fraud, complex financial misconduct and the movement of fraud proceeds through the financial system. The department says its strike force program has charged more than 6,200 defendants with over $45 billion in health care fraud since 2007."
+          },
+          {
+            "type": "paragraph",
+            "text": "For Medicare beneficiaries, the case is a reminder to treat unsolicited offers of \"free\" braces with caution and to check Medicare statements for equipment they never asked for. Suspected fraud can be reported to 1-800-MEDICARE or to the HHS-OIG hotline at 1-800-HHS-TIPS."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 17,
+          "slug": "31-indicted-730-million-aca-obamacare-enrollment-fraud-scheme",
+          "category": "medical-fraud",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/31-indicted-730-million-aca-obamacare-enrollment-fraud-scheme.webp",
+          "date": "December 7, 2026",
+          "author": "Ruth Anselmi",
+          "title": "31 Indicted in Alleged $730 Million ACA Fraud Built on Phantom Enrollees and Fake Brokers",
+          "excerpt": "Federal prosecutors allege that 31 foreign nationals used other people's identities to obtain Missouri broker licenses, then enrolled at least 536,000 fictitious people in subsidized Affordable Care Act plans, drawing about $730 million in premium payments from the U.S. Treasury."
+        },
+        {
+          "id": 15,
+          "slug": "mississippi-businessman-sentenced-10-years-19-million-medicare-brace-fraud",
+          "category": "medical-fraud",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/mississippi-businessman-sentenced-10-years-19-million-medicare-brace-fraud.webp",
+          "date": "November 19, 2026",
+          "author": "Ruth Anselmi",
+          "title": "Mississippi Businessman Sentenced to 10 Years in Prison for $19 Million Medicare Brace Fraud",
+          "excerpt": "Willie De Gibbs, who owned or controlled seven medical equipment companies, was sentenced to 10 years after paying kickbacks for fraudulent doctors' orders and billing Medicare more than $19 million for orthotic braces patients did not need."
+        }
+      ],
+      "sources": [
+        {
+          "label": "HHS Office of Inspector General",
+          "title": "Telemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme",
+          "url": "https://oig.hhs.gov/fraud/enforcement/telemedicine-company-owner-convicted-of-784m-medicare-fraud-for-durable-medicine-equipment-scheme/"
+        },
+        {
+          "label": "Becker's Hospital Review",
+          "title": "Telemedicine company owner convicted in $784M Medicare fraud scheme",
+          "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/telemedicine-company-owner-convicted-in-784m-medicare-fraud-scheme/"
+        },
+        {
+          "label": "U.S. Department of Justice",
+          "title": "Telemedicine Company Owner Charged in Superseding Indictment for $784 Million Health Care Fraud, Illegal Kickback and Tax Evasion Scheme",
+          "url": "https://www.justice.gov/archives/opa/pr/telemedicine-company-owner-charged-superseding-indictment-784-million-health-care-fraud"
+        },
+        {
+          "label": "U.S. Department of Justice",
+          "title": "Owner and Chief Executive Officer of Telemedicine Company Pleads Guilty to $424 Million Conspiracy to Defraud Medicare and Receive Illegal Kickbacks in Exchange for Orders of Durable Medical Equipment",
+          "url": "https://justice.gov/archives/opa/pr/owner-and-chief-executive-officer-telemedicine-company-pleads-guilty-424-million-conspiracy"
+        },
+        {
+          "label": "U.S. Department of Justice",
+          "title": "Justice Department's Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force",
+          "url": "https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force"
+        }
+      ]
+    },
+    {
       "id": 218,
       "slug": "senate-takes-up-house-stopgap-avert-shutdown-thune-drops-year-end-package",
       "category": "govt",

@@ -791,6 +791,40 @@
   },
   "newsCards": [
     {
+      "id": 19,
+      "slug": "florida-louisiana-practices-5-million-cranial-ultrasound-fraud-settlement",
+      "category": "medical-fraud",
+      "categoryLabel": "Medical Fraud",
+      "date": "December 15, 2026",
+      "title": "Florida and Louisiana Practices to Pay Over $5 Million in Alleged Cranial Ultrasound Fraud",
+      "author": "Ruth Anselmi",
+      "excerpt": "Two eye care practices and two affiliated radiology practices have agreed to pay more than $5 million to resolve allegations that they billed Medicare and Medicaid for unnecessary brain blood-flow ultrasounds through a kickback arrangement with a testing company.",
+      "image": "/florida-louisiana-practices-5-million-cranial-ultrasound-fraud-settlement.webp",
+      "tags": [
+        {
+          "label": "Medical Fraud",
+          "color": "bg-[#e91e63]"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "florida-telemedicine-owner-convicted-784-million-medicare-brace-fraud",
+      "category": "medical-fraud",
+      "categoryLabel": "Medical Fraud",
+      "date": "December 10, 2026",
+      "title": "Florida Telemedicine Owner Convicted in $784 Million Medicare Brace Fraud Scheme",
+      "author": "Ruth Anselmi",
+      "excerpt": "A federal jury in New Jersey has convicted Creaghan Harry, a Florida telemedicine company owner, over a kickback scheme that used overseas call centers to push unneeded orthotic braces on elderly and disabled Americans, leading to more than $784 million in Medicare billing.",
+      "image": "/florida-telemedicine-owner-convicted-784-million-medicare-brace-fraud.webp",
+      "tags": [
+        {
+          "label": "Medical Fraud",
+          "color": "bg-[#e91e63]"
+        }
+      ]
+    },
+    {
       "id": 17,
       "slug": "31-indicted-730-million-aca-obamacare-enrollment-fraud-scheme",
       "category": "medical-fraud",
