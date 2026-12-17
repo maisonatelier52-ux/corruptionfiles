@@ -1,6 +1,341 @@
 {
   "articles": [
     {
+      "id": 615,
+      "slug": "thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari",
+      "category": "eco",
+      "categoryLabel": "Environmental Exploitation",
+      "categoryColor": "bg-[#2196f3]",
+      "metaTitle": "Thyssenkrupp Bought Tin From Amazon Miner Under Probe",
+      "metaDescription": "Thyssenkrupp imported tin from Brazil's Mineração Taboca while authorities investigated suspected river pollution in Waimiri Atroari Indigenous Land.",
+      "metaKeywords": [
+        "Thyssenkrupp",
+        "Mineração Taboca",
+        "Amazon tin mining",
+        "Waimiri Atroari",
+        "Pitinga mine",
+        "Brazil river pollution",
+        "supply chain due diligence",
+        "cassiterite",
+        "Indigenous land",
+        "Ipaam fine"
+      ],
+      "heading": "Thyssenkrupp Bought Tin From Amazon Miner Under Pollution Investigation",
+      "excerpt": "German steel group Thyssenkrupp kept importing tin from Brazil's Mineração Taboca while authorities investigated suspected river pollution in Waimiri Atroari Indigenous Land.",
+      "date": "December 17, 2026",
+      "image": "/thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari.webp",
+      "heroImage": "/thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari.webp",
+      "alt": "A muddy river winding through Amazon rainforest beside an open-pit tin mine, with stacked tin ingots in the foreground.",
+      "author": {
+        "name": "Thomas Aldgate",
+        "slug": "thomas-aldgate",
+        "avatar": "/thomas-aldgate.webp",
+        "bio": "Thomas has filed dispatches from mining towns, river communities, and coastal villages where the damage tends to arrive before the permits do. With a background in environmental law and fifteen years of field reporting, he specializes in tracing the money behind extraction projects.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "German industrial group Thyssenkrupp has been buying tin from a Brazilian mining company that is under investigation, and has been fined, over pollution of rivers in Indigenous territory in the Amazon. A joint investigation by Repórter Brasil and Deutsche Welle (DW), supported by the Pulitzer Center and published on December 16, traced shipments from Mineração Taboca to Thyssenkrupp's packaging steel operations in Germany."
+          },
+          {
+            "type": "paragraph",
+            "text": "Taboca has run the Pitinga mine in Amazonas state since 1982. Indigenous leaders believe waste from the operation has contaminated waterways in the Waimiri Atroari Indigenous Land, home to more than 2,300 people in 95 villages. The company denies that any link to its operations has been proven."
+          },
+          {
+            "type": "heading",
+            "text": "Shipments Continued Through the Investigations"
+          },
+          {
+            "type": "paragraph",
+            "text": "Export records reviewed by DW show at least ten shipments of tin ingots from Taboca to Thyssenkrupp Rasselstein between May and September 2026, after federal prosecutors had announced a renewed effort to investigate. One cargo of about 74 tonnes left the port of Santos in September bound for Andernach. In 2025, Taboca shipped at least 670 tonnes to the German group."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thyssenkrupp uses the metal to coat packaging such as food, beverage and chemical cans, which are sold in more than 80 countries. The company describes itself as a pioneer in lower-carbon steel and has been investing heavily in \"green steel\" technology."
+          },
+          {
+            "type": "heading",
+            "text": "Police and Prosecutors Examine the River"
+          },
+          {
+            "type": "paragraph",
+            "text": "Brazil's Federal Prosecution Service and Federal Police are both investigating whether extracting cassiterite, the ore used to make tin, has released toxic metals into the environment. The prosecutors' civil inquiry gained ground last year after chemical testing detected lead, arsenic and other potentially hazardous substances in a stream feeding the Alalaú River, the main waterway in the Indigenous territory."
+          },
+          {
+            "type": "paragraph",
+            "text": "André Porreca, the prosecutor leading that inquiry, told the reporters: \"I have absolutely no doubt that environmental damage has occurred.\" The inquiry is examining the company's potential responsibility, and no court has ruled on the allegations."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Federal Police opened a criminal investigation in July, following Indigenous reports of a suspected new wave of pollution. Residents said they had seen heavy mud with a strong smell from April onwards, along with dead river dolphins, turtles and fish. An independent analysis commissioned by Indigenous people had also found worrying levels of lead, zinc and arsenic in water and sediment near the mining complex."
+          },
+          {
+            "type": "heading",
+            "text": "Fines and a Long History of Complaints"
+          },
+          {
+            "type": "paragraph",
+            "text": "In July, the Amazonas state environmental agency, Ipaam, fined Taboca 22.5 million reais for discharging waste into the river in breach of permitted standards. The agency told the reporters it issued six fines totalling 25 million reais between 2019 and 2026. Brazil's federal environmental agency, Ibama, fined the company 2 million reais in 2006 for water pollution affecting a biological reserve and the Indigenous land, and that penalty has been paid."
+          },
+          {
+            "type": "paragraph",
+            "text": "Complaints about the mine date back to the 1980s. Prosecutors reached agreements with the company in 2014 and 2019 intended to address damage and risks linked to the operation. Taboca was acquired in 2024 by China Nonferrous Metal Mining, a Chinese state-owned group, for $340 million, and it plans to expand production at Pitinga to meet demand for critical minerals."
+          },
+          {
+            "type": "heading",
+            "text": "What the Companies Say"
+          },
+          {
+            "type": "paragraph",
+            "text": "Taboca says there is no technical or scientific conclusion showing that its operations caused any change in water quality. It says it has filed an administrative defense against the state fine and that its dams are regularly inspected, monitored and safe. In April, the company also signed a 12 million reais cooperation agreement with the Indigenous association."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thyssenkrupp says it takes the allegations very seriously and has received further information from its supplier, which is now under review. The group says Taboca has been audited several times by independent external auditors, most recently in March 2025, with no environmental, labor or social violations identified. It acknowledged that those past audits cannot settle the current allegations."
+          },
+          {
+            "type": "heading",
+            "text": "A Test for Germany's Supply Chain Law"
+          },
+          {
+            "type": "paragraph",
+            "text": "The group's supplier code of conduct requires business partners to avoid harmful water and soil pollution, and allows Thyssenkrupp to end relationships with firms that fail to comply. Taboca nevertheless remains on its supplier list."
+          },
+          {
+            "type": "paragraph",
+            "text": "Germany's Supply Chain Due Diligence Act, in force since January 2023, requires large companies to identify and address environmental and human rights risks among suppliers. The regulator can order corrective measures, impose fines and, in serious cases, bar firms from public tenders. Johanna Sydow of the Heinrich Böll Foundation argued that the available evidence should have alerted Thyssenkrupp to the risks. Experts consulted by the reporters said the company may have breached both its own code and the law, though no authority has found that it did."
+          },
+          {
+            "type": "paragraph",
+            "text": "For the Waimiri Atroari, the concern is more immediate. Community members say they bathe and fish in the affected river, and they want to know whether the water their children depend on is safe."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 614,
+          "slug": "dow-hahnville-record-dioxane-release-mississippi-river-drinking-water",
+          "category": "eco",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/dow-hahnville-record-dioxane-release-mississippi-river-drinking-water.webp",
+          "date": "December 9, 2026",
+          "author": "Thomas Aldgate",
+          "title": "Dow Plant Released Record 40 Tons of Likely Carcinogen Into Air and Mississippi River, Investigation Finds",
+          "excerpt": "A Floodlight and Guardian investigation found a Dow plant outside New Orleans released more than 40 tons of the likely carcinogen 1,4-dioxane into the air and the Mississippi River in 2024, upstream of drinking water for about a million Louisianans, with no fine issued so far."
+        },
+        {
+          "id": 606,
+          "slug": "eu-critical-minerals-mining-water-stressed-regions",
+          "category": "eco",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/eu-critical-minerals-mining-water-stressed-regions.webp",
+          "date": "June 20, 2026",
+          "author": "Thomas Aldgate",
+          "title": "EU pushes critical raw materials mining expansion in water-stressed regions, raising environmental concerns",
+          "excerpt": "The European Commission plans to rewrite the EU's flagship water protection law to fast-track critical minerals mines, despite more than half of the 33 strategic projects being located in areas that have been drying over the past two decades, analysis has found."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repórter Brasil",
+          "title": "German steel giant imports tin from mining company under investigation for polluting Indigenous land in the Amazon",
+          "url": "https://reporterbrasil.org.br/2026/12/german-steel-giant-imports-mining-polluting-indigenous-amazon/"
+        },
+        {
+          "label": "DW via WOL",
+          "title": "Thyssenkrupp imports Amazon tin amid Brazil pollution probe",
+          "url": "https://www.wol.com/2026/12/16/thyssenkrupp-imports-amazon-tin-amid-brazil-pollution-probe/"
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "slug": "house-rejects-defense-bill-ndaa-third-time-65-year-streak",
+      "category": "govt",
+      "categoryLabel": "Government",
+      "categoryColor": "bg-[#ff9800]",
+      "metaTitle": "House Rejects $1.15 Trillion Defense Bill in 205-216 Vote",
+      "metaDescription": "The House rejected the $1.15 trillion NDAA 205-216, putting a troop pay raise on hold and a 65-year streak of passing the defense bill at risk.",
+      "metaKeywords": [
+        "NDAA 2027",
+        "National Defense Authorization Act",
+        "House defense bill vote",
+        "troop pay raise",
+        "Iran war",
+        "Mike Rogers",
+        "Adam Smith",
+        "Jack Reed",
+        "John Thune",
+        "H.R. 11244"
+      ],
+      "heading": "House Rejects $1.15 Trillion Defense Bill, Putting 65-Year NDAA Streak at Risk",
+      "excerpt": "The House voted 205-216 to reject the annual defense policy bill, its third setback this month, leaving a troop pay raise on hold and Congress's 65-year passage record in doubt.",
+      "date": "December 17, 2026",
+      "image": "/house-rejects-defense-bill-ndaa-third-time-65-year-streak.webp",
+      "heroImage": "/house-rejects-defense-bill-ndaa-third-time-65-year-streak.webp",
+      "alt": "The U.S. Capitol at dusk behind a thick defense policy bill and a roll call board showing a 205 to 216 vote, illustrating the failed House vote.",
+      "author": {
+        "name": "Margaret Holloway",
+        "slug": "margaret-holloway",
+        "avatar": "/margaret-holloway.webp",
+        "bio": "Margaret spent fourteen years covering the Hill before she stopped believing in coincidences. A former congressional staffer turned investigative journalist, she has sat in more closed-door briefings than she cares to count and developed a particular eye for what gets left out of the official record.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The House on Wednesday voted down the $1.15 trillion National Defense Authorization Act (NDAA) for fiscal 2027, a defeat that leaves one of Washington's most dependable annual bills in serious trouble with only days left in this Congress. The measure, H.R. 11244, failed 205 to 216. Congress has enacted an NDAA every year since 1961, and Roll Call reported that no Congress in the last 65 fiscal years has failed to clear one."
+          },
+          {
+            "type": "paragraph",
+            "text": "It was the third time this month that the bill stalled on the House floor. Procedural rules needed to open debate failed on December 10 and again on Tuesday, December 15."
+          },
+          {
+            "type": "heading",
+            "text": "A Fast-Track Gamble That Fell Short"
+          },
+          {
+            "type": "paragraph",
+            "text": "With the usual route blocked, House leaders brought the bill up under suspension of the rules. That shortcut bars amendments but requires a two-thirds majority, which meant Republicans needed substantial Democratic support. They did not come close, and the bill missed even a simple majority."
+          },
+          {
+            "type": "paragraph",
+            "text": "Republicans backed the measure 200 to 15. Only four Democrats voted for it, joined by Representative Kevin Kiley of California, an independent. The Republican majority is narrow, at 218 seats to 213, and a handful of fiscal conservatives have objected to raising military spending while federal deficits remain very large, Reuters reported."
+          },
+          {
+            "type": "heading",
+            "text": "The Iran War at the Center of the Fight"
+          },
+          {
+            "type": "paragraph",
+            "text": "The main obstacle is the war with Iran, which President Donald Trump began alongside Israel on February 28 without seeking authorization from Congress. Most Democrats oppose authorizing a record level of defense spending in a bill that places no limits on the conflict."
+          },
+          {
+            "type": "paragraph",
+            "text": "Representative Adam Smith of Washington, the top Democrat on the House Armed Services Committee and its incoming chairman, also raised concerns on the floor about lethal strikes on alleged drug boats and the firing of senior military officers. He argued that the Pentagon has not given lawmakers the information they need to carry out oversight, while still expecting Congress to approve the money."
+          },
+          {
+            "type": "paragraph",
+            "text": "The vote is also a setback for Defense Secretary Pete Hegseth, who has pushed for a large increase in military spending while drawing criticism from members of both parties over the unpopular war."
+          },
+          {
+            "type": "heading",
+            "text": "What Supporters Say Is at Stake"
+          },
+          {
+            "type": "paragraph",
+            "text": "House Armed Services Chairman Mike Rogers, an Alabama Republican, defended the bill on the floor by pointing to provisions beyond the Pentagon budget. They include export controls meant to stop advanced artificial intelligence chips from being smuggled to China, and a package of crime measures aimed at organized retail theft, fentanyl trafficking and child sexual exploitation, The Hill reported."
+          },
+          {
+            "type": "paragraph",
+            "text": "After the vote, Rogers wrote on X that Democrats and several Republicans had now \"blocked a pay raise for the troops 3 times,\" and said he hoped Trump, Speaker Mike Johnson and Senate Majority Leader John Thune could find a way forward."
+          },
+          {
+            "type": "heading",
+            "text": "What Happens If the Bill Does Not Pass"
+          },
+          {
+            "type": "paragraph",
+            "text": "A failed NDAA would not shut down the Pentagon. The bill authorizes defense programs but does not fund them, and Congress provides that money through separate spending legislation. Reuters reported, however, that troop pay increases, new construction projects and new policy provisions would be put on hold."
+          },
+          {
+            "type": "paragraph",
+            "text": "Senator Jack Reed of Rhode Island, the incoming Democratic chairman of the Senate Armed Services Committee, has warned that special pay authorities, bonuses and military construction projects depend on the authorization. On Tuesday he argued on the Senate floor that sinking the bill would not bring the war to an end. Defense contractors such as Lockheed Martin and RTX also follow the legislation closely."
+          },
+          {
+            "type": "heading",
+            "text": "The Senate Is the Next Test"
+          },
+          {
+            "type": "paragraph",
+            "text": "Senate leaders have said they might schedule a vote on their own version, which is largely similar to the House bill, in the coming days. Johnson has told House members to be ready to return on 72 hours' notice before January 3 if a major vote is needed."
+          },
+          {
+            "type": "paragraph",
+            "text": "The path there is far from clear. Most Senate Democrats oppose the bill over the war. Thune indicated that passage would require significant changes to the text and agreement from the White House, and said he saw no apparent route to bipartisan language limiting the conflict."
+          },
+          {
+            "type": "paragraph",
+            "text": "Negotiators had been exploring a deal that would pair restrictions on Iran war spending with a supplemental funding package. By Wednesday those talks appeared to be collapsing. Senator Patty Murray of Washington, the incoming Appropriations Committee chair, said the supplemental negotiations were over, and Senator Tim Kaine of Virginia said that without a funding agreement there was little chance of any war restrictions becoming law."
+          },
+          {
+            "type": "paragraph",
+            "text": "Reed has urged the Senate to take up its own bill as soon as possible even if the House leaves town, and told The Hill that \"we're working on it.\""
+          },
+          {
+            "type": "heading",
+            "text": "A Slimmed-Down Bill or a January Restart"
+          },
+          {
+            "type": "paragraph",
+            "text": "Two fallback options are now being discussed. One is a \"skinny\" NDAA that renews essential authorities and provides raises for service members without the rest of the roughly 4,000-page package. Smith said during Wednesday's debate that he disliked being at that point but would support such a measure."
+          },
+          {
+            "type": "paragraph",
+            "text": "The other is to start again in January, when Democrats will control both chambers after winning November's midterm elections. That would give them far more say over the bill's contents, including any limits on the Iran war. For now, service members and defense planners are left waiting to learn whether a 65-year record ends with this Congress."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 218,
+          "slug": "senate-takes-up-house-stopgap-avert-shutdown-thune-drops-year-end-package",
+          "category": "govt",
+          "categoryColor": "bg-[#ff9800]",
+          "secondaryColor": "bg-[#ff9800]",
+          "image": "/senate-takes-up-house-stopgap-avert-shutdown-thune-drops-year-end-package.webp",
+          "date": "December 11, 2026",
+          "author": "Margaret Holloway",
+          "title": "Senate Turns to House Stopgap to Avert Shutdown as Thune Drops Year-End Package",
+          "excerpt": "With federal funding due to lapse at midnight Friday, Senate Majority Leader John Thune has dropped his sweeping year-end package and teed up a vote on the House's narrower stopgap, leaving the farm bill, defense policy and surveillance renewal in doubt."
+        },
+        {
+          "id": 217,
+          "slug": "democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires",
+          "category": "govt",
+          "categoryColor": "bg-[#ff9800]",
+          "secondaryColor": "bg-[#ff9800]",
+          "image": "/democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires.webp",
+          "date": "November 29, 2026",
+          "author": "Margaret Holloway",
+          "title": "Democrats Prepare 2027 Investigations Into Trump-Allied Tech and Crypto Billionaires",
+          "excerpt": "Incoming Democratic committee chairs are planning House and Senate investigations in 2027 into Elon Musk, Jensen Huang and Changpeng Zhao, even as the White House warns lawmakers that aggressive oversight could draw criminal scrutiny of their own."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Roll Call",
+          "title": "NDAA is knocked down again in the House",
+          "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
+        },
+        {
+          "label": "Reuters via The Gazette",
+          "title": "U.S. House rejects defense policy bill, NDAA may fail for first time",
+          "url": "https://gazette.com/2026/12/16/u-s-house-rejects-defense-policy-bill-ndaa-may-fail-for-first-time/"
+        },
+        {
+          "label": "The Hill",
+          "title": "House rejects $1.15 trillion annual defense policy bill for a third time",
+          "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/"
+        }
+      ]
+    },
+    {
       "id": 19,
       "slug": "florida-louisiana-practices-5-million-cranial-ultrasound-fraud-settlement",
       "category": "medical-fraud",

@@ -1,6 +1,18 @@
 {
   "politicsNews": [
     {
+      "id": 219,
+      "slug": "house-rejects-defense-bill-ndaa-third-time-65-year-streak",
+      "category": "govt",
+      "image": "/house-rejects-defense-bill-ndaa-third-time-65-year-streak.webp",
+      "categoryLabel": "Government",
+      "categoryColor": "bg-[#ff9800]",
+      "date": "December 17, 2026",
+      "author": "Margaret Holloway",
+      "title": "House Rejects $1.15 Trillion Defense Bill, Putting 65-Year NDAA Streak at Risk",
+      "description": "The House voted 205-216 to reject the annual defense policy bill, its third setback this month, leaving a troop pay raise on hold and Congress's 65-year passage record in doubt."
+    },
+    {
       "id": 218,
       "slug": "senate-takes-up-house-stopgap-avert-shutdown-thune-drops-year-end-package",
       "category": "govt",
@@ -23,7 +35,9 @@
       "author": "Margaret Holloway",
       "title": "Democrats Prepare 2027 Investigations Into Trump-Allied Tech and Crypto Billionaires",
       "description": "Democrats who won Congress are planning 2027 investigations into Musk, Huang and crypto figures tied to Trump, as the White House warns of possible criminal scrutiny."
-    },
+    }
+  ],
+  "secondaryNews": [
     {
       "id": 216,
       "slug": "van-hollen-challenges-schumer-senate-democrats-leadership-showdown",
@@ -35,9 +49,7 @@
       "author": "Margaret Holloway",
       "title": "Senate Democrats Brace for Leadership Showdown as Van Hollen Challenges Schumer",
       "description": "Democrats won the Senate in November, but Sen. Chris Van Hollen is now challenging Chuck Schumer for leader, setting up a December 1 secret-ballot vote."
-    }
-  ],
-  "secondaryNews": [
+    },
     {
       "id": 215,
       "slug": "senate-confirms-anna-st-john-fifth-circuit-republicans-race-to-fill-courts",
@@ -1272,14 +1284,14 @@
   ],
   "discoveryRight": [
     {
-      "id": 505,
-      "slug": "unicef-report-children-climate-hazards-2026",
-      "image": "/unicef-report-children-climate-hazards-2026.webp",
+      "id": 615,
+      "slug": "thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari",
+      "image": "/thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari.webp",
       "category": "eco",
       "categoryLabel": "Environmental Exploitation",
       "categoryColor": "bg-[#2196f3]",
-      "title": "UNICEF Report Warns Nearly All Children Face Climate-Related Hazards",
-      "date": "June 18, 2026",
+      "title": "Thyssenkrupp Bought Tin From Amazon Miner Under Pollution Investigation",
+      "date": "December 17, 2026",
       "author": "Thomas Aldgate"
     },
     {
@@ -1353,6 +1365,17 @@
       "categoryLabel": "Environmental Exploitation",
       "categoryColor": "bg-[#2196f3]",
       "date": "June 9, 2026",
+      "author": "Thomas Aldgate"
+    },
+    {
+      "id": 505,
+      "slug": "unicef-report-children-climate-hazards-2026",
+      "image": "/unicef-report-children-climate-hazards-2026.webp",
+      "category": "eco",
+      "categoryLabel": "Environmental Exploitation",
+      "categoryColor": "bg-[#2196f3]",
+      "title": "UNICEF Report Warns Nearly All Children Face Climate-Related Hazards",
+      "date": "June 18, 2026",
       "author": "Thomas Aldgate"
     }
   ],
