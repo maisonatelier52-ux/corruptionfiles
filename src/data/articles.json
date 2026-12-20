@@ -1,6 +1,348 @@
 {
   "articles": [
     {
+      "id": 220,
+      "slug": "congress-overrides-trump-veto-epstein-files-transparency-act-ii-doj-court-fight",
+      "category": "govt",
+      "categoryLabel": "Government",
+      "categoryColor": "bg-[#ff9800]",
+      "metaTitle": "Congress Overrides Trump Veto on Epstein Files Bill",
+      "metaDescription": "The House (415-5) and Senate (98-1) overrode Trump's veto of the Epstein Files Transparency Act II. The DOJ says it will challenge the law in court.",
+      "metaKeywords": [
+        "Epstein Files Transparency Act II",
+        "Trump veto override",
+        "Epstein files",
+        "Todd Blanche",
+        "Thomas Massie",
+        "Jeff Merkley",
+        "Justice Department lawsuit",
+        "Gentner Drummond",
+        "Congress veto override",
+        "Epstein survivors lawsuit"
+      ],
+      "heading": "Congress Overrides Trump's Veto of Epstein Files Bill as Justice Department Prepares Court Fight",
+      "excerpt": "The House voted 415-5 and the Senate 98-1 to override Trump's veto of the Epstein Files Transparency Act II, and the first lawsuits under the new law were filed within hours as the Justice Department vows to challenge it.",
+      "date": "December 20, 2026",
+      "image": "/congress-overrides-trump-veto-epstein-files-transparency-act-ii-doj-court-fight.webp",
+      "heroImage": "/congress-overrides-trump-veto-epstein-files-transparency-act-ii-doj-court-fight.webp",
+      "alt": "The U.S. Capitol dome at dusk with a stack of sealed case files and a vote tally board reading 415 to 5, illustrating Congress overriding the president's veto of the Epstein files bill.",
+      "author": {
+        "name": "Margaret Holloway",
+        "slug": "margaret-holloway",
+        "avatar": "/margaret-holloway.webp",
+        "bio": "Margaret spent fourteen years covering the Hill before she stopped believing in coincidences. A former congressional staffer turned investigative journalist, she has sat in more closed-door briefings than she cares to count and developed a particular eye for what gets left out of the official record.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Congress on Thursday overrode President Donald Trump's veto of the Epstein Files Transparency Act II, turning a bill meant to force the Justice Department to disclose more of its Jeffrey Epstein records into law over the president's objection. The House voted 415 to 5 to override, and the Senate followed a few hours later with a 98-to-1 vote, each far above the two-thirds majority the Constitution requires."
+          },
+          {
+            "type": "paragraph",
+            "text": "Axios reported that it is the first successful override of a Trump veto in his second term and the first time Congress has overridden any presidential veto since January 2021. NBC News reported that the House tally was the most lopsided veto-override vote since at least 1913, when the chamber grew to 435 members."
+          },
+          {
+            "type": "heading",
+            "text": "A Veto Issued Minutes Before the Deadline"
+          },
+          {
+            "type": "paragraph",
+            "text": "The bill had cleared Congress by overwhelming margins earlier this month. CBS News reported that it passed the House 419 to 4 on December 1 and won unanimous approval in the Senate a day later. The White House stayed quiet about Trump's position until late Wednesday evening, when he told the House he was vetoing the measure less than an hour before it would have become law without his signature."
+          },
+          {
+            "type": "paragraph",
+            "text": "In a lengthy message, Trump called the bill a \"disaster\" and a diversion by Democrats, argued that the Justice Department had already released every file it is legally allowed to make public, and warned that the measure would expose the identities of Epstein's survivors. Axios counted the statement at 1,553 words. After Congress defied him, Trump wrote on Truth Social that he would veto the bill again if it were resubmitted, although CBS News noted that a president cannot veto a bill a second time once Congress has overridden him."
+          },
+          {
+            "type": "heading",
+            "text": "Republicans Break With the President"
+          },
+          {
+            "type": "paragraph",
+            "text": "Only six lawmakers voted to sustain the veto, and all of them were Republicans: Representatives Andy Ogles of Tennessee, Tom McClintock of California, John Rutherford of Florida, Clay Higgins of Louisiana and Chuck Edwards of North Carolina, and Senator Tommy Tuberville of Alabama. Axios noted that Edwards, Ogles and Tuberville will not be returning in the next Congress."
+          },
+          {
+            "type": "paragraph",
+            "text": "The veto drew immediate criticism from within the president's own party. House Oversight Chairman James Comer, who led the congressional investigation into Epstein, told Axios he would not have done it in Trump's place, and Senator Tom Cotton said on X that he strongly disagreed with the decision. Senate Majority Leader John Thune said he did not understand why Trump chose to veto the bill, NBC News reported."
+          },
+          {
+            "type": "paragraph",
+            "text": "Representative Thomas Massie, the Kentucky Republican who secured the support needed to force a House vote on the follow-up bill, said on the House floor that the fight was not Republican versus Democrat but \"good versus evil.\" Senator Jeff Merkley, the Oregon Democrat who led the push in the Senate, said the \"Epstein cover-up is coming to an end.\""
+          },
+          {
+            "type": "heading",
+            "text": "What the New Law Does"
+          },
+          {
+            "type": "paragraph",
+            "text": "The act builds on the first Epstein Files Transparency Act, which Trump signed in 2025 and which required the Justice Department to publish unclassified federal records on Epstein and his associate Ghislaine Maxwell. According to CBS News, the department said it identified more than 6 million pages of material and released more than 3.5 million of them. Roughly half were held back because they contained survivors' personal information, were duplicates or were covered by privileges. Massie and Democratic Representative Ro Khanna, who co-sponsored the original law, accused the administration of violating it by withholding or over-redacting files."
+          },
+          {
+            "type": "paragraph",
+            "text": "The follow-up law prohibits the department from withholding, delaying or redacting a file on the basis of certain privileges, including attorney-client and work-product privilege. It also allows Epstein survivors, state attorneys general and members of Congress to sue the Justice Department in federal court if it fails to comply with the original law."
+          },
+          {
+            "type": "heading",
+            "text": "The Fight Moves to the Courts"
+          },
+          {
+            "type": "paragraph",
+            "text": "The first lawsuits arrived within hours. CBS News reported that Lara Blume McGee, a survivor of Epstein's abuse, sued in Washington, D.C., on Thursday, and that three women filed a class action in New York the same day. Oklahoma Attorney General Gentner Drummond, a Republican, sued the Justice Department in federal court in Tulsa on Friday, arguing that the state has a direct stake because records the department did release describe Oklahoma women who were allegedly recruited, transported or assaulted. The New York and Oklahoma cases ask judges to declare that the department violated the 2025 law and to order the release of any remaining files. Drummond said the state is not seeking survivors' personally identifying information."
+          },
+          {
+            "type": "paragraph",
+            "text": "The administration has said it will resist. Attorney General Todd Blanche told reporters on Thursday that there are parts of the statute the department will have to fight in court, and predicted the law would be heavily litigated in the coming months. Reuters reported that the administration plans to raise constitutional objections and may take a challenge to the Supreme Court, and that Trump has discussed directing the Justice Department to examine whether the administration could claim executive privilege over certain records."
+          },
+          {
+            "type": "paragraph",
+            "text": "In a letter to Republican congressional leaders on Tuesday, Blanche and White House counsel Will Scharf argued that the law violates the separation of powers by trying to waive constitutionally rooted executive privileges through legislation. They also said state and local officials lack standing to sue in federal court and that allowing them to sue federal officials conflicts with the Supremacy Clause. Blanche also said the department had offered Congress an alternative that would stiffen penalties for federal sex trafficking crimes and remove provisions it considers unlawful, according to Reuters."
+          },
+          {
+            "type": "heading",
+            "text": "What Comes Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "A Justice Department challenge would put the administration directly at odds with a Republican-led Congress that has rarely defied the president, Reuters noted. The dispute is also likely to follow lawmakers into the new year. Axios reported that access to the government's Epstein files is poised to be a major focus of congressional investigations in 2027, with Democrats, who take control of Congress in January, already having laid out a roadmap for deeper inquiries."
+          },
+          {
+            "type": "paragraph",
+            "text": "For now, the practical question is how quickly courts can act. The law gives survivors, state prosecutors and lawmakers a legal path to demand the remaining records, but the Justice Department can contest each case, and the outcome will determine how much of the withheld material the public ultimately sees."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 219,
+          "slug": "house-rejects-defense-bill-ndaa-third-time-65-year-streak",
+          "category": "govt",
+          "categoryColor": "bg-[#ff9800]",
+          "secondaryColor": "bg-[#ff9800]",
+          "image": "/house-rejects-defense-bill-ndaa-third-time-65-year-streak.webp",
+          "date": "December 17, 2026",
+          "author": "Margaret Holloway",
+          "title": "House Rejects $1.15 Trillion Defense Bill, Putting 65-Year NDAA Streak at Risk",
+          "excerpt": "The House voted 205-216 to reject the annual defense policy bill, its third setback this month, leaving a troop pay raise on hold and Congress's 65-year passage record in doubt."
+        },
+        {
+          "id": 217,
+          "slug": "democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires",
+          "category": "govt",
+          "categoryColor": "bg-[#ff9800]",
+          "secondaryColor": "bg-[#ff9800]",
+          "image": "/democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires.webp",
+          "date": "November 29, 2026",
+          "author": "Margaret Holloway",
+          "title": "Democrats Prepare 2027 Investigations Into Trump-Allied Tech and Crypto Billionaires",
+          "excerpt": "Incoming Democratic committee chairs are planning House and Senate investigations in 2027 into Elon Musk, Jensen Huang and Changpeng Zhao, even as the White House warns lawmakers that aggressive oversight could draw criminal scrutiny of their own."
+        }
+      ],
+      "sources": [
+        {
+          "label": "CBS News",
+          "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+        },
+        {
+          "label": "CBS News",
+          "title": "First lawsuits filed under new Epstein records law enacted despite Trump's veto",
+          "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/"
+        },
+        {
+          "label": "Axios",
+          "title": "Congress overrides Trump's Epstein veto",
+          "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+        },
+        {
+          "label": "NBC News",
+          "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+        },
+        {
+          "label": "NPR",
+          "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+        },
+        {
+          "label": "Reuters via StreetInsider",
+          "title": "DOJ threatens to challenge Epstein files law after Congress defies Trump",
+          "url": "https://www.streetinsider.com/Reuters/US+Justice+Dept+may+challenge+new+Epstein+bill%2C+Blanche+says/27489979.html"
+        }
+      ]
+    },
+    {
+      "id": 817,
+      "slug": "flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence",
+      "category": "tech",
+      "categoryLabel": "Big Tech & Surveillance",
+      "categoryColor": "bg-[#00008b]",
+      "metaTitle": "Flock to Delete Police Search Logs That Exposed Misuse",
+      "metaDescription": "Flock will erase pre-2025 police search audit logs on January 1, 2027 and cap retention at two years, as the ACLU warns of lost evidence of misconduct.",
+      "metaKeywords": [
+        "Flock Safety",
+        "Flock audit logs",
+        "license plate readers",
+        "ALPR surveillance",
+        "police misuse",
+        "ACLU Chad Marlow",
+        "404 Media",
+        "USA TODAY Flock investigation",
+        "Have I Been Flocked",
+        "audit log retention"
+      ],
+      "heading": "Flock Will Delete Police Search Logs That Exposed License Plate Camera Misuse as Critics Warn of Lost Evidence",
+      "excerpt": "Flock Safety will permanently delete pre-2025 police search audit logs on January 1, 2027 and purge all logs after two years, a change the ACLU says will destroy evidence of police misconduct.",
+      "date": "December 20, 2026",
+      "image": "/flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence.webp",
+      "heroImage": "/flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence.webp",
+      "alt": "A pole-mounted license plate reader camera over a city street at night, with a long ledger of search records dissolving into digital static beside it, illustrating Flock deleting its police search audit logs.",
+      "author": {
+        "name": "Simone Varlette",
+        "slug": "simone-varlette",
+        "avatar": "/simone-varlette2.webp",
+        "bio": "Simone worked in network security for six years before she realized the bigger threat wasn't coming from outside corporate firewalls. She now writes about the companies that have built entire business models on the quiet collection of personal data.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Flock Safety, the company behind one of the largest license plate reader networks in the United States, has told its customers it will permanently erase the records that show how police use its cameras. Starting January 1, 2027, the company will delete audit logs dated before 2025 and will automatically purge every search and video audit log after two years, ending a practice of keeping them indefinitely. The ACLU, police accountability researchers and at least one sheriff have warned that the change will destroy evidence of misconduct."
+          },
+          {
+            "type": "paragraph",
+            "text": "The policy was announced in a company blog post on December 16 and drew wide attention two days later after reporting by 404 Media and USA TODAY. Together with the ACLU's demand that the company reverse course, it has pushed one of the surveillance industry's most scrutinized firms into another fight over transparency."
+          },
+          {
+            "type": "heading",
+            "text": "What Flock Is Deleting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Audit logs record the date, time and stated reason for every search an officer runs through Flock's platform. According to the company's announcement, \"audit logs dated before January 1, 2025, will be permanently deleted\" on January 1, 2027, and logs created after that date will be removed once they are two years old. Flock says it has built bulk export tools so agencies can download and keep their own copies, and that search logging itself is not changing during the retention period."
+          },
+          {
+            "type": "paragraph",
+            "text": "Flock presented the move as a response to a patchwork of state laws. It pointed out that Virginia requires license plate reader audit logs to be deleted after two years, with exceptions for ongoing investigations and legal proceedings, while Utah requires law enforcement agencies to keep certain search records for at least five years. The company also described defined retention periods as a responsible data-management practice. Even so, it acknowledged in the same post that historical audit logs can play an important role in identifying and investigating misuse."
+          },
+          {
+            "type": "heading",
+            "text": "Why the Logs Matter"
+          },
+          {
+            "type": "paragraph",
+            "text": "These records have become the main way the public learns what police do with the cameras. In May 2025, 404 Media used audit logs obtained through public records requests to show local officers running searches on behalf of immigration enforcement and hunting for a woman who had self-administered an abortion. Later reporting linked the same records to officers who used Flock to stalk former partners. Websites such as Have I Been Flocked? now compile logs released by police departments, and the disclosures have helped push more cities to drop their Flock contracts."
+          },
+          {
+            "type": "paragraph",
+            "text": "USA TODAY built a database of audit logs covering 81 million Flock searches by officers from about 6,400 police agencies since 2023. Its reporters used the data to identify alleged misuse by at least 42 officers, many of whom were arrested, fired or suspended, including one who was convicted and sentenced to five years in prison. The newspaper reported that officers have typed reasons such as \"because\" and \"lol\" to justify searches, and that Flock's changes make similar future analyses virtually impossible."
+          },
+          {
+            "type": "heading",
+            "text": "Critics Allege Lost Evidence"
+          },
+          {
+            "type": "paragraph",
+            "text": "Chad Marlow, a senior policy counsel at the ACLU who studies Flock, told USA TODAY the company is \"literally covering up misconduct.\" He argued that Flock could have programmed its software to delete data after two years only in states such as Virginia, rather than everywhere, and said the company is deleting information that may have evidentiary value before the statute of limitations has expired."
+          },
+          {
+            "type": "paragraph",
+            "text": "In a press release on December 18, the ACLU demanded that Flock immediately abandon the plan. It urged state attorneys general to act to prevent the evidence from being destroyed, and asked Flock customers and members of the public to request their audit records through open records laws and preserve them. The group also cited the Institute for Justice's database, which has documented more than 330 abuses of license plate readers since 2018 and which the institute says may be only the tip of the iceberg."
+          },
+          {
+            "type": "paragraph",
+            "text": "The timing has also drawn complaints. By announcing the change on December 16, Flock gave its thousands of law enforcement customers a little more than two weeks to save their records, during a period when many staff are away for the holidays. Sheriff Mike Downey of the Kankakee County Sheriff's Office in Illinois told USA TODAY he did not know about the purge until a reporter contacted him on December 18. He said the company's email to his office looked like junk mail apart from a line reading \"Action Required.\" Downey, who defends the technology, said his office will save a copy of its logs, but warned that agencies reluctant to face scrutiny could simply let the records disappear."
+          },
+          {
+            "type": "heading",
+            "text": "A Pattern of Reducing Visibility"
+          },
+          {
+            "type": "paragraph",
+            "text": "The announcement is not the first time Flock has changed how much the public can see. USA TODAY reported that after the Have I Been Flocked? database appeared, the company began redacting license plate numbers, case numbers and search reasons from most audit logs in December 2025, and that those fields now appear in released records as \"REDACTED\" or asterisks."
+          },
+          {
+            "type": "paragraph",
+            "text": "Flock spokesperson Paris Lewbel defended the new retention period to USA TODAY as a privacy-forward approach that still leaves agencies two years of search history to review for misuse. The spokesperson added that the five-year record-keeping rule in Utah applies to law enforcement agencies rather than technology vendors."
+          },
+          {
+            "type": "paragraph",
+            "text": "The controversy arrives as Flock faces broader pressure. The company recently announced layoffs affecting about 28 percent of its workforce after a year of cancelled contracts and police misuse cases, and an Associated Press year-end review described growing public resistance to mass surveillance and Big Tech in 2026. Whether state officials or Flock's customers act before January 1 will determine how much of the record survives."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 813,
+          "slug": "flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse",
+          "category": "tech",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse.webp",
+          "date": "December 7, 2026",
+          "author": "Simone Varlette",
+          "title": "Flock Safety Lays Off 28% of Staff as Backlash Over License Plate Surveillance and Police Misuse Grows",
+          "excerpt": "Flock Safety, the maker of the nationwide license plate reader network, is cutting about 28% of its workforce after a year of contract cancellations and police misuse cases, and an Illinois sheriff has now suspended its cameras after a deputy was indicted over alleged unauthorized searches."
+        },
+        {
+          "id": 96,
+          "slug": "supreme-court-geofence-warrants-privacy-ruling",
+          "category": "tech",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/supreme-court-geofence-warrants-privacy-ruling.webp",
+          "date": "June 29, 2026",
+          "author": "Simone Varlette",
+          "title": "US Supreme Court Tightens Rules on Police Use of Smartphone Location Data in Major Privacy Ruling",
+          "excerpt": "The U.S. Supreme Court ruled that police must meet stronger constitutional standards before using geofence warrants to obtain smartphone location data, marking a major victory for digital privacy and limiting broad surveillance practices."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Flock Safety",
+          "title": "Updating Flock's LPR and Video Audit Log Retention",
+          "url": "https://www.flocksafety.com/blog/updating-lpr-and-video-audit-log-retention"
+        },
+        {
+          "label": "404 Media",
+          "title": "Flock To Delete Records That Show What Cops Use Flock For",
+          "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/"
+        },
+        {
+          "label": "USA TODAY (via AOL)",
+          "title": "Flock plans to delete search data that could point to police abuse",
+          "url": "https://www.aol.com/articles/flock-plans-delete-search-data-001125000.html"
+        },
+        {
+          "label": "ACLU",
+          "title": "ACLU Slams Flock's New Policy Auto-Deleting Audit Logs After Two Years",
+          "url": "https://www.aclu.org/press-releases/aclu-slams-flocks-new-policy-auto-deleting-audit-logs-after-two-years"
+        },
+        {
+          "label": "International Business Times UK",
+          "title": "Flock To Delete Police Search Logs After 81 Million Searches Reveal Alleged Misuse",
+          "url": "https://www.ibtimes.co.uk/flock-safety-delete-police-search-logs-2027-1839732"
+        },
+        {
+          "label": "Associated Press (via WTOP)",
+          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation",
+          "url": "https://wtop.com/national/2026/12/2026-was-the-year-more-people-stood-up-to-big-tech-and-pushed-back-against-ai-proliferation/"
+        }
+      ]
+    },
+    {
       "id": 615,
       "slug": "thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari",
       "category": "eco",

@@ -1,6 +1,18 @@
 {
   "politicsNews": [
     {
+      "id": 220,
+      "slug": "congress-overrides-trump-veto-epstein-files-transparency-act-ii-doj-court-fight",
+      "category": "govt",
+      "image": "/congress-overrides-trump-veto-epstein-files-transparency-act-ii-doj-court-fight.webp",
+      "categoryLabel": "Government",
+      "categoryColor": "bg-[#ff9800]",
+      "date": "December 20, 2026",
+      "author": "Margaret Holloway",
+      "title": "Congress Overrides Trump's Veto of Epstein Files Bill as Justice Department Prepares Court Fight",
+      "description": "The House voted 415-5 and the Senate 98-1 to override Trump's veto of the Epstein Files Transparency Act II, and the first lawsuits under the new law were filed within hours as the Justice Department vows to challenge it."
+    },
+    {
       "id": 219,
       "slug": "house-rejects-defense-bill-ndaa-third-time-65-year-streak",
       "category": "govt",
@@ -23,7 +35,9 @@
       "author": "Margaret Holloway",
       "title": "Senate Turns to House Stopgap to Avert Shutdown as Thune Drops Year-End Package",
       "description": "Senate Majority Leader John Thune has dropped his year-end megabill and set a Friday vote on the House's stopgap, which would fund the government through March 19 and avert a shutdown."
-    },
+    }
+  ],
+  "secondaryNews": [
     {
       "id": 217,
       "slug": "democrats-plan-2027-investigations-trump-allied-tech-crypto-billionaires",
@@ -35,9 +49,7 @@
       "author": "Margaret Holloway",
       "title": "Democrats Prepare 2027 Investigations Into Trump-Allied Tech and Crypto Billionaires",
       "description": "Democrats who won Congress are planning 2027 investigations into Musk, Huang and crypto figures tied to Trump, as the White House warns of possible criminal scrutiny."
-    }
-  ],
-  "secondaryNews": [
+    },
     {
       "id": 216,
       "slug": "van-hollen-challenges-schumer-senate-democrats-leadership-showdown",
@@ -657,20 +669,20 @@
   ],
   "worldNews": {
     "main": {
-      "id": 97,
-      "slug": "apple-spyware-alerts-99-countries-german-lawmakers-iphones-compromised",
+      "id": 817,
+      "slug": "flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence",
       "category": "tech",
-      "image": "/apple-spyware-alerts-99-countries-german-lawmakers-iphones-compromised.webp",
+      "image": "/flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence.webp",
       "categories": [
         {
           "label": "Big Tech & Surveillance",
           "color": "bg-[#00008b]"
         }
       ],
-      "date": "November 10, 2026",
+      "date": "December 20, 2026",
       "author": "Simone Varlette",
-      "title": "Apple Spyware Alerts Reach 99 Countries as Germany Warns Lawmakers Their iPhones May Be Compromised",
-      "description": "Apple has warned iPhone users in 99 countries that mercenary spyware may have targeted them, and Germany's cybersecurity agency has told Bundestag members who received the alert to treat their phones as possibly compromised."
+      "title": "Flock Will Delete Police Search Logs That Exposed License Plate Camera Misuse as Critics Warn of Lost Evidence",
+      "description": "Flock Safety will permanently delete pre-2025 police search audit logs on January 1, 2027 and purge all logs after two years, a change the ACLU says will destroy evidence of police misconduct."
     },
     "sidebar": [
       {
@@ -704,6 +716,22 @@
         "title": "UK Tribunal Forces Government to Confirm Secret Order Targeting Apple's Encrypted Data",
         "description": "A UK tribunal has rejected the Home Office's claim that confirming its secret order to Apple would harm national security, ending nearly two years of official silence over demands for access to encrypted iCloud data.",
         "image": "/uk-tribunal-forces-government-to-confirm-secret-order-targeting-apple-encrypted-data.webp"
+      },
+      {
+        "id": 97,
+        "slug": "apple-spyware-alerts-99-countries-german-lawmakers-iphones-compromised",
+        "categories": [
+          {
+            "label": "Big Tech & Surveillance",
+            "color": "bg-[#00008b]"
+          }
+        ],
+        "category": "tech",
+        "author": "Simone Varlette",
+        "date": "November 10, 2026",
+        "title": "Apple Spyware Alerts Reach 99 Countries as Germany Warns Lawmakers Their iPhones May Be Compromised",
+        "description": "Apple has warned iPhone users in 99 countries that mercenary spyware may have targeted them, and Germany's cybersecurity agency has told Bundestag members who received the alert to treat their phones as possibly compromised.",
+        "image": "/apple-spyware-alerts-99-countries-german-lawmakers-iphones-compromised.webp"
       },
       {
         "id": 91,
