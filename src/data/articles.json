@@ -15432,6 +15432,302 @@
           "url": "https://dailycaller.com/2026/12/10/house-debate-fisa-ndaa-fails/"
         }
       ]
+    },
+    {
+      "id": 818,
+      "slug": "puerto-rico-judge-keeps-luma-running-grid-after-supreme-court-denies-reconsideration",
+      "category": "puerto-rico",
+      "categoryLabel": "Puerto Rico",
+      "categoryColor": "bg-[#2196f3]",
+      "metaTitle": "Judge Keeps LUMA Running Puerto Rico's Power Grid",
+      "metaDescription": "After Puerto Rico's top court rejected LUMA's appeal, a judge let the company keep running the grid while the governor accused it of intimidation.",
+      "metaKeywords": [
+        "LUMA Energy",
+        "Puerto Rico power grid",
+        "Puerto Rico Supreme Court",
+        "Jenniffer González-Colón",
+        "Anthony Cuevas Ramos",
+        "LUMA contract transition"
+      ],
+      "heading": "Judge Keeps LUMA Running Puerto Rico’s Grid as Governor Accuses Company of ‘Domestic Terrorism’",
+      "excerpt": "A trial judge has authorized LUMA Energy to keep operating the power grid during the handover, after the Supreme Court refused to reconsider voiding its contract extension.",
+      "date": "December 21, 2026",
+      "image": "/puerto-rico-judge-keeps-luma-running-grid-after-supreme-court-denies-reconsideration.webp",
+      "heroImage": "/puerto-rico-judge-keeps-luma-running-grid-after-supreme-court-denies-reconsideration.webp",
+      "alt": "Electricity transmission lines in Puerto Rico, where a court has ordered LUMA Energy to keep operating the grid during a transition to a new operator.",
+      "author": {
+        "name": "Carlos Medina Reyes",
+        "slug": "carlos-medina-reyes",
+        "avatar": "/carlos-medina-reyes.webp",
+        "bio": "Born in Ponce and raised between San Juan and New York, Carlos has spent the better part of a decade documenting what federal neglect and local corruption look like when they share the same zip code.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "LUMA Energy will keep running Puerto Rico’s electricity transmission and distribution system for now, despite losing its latest bid to save the contract extension that kept it there. A judge of the Court of First Instance authorized the company on December 11 to continue operating during the handover to a successor, a day after LUMA said it no longer had the legal authority to do so."
+          },
+          {
+            "type": "paragraph",
+            "text": "The order followed a fresh defeat at the Supreme Court of Puerto Rico. On December 10, the court voted 5 to 4 to deny LUMA’s request to reconsider its November 25 ruling, and refused to hold back its mandate. That ruling declared void the 2022 agreement extending LUMA’s interim operating period and ordered a transition that could take up to 12 months."
+          },
+          {
+            "type": "heading",
+            "text": "How the Dispute Reached This Point"
+          },
+          {
+            "type": "paragraph",
+            "text": "LUMA, a consortium of Canada’s ATCO and Houston-based Quanta Services, took over transmission and distribution in June 2021. The government sued to cancel the arrangement, with officials criticizing outages and service quality."
+          },
+          {
+            "type": "paragraph",
+            "text": "In its November 25 ruling, the Supreme Court’s majority held that the 2022 extension was never valid. It did not remove LUMA immediately, concluding that unwinding nearly four years of electric service would be impractical and unfair. Instead, it triggered the transition terms in the original contract and placed the process under judicial supervision. LUMA said at the time that it was concerned about the effect on work to strengthen and modernize the grid, and called for a rigorous investigation into public allegations of attempts to influence the court."
+          },
+          {
+            "type": "heading",
+            "text": "A Grid Without a Contract"
+          },
+          {
+            "type": "paragraph",
+            "text": "The night of the denial, LUMA told the trial court it had no contractual legal authority to provide essential electric service and asked for an urgent hearing. It said it needed clear authority, operating funds and adequate protections to avoid disruptions."
+          },
+          {
+            "type": "paragraph",
+            "text": "Judge Anthony Cuevas Ramos, who is supervising the transition, agreed that no current contract or law authorized LUMA to run the system. He warned that without certainty over who operates it, operations could be forced to halt temporarily. He authorized LUMA to carry on, ordered the government to meet its commitments to fund budgets approved by the Puerto Rico Energy Bureau, and set a transition hearing for December 15."
+          },
+          {
+            "type": "heading",
+            "text": "Governor’s Accusation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Gov. Jenniffer González-Colón, who campaigned on cancelling the contract, responded sharply. At a press conference on December 11, she said LUMA’s statements about a possible halt were meant to create chaos and intimidate the public, and described the conduct as amounting to domestic terrorism. That is the governor’s characterization; no court has made such a finding."
+          },
+          {
+            "type": "paragraph",
+            "text": "Her administration says the Public-Private Partnerships Authority wrote to LUMA on December 2 to begin transition work and had received no response by December 11, prompting a second letter. LUMA’s filing, by contrast, said neither the authority nor the Puerto Rico Electric Power Authority had contacted it to resolve the operational situation or finalize transition agreements."
+          },
+          {
+            "type": "heading",
+            "text": "A Divided Court"
+          },
+          {
+            "type": "paragraph",
+            "text": "The narrow margin has kept questions alive. Chief Justice Maite Oronoz Rodríguez was among those who would have sided with LUMA. Associate Justice Ángel Colón Pérez wrote a pointed dissent warning that the unusual handling of the case risked damaging public trust in the court, and said the procedure and the ruling’s fiscal impact raised issues the U.S. Supreme Court could review."
+          },
+          {
+            "type": "heading",
+            "text": "What Happens Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "LUMA has said it disagrees with the decision and will keep using local and federal remedies. It has 90 days to ask the U.S. Supreme Court to take the case, which puts the deadline around March 10, 2027, unless extended. A petition alone would not pause the handover; the company would need a separate stay."
+          },
+          {
+            "type": "paragraph",
+            "text": "No replacement operator has been named. The transition committee the governor appointed on December 3 now has to prepare for one while the incumbent remains in charge under court authority, leaving customers to watch whether the dispute affects service, spending and repairs to a fragile grid."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 312,
+          "slug": "puerto-rico-names-luma-transition-committee-after-supreme-court-voids-grid-contract",
+          "category": "puerto-rico",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/puerto-rico-names-luma-transition-committee-after-supreme-court-voids-grid-contract.webp",
+          "date": "December 4, 2026",
+          "author": "Carlos Medina Reyes",
+          "title": "Puerto Rico Names LUMA Transition Committee as Grid Contract Ruling Revives Judicial Pressure Allegations",
+          "excerpt": "Gov. Jenniffer González Colón has named a four-member committee to steer Puerto Rico’s power grid to a new private operator, just over a week after a 5-4 Supreme Court ruling voided LUMA Energy’s contract extension, while LUMA prepares to seek reconsideration and unproven claims of pressure on the justices remain denied."
+        },
+        {
+          "id": 307,
+          "slug": "puerto-rico-power-operator-countersues-government",
+          "category": "puerto-rico",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/puerto-rico-power-operator-countersues-government.webp",
+          "date": "June 24, 2026",
+          "author": "Carlos Medina Reyes",
+          "title": "Puerto Rico Power Operator Countersues Government Amid Growing Legal Dispute",
+          "excerpt": "A private company that oversees the transmission and distribution of power in Puerto Rico has countersued the U.S. territory's government, escalating a legal battle that threatens to deepen the island's energy crisis."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pasquines",
+          "title": "Puerto Rico governor calls LUMA’s warnings “domestic terrorism” as a judge keeps it running the grid",
+          "url": "https://pasquines.us/2026/12/16/puerto-rico-governor-luma-domestic-terrorism/"
+        },
+        {
+          "label": "CNE",
+          "title": "What did the Puerto Rico Supreme Court decide about LUMA?",
+          "url": "https://grupocne.org/2026/12/08/what-did-the-puerto-rico-supreme-court-decide-about-luma/"
+        },
+        {
+          "label": "NPR",
+          "title": "Court lets Puerto Rico governor fire firm that runs the island’s troubled power grid",
+          "url": "https://www.npr.org/2026/11/26/nx-s1-6054139/court-rules-puerto-ricos-governor-can-fire-company-that-runs-troubled-power-grid"
+        }
+      ]
+    },
+    {
+      "id": 819,
+      "slug": "eu-22nd-russia-sanctions-package-shadow-fleet-crypto-banks",
+      "category": "offshore",
+      "categoryLabel": "Offshore Wealth & Sanctions",
+      "categoryColor": "bg-[#e91e63]",
+      "metaTitle": "EU Sanctions Hit Shadow Fleet, Banks and Crypto",
+      "metaDescription": "The EU's 22nd Russia sanctions package lists 74 more tankers, targets banks and crypto networks and extends economic measures to December 2029.",
+      "metaKeywords": [
+        "EU 22nd sanctions package",
+        "Russian shadow fleet",
+        "Kyrgyzstan crypto ban",
+        "A7 payment network",
+        "Russia sanctions evasion",
+        "Kaja Kallas"
+      ],
+      "heading": "EU Hits Russia’s Shadow Fleet and Crypto Payment Routes With 22nd Sanctions Package",
+      "excerpt": "The European Union has listed 74 more tankers, moved against banks and crypto channels, including Kyrgyzstan’s sector, and extended economic sanctions on Russia to the end of 2029.",
+      "date": "December 21, 2026",
+      "image": "/eu-22nd-russia-sanctions-package-shadow-fleet-crypto-banks.webp",
+      "heroImage": "/eu-22nd-russia-sanctions-package-shadow-fleet-crypto-banks.webp",
+      "alt": "An oil tanker at sea, representing the shadow fleet vessels targeted by the European Union’s 22nd sanctions package against Russia.",
+      "author": {
+        "name": "Felix Draper",
+        "slug": "felix-draper",
+        "avatar": "/felix-draper.webp",
+        "bio": "Felix came to this beat through financial journalism and a growing frustration with how much of the real story lived in the footnotes. He has spent years building sources inside the offshore compliance world and learning to read the corporate structures that exist for no purpose other than distance.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The European Union has adopted its 22nd package of sanctions against Russia, going after the tankers, banks and crypto channels that Brussels says help Moscow keep money flowing despite earlier restrictions. The Council of the EU approved the measures on December 17 and extended the bloc’s economic sanctions for 36 months, to the end of December 2029."
+          },
+          {
+            "type": "paragraph",
+            "text": "The package adds 163 listings across several areas. It follows the 21st package, adopted in July, and reflects a growing focus on the intermediaries and third-country routes used to get around existing rules."
+          },
+          {
+            "type": "heading",
+            "text": "Pressure on the Shadow Fleet"
+          },
+          {
+            "type": "paragraph",
+            "text": "Seventy-four more vessels have been added to the EU’s shadow fleet list, while 11 were removed after what the Council called significant measures to stop circumventing its rules. That brings the total to 735. The listed ships face a ban on port access and services."
+          },
+          {
+            "type": "paragraph",
+            "text": "The bloc also froze the assets of 12 alleged enablers in Russia, Comoros, Chile and the United Arab Emirates, including five captains, five shipping companies and two insurers. EU companies are now barred from providing services to oil and liquefied natural gas tankers insured in Russia, and two Russian ports used to bypass the oil price cap have been designated."
+          },
+          {
+            "type": "heading",
+            "text": "Banks, Crypto and Third Countries"
+          },
+          {
+            "type": "paragraph",
+            "text": "Six more Russian banks face asset freezes. A further 64 banks and financial institutions, including some based in third countries such as Kyrgyzstan, Serbia and Vietnam, are subject to a transaction ban."
+          },
+          {
+            "type": "paragraph",
+            "text": "The crypto measures mostly target operators, platforms and wallets linked to the already sanctioned A7 payment network, which the EU regards as part of Russia’s effort to build settlement channels outside conventional banking. For the first time, the bloc activated its crypto anti-circumvention tool against an entire country, barring EU firms from dealing with any crypto-asset service provider in Kyrgyzstan. The Council cited numerous public reports that the country had become a hub for evasion."
+          },
+          {
+            "type": "heading",
+            "text": "Trade and Wider Measures"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nineteen entities in Russia, Türkiye, Thailand, the UAE, India and Serbia face tighter export controls on dual-use goods and advanced technology. The package also lists 115 actors tied to the Russian and Belarusian military industries, including the developer of Rassvet, a satellite system intended as Russia’s alternative to Starlink."
+          },
+          {
+            "type": "paragraph",
+            "text": "Other steps include a visa ban on current and former Russian combatants and restrictions on Russia’s participation in EU sports events."
+          },
+          {
+            "type": "heading",
+            "text": "Exports, Legal Shields and Company Boards"
+          },
+          {
+            "type": "paragraph",
+            "text": "The package widens dual-use export restrictions to items including capacitors and pressure sensors used in drones, and materials used in heat-resistant aerospace components. Nine further items used in oil refining and natural gas liquefaction, such as turbines, pumps and industrial ovens, will be banned from transit through Russia."
+          },
+          {
+            "type": "paragraph",
+            "text": "It also seeks to protect European businesses. Member states must not recognize or enforce Russian court injunctions, judgments or similar decisions, and four entities that benefited from Russia’s decree placing foreign assets under temporary administration face a transaction ban. EU politically exposed persons are barred from sitting on the governing bodies of Russian companies, and EU nationals from posts on the governing bodies of Russian corporations."
+          },
+          {
+            "type": "heading",
+            "text": "The Test Is Enforcement"
+          },
+          {
+            "type": "paragraph",
+            "text": "EU foreign policy chief Kaja Kallas said the economic pressure would continue for as long as needed and urged Moscow to negotiate seriously. The longer extension removes some of the uncertainty that came with repeated short-term renewals."
+          },
+          {
+            "type": "paragraph",
+            "text": "The practical impact will depend on enforcement. Vessels can change names and flags, and payments can move to new intermediaries. Banks, insurers, traders and shipping firms with EU exposure now need to screen counterparties against the new lists, including companies far from Russia."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 811,
+          "slug": "eu-boards-russian-shadow-fleet-tanker-mv-midag-false-flag-new-sanctions",
+          "category": "offshore",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/eu-boards-russian-shadow-fleet-tanker-mv-midag-false-flag-new-sanctions.webp",
+          "date": "November 16, 2026",
+          "author": "Felix Draper",
+          "title": "EU Forces Board Russian Shadow Fleet Tanker Flying a False Flag as UK and Brussels Tighten Sanctions",
+          "excerpt": "EU naval forces boarded the tanker MV Midag in the Mediterranean and confirmed it was sailing under a false flag, days after Britain sanctioned Slavneft and as EU ministers prepare new listings on banks, buyers and shadow fleet enablers."
+        },
+        {
+          "id": 814,
+          "slug": "us-sanctions-shell-network-iranian-oil-treasury-targets-officials-overseas-assets",
+          "category": "offshore",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/us-sanctions-shell-network-iranian-oil-treasury-targets-officials-overseas-assets.webp",
+          "date": "December 10, 2026",
+          "author": "Felix Draper",
+          "title": "US Sanctions Shell Network Moving Iranian Oil as Treasury Vows to Target Iranian Officials’ Overseas Assets",
+          "excerpt": "The US Treasury has sanctioned a family-run web of shell companies in Hong Kong, Moldova and the UK that it says moved hundreds of millions of dollars of Iranian oil, and Treasury Secretary Scott Bessent said the next phase of the pressure campaign will go after Iranian officials’ overseas assets."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Council of the EU",
+          "title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+        },
+        {
+          "label": "OCCRP",
+          "title": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
+          "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion"
+        },
+        {
+          "label": "The Brussels Times",
+          "title": "New EU sanctions target Russian shadow fleet, military links, and visas",
+          "url": "https://www.brusselstimes.com/2455254/new-eu-sanctions-target-russian-shadow-fleet-military-links-and-visas"
+        }
+      ]
     }
   ]
 }

@@ -298,6 +298,18 @@
     },
     "grid": [
       {
+        "id": 818,
+        "slug": "puerto-rico-judge-keeps-luma-running-grid-after-supreme-court-denies-reconsideration",
+        "category": "puerto-rico",
+        "image": "/puerto-rico-judge-keeps-luma-running-grid-after-supreme-court-denies-reconsideration.webp",
+        "categoryLabel": "Puerto Rico",
+        "categoryColor": "bg-[#2196f3]",
+        "date": "December 21, 2026",
+        "author": "Carlos Medina Reyes",
+        "title": "Judge Keeps LUMA Running Puerto Rico’s Grid as Governor Accuses Company of ‘Domestic Terrorism’",
+        "description": "A trial judge has authorized LUMA Energy to keep operating the power grid during the handover, after the Supreme Court refused to reconsider voiding its contract extension."
+      },
+      {
         "id": 312,
         "slug": "puerto-rico-names-luma-transition-committee-after-supreme-court-voids-grid-contract",
         "category": "puerto-rico",
@@ -308,18 +320,6 @@
         "author": "Carlos Medina Reyes",
         "title": "Puerto Rico Names LUMA Transition Committee as Grid Contract Ruling Revives Judicial Pressure Allegations",
         "description": "Gov. Jenniffer González Colón named a transition committee just over a week after the Supreme Court voided LUMA Energy’s contract extension, as LUMA prepares to ask the court to reconsider."
-      },
-      {
-        "id": 311,
-        "slug": "puerto-rico-family-secretary-suzanne-roig-resigns-amid-contract-corruption-probes",
-        "category": "puerto-rico",
-        "image": "/puerto-rico-family-secretary-suzanne-roig-resigns-amid-contract-corruption-probes.webp",
-        "categoryLabel": "Puerto Rico",
-        "categoryColor": "bg-[#2196f3]",
-        "date": "November 17, 2026",
-        "author": "Carlos Medina Reyes",
-        "title": "Puerto Rico Family Secretary Suzanne Roig Resigns Amid Contract Corruption Probes",
-        "description": "Puerto Rico’s Family Secretary Suzanne Roig will resign on December 31 after months of Senate, Justice Department and federal inspector general scrutiny over contracts funded with federal money, allegations she denies."
       },
       {
         "id": 303,
@@ -1619,6 +1619,22 @@
   ],
   "trendingSectionData": [
     {
+      "id": 819,
+      "slug": "eu-22nd-russia-sanctions-package-shadow-fleet-crypto-banks",
+      "category": "offshore",
+      "categoryLabel": "Offshore Wealth & Sanctions",
+      "title": "EU Hits Russia’s Shadow Fleet and Crypto Payment Routes With 22nd Sanctions Package",
+      "image": "/eu-22nd-russia-sanctions-package-shadow-fleet-crypto-banks.webp",
+      "author": "Felix Draper",
+      "date": "December 21, 2026",
+      "categories": [
+        {
+          "label": "Offshore Wealth & Sanctions",
+          "color": "bg-[#e91e63]"
+        }
+      ]
+    },
+    {
       "id": 814,
       "slug": "us-sanctions-shell-network-iranian-oil-treasury-targets-officials-overseas-assets",
       "category": "offshore",
@@ -1651,14 +1667,14 @@
       ]
     },
     {
-      "id": 806,
-      "slug": "uk-doubles-penalties-targets-russian-offshore-sanctions-evasion-network",
+      "id": 803,
+      "slug": "china-offshore-trust-tax-crackdown-bofa-single-stocks-risk",
       "category": "offshore",
       "categoryLabel": "Offshore Wealth & Sanctions",
-      "title": "UK Doubles Penalties for Sanctions Breaches and Targets Russian Offshore Evasion Network",
-      "image": "/uk-doubles-penalties-targets-russian-offshore-sanctions-evasion-network.webp",
+      "title": "China's Offshore Trust Tax Crackdown Raises Concerns for Wealthy Investors and Global Markets",
+      "image": "/china-offshore-trust-tax-crackdown-bofa-single-stocks-risk.webp",
       "author": "Felix Draper",
-      "date": "September 1, 2026",
+      "date": "September 22, 2026",
       "categories": [
         {
           "label": "Offshore Wealth & Sanctions",
@@ -1683,14 +1699,14 @@
       ]
     },
     {
-      "id": 803,
-      "slug": "china-offshore-trust-tax-crackdown-bofa-single-stocks-risk",
+      "id": 806,
+      "slug": "uk-doubles-penalties-targets-russian-offshore-sanctions-evasion-network",
       "category": "offshore",
       "categoryLabel": "Offshore Wealth & Sanctions",
-      "title": "China's Offshore Trust Tax Crackdown Raises Concerns for Wealthy Investors and Global Markets",
-      "image": "/china-offshore-trust-tax-crackdown-bofa-single-stocks-risk.webp",
+      "title": "UK Doubles Penalties for Sanctions Breaches and Targets Russian Offshore Evasion Network",
+      "image": "/uk-doubles-penalties-targets-russian-offshore-sanctions-evasion-network.webp",
       "author": "Felix Draper",
-      "date": "September 22, 2026",
+      "date": "September 1, 2026",
       "categories": [
         {
           "label": "Offshore Wealth & Sanctions",
@@ -1699,30 +1715,14 @@
       ]
     },
     {
-      "id": 801,
-      "slug": "uk-targets-gold-finance-networks-linked-to-sudan-war-funding",
+      "id": 809,
+      "slug": "ubs-faces-record-125-million-fine-over-wealth-management-money-laundering-controls",
       "category": "offshore",
       "categoryLabel": "Offshore Wealth & Sanctions",
-      "date": "July 16, 2026",
-      "title": "UK Targets Gold and Finance Networks Linked to Sudan War Funding",
-      "image": "/uk-targets-gold-finance-networks-linked-to-sudan-war-funding.webp",
+      "title": "UBS Faces Record $125 Million Fine Over Wealth Management Money Laundering Controls",
+      "image": "/ubs-faces-record-125-million-fine-over-wealth-management-money-laundering-controls.webp",
       "author": "Felix Draper",
-      "categories": [
-        {
-          "label": "Offshore Wealth & Sanctions",
-          "color": "bg-[#e91e63]"
-        }
-      ]
-    },
-    {
-      "id": 807,
-      "slug": "us-treasury-removes-84-names-from-sanctions-list-in-major-review-push",
-      "category": "offshore",
-      "categoryLabel": "Offshore Wealth & Sanctions",
-      "title": "US Treasury Removes 84 Names From Sanctions List in Major Review Push",
-      "image": "/us-treasury-removes-84-names-from-sanctions-list-in-major-review-push.webp",
-      "author": "Felix Draper",
-      "date": "July 27, 2026",
+      "date": "August 3, 2026",
       "categories": [
         {
           "label": "Offshore Wealth & Sanctions",
@@ -1747,14 +1747,14 @@
       ]
     },
     {
-      "id": 809,
-      "slug": "ubs-faces-record-125-million-fine-over-wealth-management-money-laundering-controls",
+      "id": 807,
+      "slug": "us-treasury-removes-84-names-from-sanctions-list-in-major-review-push",
       "category": "offshore",
       "categoryLabel": "Offshore Wealth & Sanctions",
-      "title": "UBS Faces Record $125 Million Fine Over Wealth Management Money Laundering Controls",
-      "image": "/ubs-faces-record-125-million-fine-over-wealth-management-money-laundering-controls.webp",
+      "title": "US Treasury Removes 84 Names From Sanctions List in Major Review Push",
+      "image": "/us-treasury-removes-84-names-from-sanctions-list-in-major-review-push.webp",
       "author": "Felix Draper",
-      "date": "August 3, 2026",
+      "date": "July 27, 2026",
       "categories": [
         {
           "label": "Offshore Wealth & Sanctions",
