@@ -3026,9 +3026,10 @@
       "category": "intelligence",
       "categoryLabel": "Intelligence",
       "categoryColor": "bg-[#00008b]",
-      "metaTitle": "Nvidia CEO Huang Resigns Amid Chinese Intelligence Probe",
-      "metaDescription": "Jensen Huang quit as Nvidia CEO after reports of ties to an alleged Chinese intelligence asset, as House committees threaten subpoenas over chips.",
+      "metaTitle": "Jensen Huang Reinstated as Nvidia CEO After Resignation",
+      "metaDescription": "Nvidia’s board reinstated Jensen Huang as CEO on November 23 after his resignation over reports tied to an alleged Chinese intelligence effort.",
       "metaKeywords": [
+        "Jensen Huang reinstated Nvidia CEO",
         "Jensen Huang resigns Nvidia",
         "Alice Huang Megaspeed",
         "Nvidia Chinese intelligence probe",
@@ -3038,8 +3039,8 @@
         "House Intelligence Committee Nvidia",
         "Singapore Megaspeed investigation"
       ],
-      "heading": "Nvidia CEO Jensen Huang Resigns as Congress Opens National Security Probe Into Alleged Chinese Intelligence Ties",
-      "excerpt": "Jensen Huang quit as Nvidia CEO after reports of ties to a Megaspeed executive U.S. intelligence reportedly suspects of working for China, as House committees threaten subpoenas.",
+      "heading": "Jensen Huang Reinstated as Nvidia CEO After Resigning Amid Alleged Chinese Intelligence Ties Probe",
+      "excerpt": "Nvidia’s board reinstated Jensen Huang on November 23, eleven days after his resignation was announced, saying it was satisfied with his candor. An independent committee’s investigation is continuing.",
       "date": "November 15, 2026",
       "image": "/nvidia-ceo-jensen-huang-resigns-congress-probes-alleged-chinese-intelligence-ties.webp",
       "heroImage": "/nvidia-ceo-jensen-huang-resigns-congress-probes-alleged-chinese-intelligence-ties.webp",
@@ -3060,7 +3061,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Jensen Huang resigned as chief executive of Nvidia on Thursday, November 12, ending a 33-year run at the helm of the chipmaker days after its board opened an independent investigation into reports that he had been the target of a Chinese intelligence effort. The company said the resignation was effective immediately, said Huang also left the board, and gave no reason. Chief financial officer Colette Kress became interim CEO while the board searches for a permanent successor."
+            "text": "Update, December 23, 2026: Nvidia’s board reinstated Jensen Huang as president, chief executive and a board member on November 23, effective immediately, in a unanimous vote. The board said it was satisfied with his candor and ability to lead and, based on input from senior levels of the U.S. government, was confident his return posed no national security risk. An investigation by a committee of independent directors was to continue, and Nvidia said it would keep cooperating with government inquiries. The article below describes events as they stood on November 15."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jensen Huang resigned as chief executive of Nvidia on Thursday, November 12, ending a 33-year run at the helm of the chipmaker days after its board opened an independent investigation into reports that he had been the target of a Chinese intelligence effort. The company said the resignation was effective immediately, said Huang also left the board, and gave no reason. Chief financial officer Colette Kress became interim CEO while the board searched for a permanent successor."
           },
           {
             "type": "paragraph",
@@ -3120,7 +3125,7 @@
           },
           {
             "type": "paragraph",
-            "text": "The case also tests how closely Washington watched the customers of its most sensitive chips. CBS News reports that Trump approved sales of Nvidia's H200 chips to approved customers in China late last year, with the government taking a 25% cut, and that Democrats take control of Congress in January. Lawmakers in both parties have signaled that oversight of Nvidia, its former chief executive and the export-control system will continue."
+            "text": "The case also tests how closely Washington watched the customers of its most sensitive chips. CBS News reports that Trump approved sales of Nvidia's H200 chips to approved customers in China late last year, with the government taking a 25% cut, and that Democrats take control of Congress in January. Lawmakers in both parties have signaled that oversight of Nvidia, its chief executive and the export-control system will continue."
           }
         ]
       },
@@ -3195,8 +3200,14 @@
           "label": "The Federal",
           "title": "Intel inside: Why Silicon Valley firms are hiring ex-spies to protect their secrets",
           "url": "https://thefederal.com/category/business/silicon-valley-counter-espionage-nvidia-anthropic-openai-us-china-262944"
+        },
+        {
+          "label": "Nvidia (SEC filing)",
+          "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
         }
-      ]
+      ],
+      "updated": "December 23, 2026"
     },
     {
       "id": 612,
@@ -15726,6 +15737,317 @@
           "label": "The Brussels Times",
           "title": "New EU sanctions target Russian shadow fleet, military links, and visas",
           "url": "https://www.brusselstimes.com/2455254/new-eu-sanctions-target-russian-shadow-fleet-military-links-and-visas"
+        }
+      ]
+    },
+    {
+      "id": 820,
+      "slug": "border-patrol-agent-jesus-ochoa-murder-charge-alex-pretti-shooting-not-in-custody",
+      "category": "pa",
+      "categoryLabel": "Police Accountability",
+      "categoryColor": "bg-[#e91e63]",
+      "metaTitle": "Agent Charged in Alex Pretti Killing Still Not in Custody",
+      "metaDescription": "One week after Minnesota charged Border Patrol agent Jesus Ochoa with murder in the shooting of Alex Pretti, he has not been taken into custody.",
+      "metaKeywords": [
+        "Alex Pretti shooting",
+        "Jesus Ochoa murder charge",
+        "Border Patrol agent charged",
+        "Hennepin County Attorney Mary Moriarty",
+        "Operation Metro Surge",
+        "federal agent accountability",
+        "police accountability 2026"
+      ],
+      "heading": "Border Patrol Agent Charged With Murder in Alex Pretti Shooting Is Still Not in Custody as Jurisdiction Fight Looms",
+      "excerpt": "A week after Hennepin County filed second-degree murder charges over the January killing of Alex Pretti, agent Jesus Ochoa has not surrendered and the Justice Department says the case belongs in federal court.",
+      "date": "December 22, 2026",
+      "image": "/border-patrol-agent-jesus-ochoa-murder-charge-alex-pretti-shooting-not-in-custody.webp",
+      "heroImage": "/border-patrol-agent-jesus-ochoa-murder-charge-alex-pretti-shooting-not-in-custody.webp",
+      "alt": "An empty courtroom with a judge’s bench and a police body camera on the table, illustrating the murder charge against a federal agent.",
+      "author": {
+        "name": "Darnell Hutchins",
+        "slug": "darnell-hutchins",
+        "avatar": "/darnell-hutchins.webp",
+        "bio": "Darnell started his career as a public defender and saw early on that the courtroom was only one part of the problem. He transitioned into journalism after a case that should have been open-and-shut was buried under paperwork and departmental loyalty. He has since covered police accountability across three continents.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A week after Minnesota prosecutors charged a federal immigration officer with murder in the killing of Alex Pretti, the officer has still not been taken into custody. Scripps News reported on Tuesday, December 22, that Border Patrol agent Jesus Ochoa had not surrendered and that Hennepin County Attorney Mary Moriarty had not yet heard from a lawyer representing him."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ochoa, 44, of McAllen, Texas, faces two counts of second-degree murder, one alleging intentional and the other unintentional murder. A judge signed a nationwide warrant for his arrest when the charges were filed on December 15. The allegations have not been tested in court, and Ochoa is presumed innocent unless proven guilty."
+          },
+          {
+            "type": "heading",
+            "text": "What Prosecutors Allege"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pretti, a 37-year-old intensive care nurse who cared for veterans, was shot on January 24, 2026, during Operation Metro Surge, the federal immigration crackdown in Minneapolis. He had been recording federal agents with his phone before the confrontation."
+          },
+          {
+            "type": "paragraph",
+            "text": "According to the criminal complaint, Pretti was shot 10 times and Ochoa fired eight of those shots. Prosecutors allege that Pretti, who was licensed to carry a handgun, had been disarmed and restrained on the ground when the shooting took place. The complaint draws on body camera footage, bystander video and interviews with other agents at the scene."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ochoa told federal investigators that he saw a reaching motion toward Pretti’s waistband. A second agent who is also alleged to have fired, Raymundo Gutierrez, has not been charged."
+          },
+          {
+            "type": "heading",
+            "text": "A Manhunt With Limits"
+          },
+          {
+            "type": "paragraph",
+            "text": "Moriarty has said it is only a matter of time before Ochoa is in custody, either by arrest or voluntary surrender. Officials believe he lives in Texas, and Minnesota officers cannot cross state lines to arrest him. If law enforcement in another state detained him, an extradition process would then begin."
+          },
+          {
+            "type": "paragraph",
+            "text": "No deadline applies to a surrender. Minnesota authorities have been seeking a voluntary one, which would avoid a potentially contested extradition."
+          },
+          {
+            "type": "heading",
+            "text": "Federal Government Pushes Back"
+          },
+          {
+            "type": "paragraph",
+            "text": "The Justice Department and the Department of Homeland Security have condemned the prosecution. Homeland Security called the charges politically motivated retaliation, while the Justice Department has argued that jurisdiction lies with federal authorities and that it is still investigating."
+          },
+          {
+            "type": "paragraph",
+            "text": "Moriarty rejects that position. She has said the county has an even more important role because, in her view, the federal government has not carried out an objective and thorough investigation. Her office has also accused federal authorities of withholding evidence."
+          },
+          {
+            "type": "heading",
+            "text": "Why the Case Matters for Accountability"
+          },
+          {
+            "type": "paragraph",
+            "text": "Criminal charges against federal officers by state prosecutors are rare. The Associated Press reported that Ochoa is the third federal agent charged in Hennepin County District Court this year."
+          },
+          {
+            "type": "paragraph",
+            "text": "The case is expected to face a legal test before any jury hears it. Federal law allows an officer prosecuted in state court for acts tied to official duties to seek removal of the case to federal court, where the officer may also claim immunity. Such a notice generally must be filed within 30 days of arraignment. Removal would change the courtroom, but state prosecutors would continue to bring the case under state law."
+          },
+          {
+            "type": "paragraph",
+            "text": "The timing adds another variable. Moriarty did not seek re-election and is due to leave office in January, so her successor will inherit the prosecution."
+          },
+          {
+            "type": "heading",
+            "text": "What Happens Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "The immediate question is whether Ochoa surrenders or is arrested. A first court appearance would start the clock for any federal removal request, and an immunity ruling could shape how far states can go in prosecuting federal agents for the use of deadly force."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Scripps News",
+          "title": "Border Patrol agent charged in death of Alex Pretti is still not in custody",
+          "url": "https://www.scrippsnews.com/politics/immigration/border-patrol-agent-charged-in-death-of-alex-pretti-is-still-not-in-custody"
+        },
+        {
+          "label": "Star Tribune",
+          "title": "Federal agent charged with murder in fatal shooting of Alex Pretti",
+          "url": "https://www.startribune.com/alex-pretti-federal-agent-charged-murder/601945202"
+        },
+        {
+          "label": "Honolulu Star-Advertiser (AP)",
+          "title": "Minnesota charges federal agent with murder in Alex Pretti’s death",
+          "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/minnesota-charges-immigration-agent-with-murder-in-pretti-shooting/"
+        },
+        {
+          "label": "Lawyer Herald",
+          "title": "Can Minnesota Try the Agent in Pretti’s Killing? Three Hurdles Stand in the Way",
+          "url": "https://www.lawyerherald.com/articles/64239/20261217/can-minnesota-try-agent-prettis-killing-three-hurdles-stand-way.htm"
+        }
+      ],
+      "relatedPosts": [
+        {
+          "id": 815,
+          "slug": "boston-officers-plead-not-guilty-dorchester-apartment-door-shooting",
+          "category": "pa",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/boston-officers-plead-not-guilty-dorchester-apartment-door-shooting.webp",
+          "date": "December 14, 2026",
+          "author": "Darnell Hutchins",
+          "title": "Two Boston Officers Plead Not Guilty After Firing 13 Shots Through Apartment Door",
+          "excerpt": "Officers Rudolph Lewis and Jairo Polanco deny assault charges over a Valentine's Day shooting in Dorchester, where prosecutors say a woman holding a knife behind a door did not pose a deadly threat that justified the gunfire."
+        },
+        {
+          "id": 812,
+          "slug": "dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force",
+          "category": "pa",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/dc-council-permanent-body-camera-release-rule-federal-agents-use-of-force.webp",
+          "date": "December 1, 2026",
+          "author": "Darnell Hutchins",
+          "title": "D.C. Council Takes Up Permanent Body-Camera Release Rule for Federal Agents' Use of Force",
+          "excerpt": "The D.C. Council is set to take the first of two votes on a bill that would permanently require police to release body-camera footage and officer names when federal agents or National Guard troops use serious force in the District."
+        }
+      ]
+    },
+    {
+      "id": 821,
+      "slug": "fisa-court-fbi-section-702-searches-not-tracked-declassified-opinion",
+      "category": "intelligence",
+      "categoryLabel": "Intelligence",
+      "categoryColor": "bg-[#00008b]",
+      "metaTitle": "FISA Court: FBI Failed to Track Some Section 702 Searches",
+      "metaDescription": "A declassified FISA court opinion shows FBI filtering tools allowed extra searches of Americans’ data under Section 702 without required safeguards.",
+      "metaKeywords": [
+        "FISA court opinion 2026",
+        "FBI Section 702 searches",
+        "post-query filtering",
+        "ODNI declassification",
+        "warrantless surveillance",
+        "FISC-R ruling",
+        "Ron Wyden surveillance"
+      ],
+      "heading": "FBI Failed to Track Some Searches of Americans’ Data Under Section 702, Declassified FISA Court Opinion Reveals",
+      "excerpt": "Newly released rulings show FBI filtering tools let personnel run additional searches of intelligence databases without the privacy safeguards meant to protect Americans, days after Congress extended the program.",
+      "date": "December 22, 2026",
+      "image": "/fisa-court-fbi-section-702-searches-not-tracked-declassified-opinion.webp",
+      "heroImage": "/fisa-court-fbi-section-702-searches-not-tracked-declassified-opinion.webp",
+      "alt": "Rows of servers in a dim data center with a sealed classified folder in the foreground, illustrating a surveillance court ruling on FBI database searches.",
+      "author": {
+        "name": "Naomi Vosburgh",
+        "slug": "naomi-vosburgh",
+        "avatar": "/naomi-vosburgh.webp",
+        "bio": "Naomi spent seven years writing about national security before she started noticing how much of the story was being managed rather than reported. She has reviewed thousands of declassified documents, interviewed former intelligence officers, and developed a working knowledge of the specific ways that state secrecy is used not to protect national interests but to protect institutional ones.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The FBI did not properly record some searches involving Americans’ data under one of the government’s most powerful surveillance authorities, and was slow to act on known violations, according to a newly declassified opinion from the Foreign Intelligence Surveillance Court."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Office of the Director of National Intelligence released the March 17 opinion this week, along with a December 16 decision from the Foreign Intelligence Surveillance Court of Review, which hears appeals. The disclosures came days after Congress extended Section 702 of the Foreign Intelligence Surveillance Act through June 17, 2027, without adding a warrant requirement for searches about Americans."
+          },
+          {
+            "type": "heading",
+            "text": "What the Court Found"
+          },
+          {
+            "type": "paragraph",
+            "text": "Section 702 allows spy agencies to compel American technology and telecommunications companies to hand over communications of foreigners located overseas without individual warrants. Messages from Americans can be swept in when they correspond with those targets."
+          },
+          {
+            "type": "paragraph",
+            "text": "The court found that certain FBI filtering tools let personnel run further searches of intelligence databases without triggering the safeguards that are supposed to apply at the same time. It also said government reporting on the agencies’ search practices had been significantly incomplete. The number of affected searches is redacted."
+          },
+          {
+            "type": "heading",
+            "text": "A Delayed Response"
+          },
+          {
+            "type": "paragraph",
+            "text": "Concerns date back to at least September 2024, when the court began examining an advanced FBI filtering tool. The Justice Department’s National Security Division later determined that the tool was running additional searches, but officials lacked the records needed to check whether they complied with the rules."
+          },
+          {
+            "type": "paragraph",
+            "text": "The government told the court on January 15 that several filtering functions in two FBI systems could violate internal procedures and possibly the surveillance law itself. The opinion shows that staff had not been told to stop using the faulty features while officials investigated. A reminder email went out on February 18, and some features were disabled the following day."
+          },
+          {
+            "type": "heading",
+            "text": "The Appeals Ruling"
+          },
+          {
+            "type": "paragraph",
+            "text": "At the heart of the dispute is whether narrowing results that have already been retrieved counts as a new search. An analyst might pull up hundreds of emails tied to a suspected foreign spy and then enter an American’s address to isolate messages between the two."
+          },
+          {
+            "type": "paragraph",
+            "text": "The government argued that this second step was exempt from the query rules. The appeals court disagreed, finding that it can amount to another retrieval subject to its own safeguards. The government did better on a separate question about administrative searches using internal identifiers such as case numbers, which the court largely did not treat as queries, though it sent the issue back for another look."
+          },
+          {
+            "type": "paragraph",
+            "text": "According to Nextgov/FCW, the March finding invalidated proposed querying procedures at the FBI, National Security Agency, CIA and National Counterterrorism Center."
+          },
+          {
+            "type": "heading",
+            "text": "Intelligence Office Response"
+          },
+          {
+            "type": "paragraph",
+            "text": "ODNI said officials had voluntarily sought court review of proposed procedure changes in January and that the updates were not prompted by any specific compliance failure. Collection has continued since the March ruling, with limits on how information about Americans gathered through the deficient procedures can be used or shared. The office said written justifications and audit logs are now required for the disputed searches."
+          },
+          {
+            "type": "heading",
+            "text": "Why It Matters"
+          },
+          {
+            "type": "paragraph",
+            "text": "Senators Ron Wyden and Adam Schiff had pressed for months for the ruling to be made public, arguing that it described serious abuses of Americans’ rights. Its release after the latest extension means lawmakers voted before the public could read the findings."
+          },
+          {
+            "type": "paragraph",
+            "text": "The case now returns to the Foreign Intelligence Surveillance Court, which will weigh revised procedures and unresolved Fourth Amendment questions. The appeals judges also suggested that Congress may need to revisit the statutory language, given how quickly national security technology and artificial intelligence have changed."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 816,
+          "slug": "house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline",
+          "category": "intelligence",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline.webp",
+          "date": "December 15, 2026",
+          "author": "Naomi Vosburgh",
+          "title": "House Heads Into Second Vote on FISA Section 702 as Freedom Caucus Demands Warrants and Spy Chiefs Warn of Year-End Deadline",
+          "excerpt": "After a failed first attempt, the House Rules Committee shortened the proposed Section 702 renewal to September 2027, but Freedom Caucus members still demand a warrant requirement as intelligence chiefs press Congress to act before the holidays."
+        },
+        {
+          "id": 712,
+          "slug": "nvidia-ceo-jensen-huang-resigns-congress-probes-alleged-chinese-intelligence-ties",
+          "category": "intelligence",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/nvidia-ceo-jensen-huang-resigns-congress-probes-alleged-chinese-intelligence-ties.webp",
+          "date": "November 15, 2026",
+          "author": "Naomi Vosburgh",
+          "title": "Jensen Huang Reinstated as Nvidia CEO After Resigning Amid Alleged Chinese Intelligence Ties Probe",
+          "excerpt": "Nvidia’s board reinstated Jensen Huang on November 23, eleven days after his resignation was announced, saying it was satisfied with his candor. An independent committee’s investigation is continuing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nextgov/FCW",
+          "title": "FBI failed to track some searches of Americans’ data under contentious surveillance program, court says",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417967/"
+        },
+        {
+          "label": "Just the News",
+          "title": "Feds release declassified FISA court rulings showing concerns about newly renewed warrantless spying",
+          "url": "https://justthenews.com/government/security/odni-releases-declassified-opinions-warrantless-search-rules-after-congress"
+        },
+        {
+          "label": "ODNI",
+          "title": "Release of December 2026 FISC-R Opinion, March 2026 FISC Opinion and Related Procedures",
+          "url": "https://www.intelligence.gov/ic-on-the-record-database/declassified/odni-releases-declassified-december-2026-foreign-intelligence-surveillance-court-of-review-opinion-foreign-intelligence-surveillance-court-march-2026-fisa-section-702-certification-opinion-and-related-procedures"
         }
       ]
     }

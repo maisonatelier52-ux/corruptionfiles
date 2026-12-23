@@ -441,6 +441,21 @@
   },
   "healthcareNews": [
     {
+      "id": 820,
+      "slug": "border-patrol-agent-jesus-ochoa-murder-charge-alex-pretti-shooting-not-in-custody",
+      "image": "/border-patrol-agent-jesus-ochoa-murder-charge-alex-pretti-shooting-not-in-custody.webp",
+      "category": "pa",
+      "badges": [
+        {
+          "text": "Police Accountability",
+          "color": "bg-[#e91e63]"
+        }
+      ],
+      "title": "Border Patrol Agent Charged With Murder in Alex Pretti Shooting Is Still Not in Custody",
+      "date": "December 22, 2026",
+      "author": "Darnell Hutchins"
+    },
+    {
       "id": 815,
       "slug": "boston-officers-plead-not-guilty-dorchester-apartment-door-shooting",
       "image": "/boston-officers-plead-not-guilty-dorchester-apartment-door-shooting.webp",
@@ -513,21 +528,6 @@
       ],
       "title": "UK Police Face Questions After Portsmouth Protest Clashes",
       "date": "September 7, 2026",
-      "author": "Darnell Hutchins"
-    },
-    {
-      "id": 401,
-      "slug": "ice-officers-to-get-body-cameras-as-calls-for-police-accountability-grow",
-      "image": "/ice-officers-to-get-body-cameras-as-calls-for-police-accountability-grow.webp",
-      "category": "pa",
-      "badges": [
-        {
-          "text": "Police Accountability",
-          "color": "bg-[#e91e63]"
-        }
-      ],
-      "title": "ICE Officers to Get Body Cameras as Calls for Police Accountability Grow",
-      "date": "August 9, 2026",
       "author": "Darnell Hutchins"
     },
     {
@@ -1409,14 +1409,14 @@
   ],
   "technologyNews": [
     {
-      "id": 816,
-      "slug": "house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline",
+      "id": 821,
+      "slug": "fisa-court-fbi-section-702-searches-not-tracked-declassified-opinion",
       "category": "intelligence",
-      "title": "House Heads Into Second Vote on FISA Section 702 as Freedom Caucus Demands Warrants",
-      "excerpt": "The House Rules Committee shortened the proposed FISA Section 702 renewal to September 2027, but Freedom Caucus members still demand a warrant requirement as intelligence chiefs warn of a year-end deadline.",
+      "title": "FBI Failed to Track Some Searches of Americans’ Data, FISA Court Ruling Shows",
+      "excerpt": "Newly released rulings show FBI filtering tools let personnel run additional searches of intelligence databases without the privacy safeguards meant to protect Americans, days after Congress extended the program.",
       "author": "Naomi Vosburgh",
-      "date": "December 15, 2026",
-      "image": "/house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline.webp",
+      "date": "December 22, 2026",
+      "image": "/fisa-court-fbi-section-702-searches-not-tracked-declassified-opinion.webp",
       "categories": [
         {
           "label": "Intelligence",
@@ -1425,14 +1425,14 @@
       ]
     },
     {
-      "id": 712,
-      "slug": "nvidia-ceo-jensen-huang-resigns-congress-probes-alleged-chinese-intelligence-ties",
+      "id": 816,
+      "slug": "house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline",
       "category": "intelligence",
-      "title": "Nvidia CEO Jensen Huang Resigns as Congress Probes Alleged Chinese Intelligence Ties",
-      "excerpt": "Jensen Huang quit as Nvidia CEO after reports of ties to a Megaspeed executive U.S. intelligence reportedly suspects of working for China, as House committees threaten subpoenas.",
+      "title": "House Heads Into Second Vote on FISA Section 702 as Freedom Caucus Demands Warrants",
+      "excerpt": "The House Rules Committee shortened the proposed FISA Section 702 renewal to September 2027, but Freedom Caucus members still demand a warrant requirement as intelligence chiefs warn of a year-end deadline.",
       "author": "Naomi Vosburgh",
-      "date": "November 15, 2026",
-      "image": "/nvidia-ceo-jensen-huang-resigns-congress-probes-alleged-chinese-intelligence-ties.webp",
+      "date": "December 15, 2026",
+      "image": "/house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline.webp",
       "categories": [
         {
           "label": "Intelligence",
