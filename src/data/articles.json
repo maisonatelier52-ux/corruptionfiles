@@ -1,6 +1,303 @@
 {
   "articles": [
     {
+      "id": 822,
+      "slug": "trump-signs-major-richard-star-act-veterans-retirement-disability-pay",
+      "category": "govt",
+      "categoryLabel": "Government",
+      "categoryColor": "bg-[#ff9800]",
+      "metaTitle": "Trump Signs Major Richard Star Act for Veterans",
+      "metaDescription": "Trump signed a veterans package letting combat-injured retirees keep both military retirement pay and VA disability compensation.",
+      "metaKeywords": [
+        "Major Richard Star Act",
+        "Take Care of America's Veterans Act",
+        "combat-injured veterans",
+        "concurrent receipt",
+        "VA disability compensation",
+        "Love Lives On Act",
+        "H.R. 9237"
+      ],
+      "heading": "Trump Signs Major Richard Star Act, Ending Retirement Pay Cut for Combat-Injured Veterans",
+      "excerpt": "President Trump has signed a sweeping veterans package that lets combat-injured military retirees collect full retirement pay alongside VA disability compensation, ending a long-criticised offset.",
+      "date": "December 28, 2026",
+      "image": "/trump-signs-major-richard-star-act-veterans-retirement-disability-pay.webp",
+      "heroImage": "/trump-signs-major-richard-star-act-veterans-retirement-disability-pay.webp",
+      "alt": "A military veteran's folded service cap and a signed bill on a desk beside an American flag, illustrating the Major Richard Star Act becoming law.",
+      "author": {
+        "name": "Margaret Holloway",
+        "slug": "margaret-holloway",
+        "avatar": "/margaret-holloway.webp",
+        "bio": "Margaret spent fourteen years covering the Hill before she stopped believing in coincidences. A former congressional staffer turned investigative journalist, she has sat in more closed-door briefings than she cares to count and developed a particular eye for what gets left out of the official record.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "President Donald Trump on Monday signed the Major Richard Star Take Care of America's Veterans Act at his Mar-a-Lago estate in Florida, closing a years-long fight over how the government pays service members whose careers were cut short by combat injuries. Lawmakers, Veterans Affairs Secretary Doug Collins and veterans' advocates attended the ceremony."
+          },
+          {
+            "type": "paragraph",
+            "text": "The law, H.R. 9237, ends an offset that cut many medically retired veterans' military retirement pay dollar for dollar by the amount of disability compensation they received from the Department of Veterans Affairs."
+          },
+          {
+            "type": "heading",
+            "text": "What Changes for Combat-Injured Retirees"
+          },
+          {
+            "type": "paragraph",
+            "text": "Beginning in January, veterans medically retired under Chapter 61 with qualifying combat-related disabilities will be able to receive full retirement pay and VA disability compensation together, regardless of their years of service or disability rating. The change matters most to those who served fewer than 20 years before being forced out by their injuries. Representative Gus Bilirakis, a Florida Republican, has put the number of beneficiaries at nearly 60,000."
+          },
+          {
+            "type": "paragraph",
+            "text": "The measure is named for Army Major Richard Star, a combat engineer who served in the Gulf War, Iraq and Afghanistan and campaigned for the change before dying in 2021, at 51, of lung cancer linked to burn pit exposure."
+          },
+          {
+            "type": "heading",
+            "text": "Survivors and Caregivers Also Gain"
+          },
+          {
+            "type": "paragraph",
+            "text": "The package goes well beyond retirement pay, bundling more than 60 bipartisan measures. It folds in the Love Lives On Act, which removes age-based remarriage restrictions that could strip surviving spouses of Dependency and Indemnity Compensation and Survivor Benefit Plan payments. It also restores TRICARE eligibility for qualifying surviving spouses whose later marriages end."
+          },
+          {
+            "type": "paragraph",
+            "text": "From January 1, severely disabled veterans receiving the highest tiers of special monthly compensation will get an extra $833.33 a month, or about $10,000 a year, a change the Elizabeth Dole Foundation estimates will help about 8,000 people. Eligible primary family caregivers leaving the VA's caregiver programme will keep health coverage for up to 180 days."
+          },
+          {
+            "type": "paragraph",
+            "text": "Other provisions widen access to VA home loans for qualifying National Guard and reserve members and write community care eligibility standards into federal law, requiring the VA to tell veterans when they qualify for outside care or are turned down."
+          },
+          {
+            "type": "heading",
+            "text": "How the Bill Passed"
+          },
+          {
+            "type": "paragraph",
+            "text": "The Senate approved a revised version without opposition on December 11, after dropping proposed changes to VA disability ratings. The House followed on December 16 by 372 votes to 51. Support was broad but not universal. Representative Adelita Grijalva, an Arizona Democrat, said she backed the Star Act itself but opposed other provisions that she believes could weaken the VA."
+          },
+          {
+            "type": "paragraph",
+            "text": "The White House described the law as the most important veterans legislation since the VA MISSION Act of 2018. Senator Jerry Moran, the Kansas Republican who chairs the Senate Veterans' Affairs Committee, said the country was meeting its obligation to veterans, caregivers, survivors and military families."
+          },
+          {
+            "type": "heading",
+            "text": "The Test Now Is Delivery"
+          },
+          {
+            "type": "paragraph",
+            "text": "Signing the bill is only the first step. The VA and the Defense Department will have to identify eligible retirees, recalculate payments and apply different start dates to different benefits. Some previously terminated survivor annuities, for example, will not resume until a year after enactment."
+          },
+          {
+            "type": "paragraph",
+            "text": "Steve Schwab, chief executive of the Elizabeth Dole Foundation, said the next task is making sure every family the law was written for knows about it and receives the support they have earned. Veterans who think they qualify should check the effective dates for their benefit and confirm that their military and VA records are up to date."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 220,
+          "slug": "congress-overrides-trump-veto-epstein-files-transparency-act-ii-doj-court-fight",
+          "category": "govt",
+          "categoryColor": "bg-[#ff9800]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/congress-overrides-trump-veto-epstein-files-transparency-act-ii-doj-court-fight.webp",
+          "date": "December 20, 2026",
+          "author": "Margaret Holloway",
+          "title": "Congress Overrides Trump's Veto of Epstein Files Bill as Justice Department Prepares Court Fight",
+          "excerpt": "The House voted 415-5 and the Senate 98-1 to override Trump's veto of the Epstein Files Transparency Act II, and the first lawsuits under the new law were filed within hours as the Justice Department vows to challenge it."
+        },
+        {
+          "id": 219,
+          "slug": "house-rejects-defense-bill-ndaa-third-time-65-year-streak",
+          "category": "govt",
+          "categoryColor": "bg-[#ff9800]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/house-rejects-defense-bill-ndaa-third-time-65-year-streak.webp",
+          "date": "December 17, 2026",
+          "author": "Margaret Holloway",
+          "title": "House Rejects $1.15 Trillion Defense Bill, Putting 65-Year NDAA Streak at Risk",
+          "excerpt": "The House voted 205-216 to reject the annual defense policy bill, its third setback this month, leaving a troop pay raise on hold and Congress's 65-year passage record in doubt."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Military Times",
+          "title": "Trump signs sweeping veterans legislation into law",
+          "url": "https://www.militarytimes.com/veterans/2026/12/28/trump-signs-sweeping-veterans-legislation-into-law/"
+        },
+        {
+          "label": "The White House",
+          "title": "Fact Sheet: President Donald J. Trump Signs the Major Richard Star Take Care of America's Veterans Act into Law",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/"
+        },
+        {
+          "label": "House Committee on Veterans' Affairs",
+          "title": "President Trump Signs Major Richard Star Take Care of America's Veterans Act into Law",
+          "url": "https://veterans.house.gov/news/documentsingle.aspx?DocumentID=7972"
+        },
+        {
+          "label": "Military.com",
+          "title": "Trump Signs Sweeping Veterans Benefits Bill Into Law: What Happens Next",
+          "url": "https://www.military.com/trump-signs-sweeping-veterans-benefits-bill-into-law-what-happens-next"
+        },
+        {
+          "label": "ABC15 Arizona",
+          "title": "Trump signs Major Richard Star Act into law, ending long fight over military retirement benefits",
+          "url": "https://www.abc15.com/news/national/trump-signs-major-richard-star-act-into-law-ending-long-fight-over-military-retirement-benefits"
+        }
+      ]
+    },
+    {
+      "id": 823,
+      "slug": "georgian-national-pleads-guilty-operation-gold-rush-medicare-fraud-money-laundering",
+      "category": "medical-fraud",
+      "categoryLabel": "Medical Fraud",
+      "categoryColor": "bg-[#e91e63]",
+      "metaTitle": "Guilty Plea in $3 Billion Medicare Fraud Laundering",
+      "metaDescription": "A Georgian national pleaded guilty to money laundering conspiracy tied to nearly $3 billion in fraudulent Medicare equipment claims.",
+      "metaKeywords": [
+        "Operation Gold Rush",
+        "Goga Danelia",
+        "Medicare fraud",
+        "durable medical equipment fraud",
+        "money laundering",
+        "stolen identities",
+        "Centennial Med Supply"
+      ],
+      "heading": "Georgian National Pleads Guilty to Laundering Money in Nearly $3 Billion Medicare Fraud Scheme",
+      "excerpt": "A Georgian man has admitted laundering proceeds for a transnational criminal organisation that used stolen identities to submit nearly $3 billion in fraudulent Medicare claims for medical equipment.",
+      "date": "December 28, 2026",
+      "image": "/georgian-national-pleads-guilty-operation-gold-rush-medicare-fraud-money-laundering.webp",
+      "heroImage": "/georgian-national-pleads-guilty-operation-gold-rush-medicare-fraud-money-laundering.webp",
+      "alt": "Medicare benefit statements, a medical supply box and bank documents on a desk, illustrating the Operation Gold Rush fraud and money laundering case.",
+      "author": {
+        "name": "Ruth Anselmi",
+        "slug": "ruth-anselmi",
+        "avatar": "/ruth-anselmi.webp",
+        "bio": "Ruth trained as a pharmacist and then spent a decade watching the gap between clinical trial data and real-world outcomes grow wider every year. She now covers healthcare fraud and pharmaceutical litigation, tracking billions in taxpayer dollars lost to waste and abuse.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A Georgian national pleaded guilty on Monday to conspiring to launder money in one of the largest health care fraud cases the US Justice Department has pursued, a scheme that billed Medicare nearly $3 billion for medical equipment using the identities of unsuspecting Americans."
+          },
+          {
+            "type": "paragraph",
+            "text": "Goga Danelia, 37, entered his plea in federal court in the Southern District of Florida. The charges originated in New Hampshire and were transferred to Florida, where Danelia was arrested and remains in custody. He faces up to 20 years in prison and will be sentenced at a later date."
+          },
+          {
+            "type": "heading",
+            "text": "How the Money Moved"
+          },
+          {
+            "type": "paragraph",
+            "text": "According to court documents, the fraudulent claims were for durable medical equipment. Medicare and supplemental insurers paid at least about $12.5 million to one supplier, Centennial Med Supply LLC, a sham company linked to Danelia and a co-conspirator."
+          },
+          {
+            "type": "paragraph",
+            "text": "Prosecutors say the organisation, based in Russia and elsewhere, gave nominee owners false sale documents and corporate registrations so they could open bank accounts. Many of those nominees were not lawfully in the United States. The paperwork hid who really controlled the companies and the accounts."
+          },
+          {
+            "type": "paragraph",
+            "text": "Because the deposits arrived as cheques from Medicare and established private insurers, they initially looked legitimate. The money was then siphoned to shell companies and banks overseas. The department also alleges that the group in some cases coordinated directly with associates employed at banks, exposing those institutions to serious compliance risk."
+          },
+          {
+            "type": "heading",
+            "text": "Patients Raised the Alarm"
+          },
+          {
+            "type": "paragraph",
+            "text": "The scheme began to unravel in part because beneficiaries read their statements. Hundreds of thousands of Americans, many of them elderly or disabled, reported explanation of benefits forms listing equipment they never received, ordered by doctors they had never seen and supplied by companies they did not know."
+          },
+          {
+            "type": "paragraph",
+            "text": "Erin Creegan, the US Attorney for New Hampshire, credited those reports with making the prosecution possible and urged residents to keep flagging suspicious charges. Assistant Attorney General Colin McDonald said the plea showed that the government would pursue not only those who file false claims but also those who move and hide the proceeds."
+          },
+          {
+            "type": "heading",
+            "text": "Part of Operation Gold Rush"
+          },
+          {
+            "type": "paragraph",
+            "text": "The case stems from Operation Gold Rush, a federal investigation that featured in the Justice Department's 2025 national health care fraud takedown. The department describes the organisation's conduct as the largest health care fraud case by intended loss it has ever prosecuted. The figure of nearly $3 billion in this case refers to claims submitted, not money paid out."
+          },
+          {
+            "type": "paragraph",
+            "text": "The FBI and the inspectors general of the Departments of Health and Human Services and Veterans Affairs investigated. Scott Lampert of the HHS inspector general's office said investigators would continue to follow the money and disrupt the networks that enable fraud."
+          },
+          {
+            "type": "heading",
+            "text": "What Beneficiaries Can Do"
+          },
+          {
+            "type": "paragraph",
+            "text": "The case is a reminder that a stolen Medicare number can be used without the patient ever visiting a clinic. Beneficiaries should review every Medicare Summary Notice or explanation of benefits, question any item they did not request or receive, and report it to 1-800-MEDICARE or the HHS inspector general. They should also be wary of unsolicited calls offering free equipment in return for personal details."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 19,
+          "slug": "florida-louisiana-practices-5-million-cranial-ultrasound-fraud-settlement",
+          "category": "medical-fraud",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/florida-louisiana-practices-5-million-cranial-ultrasound-fraud-settlement.webp",
+          "date": "December 15, 2026",
+          "author": "Ruth Anselmi",
+          "title": "Florida and Louisiana Practices to Pay Over $5 Million in Alleged Cranial Ultrasound Fraud",
+          "excerpt": "Two eye care practices and two affiliated radiology practices have agreed to pay more than $5 million to resolve allegations that they billed Medicare and Medicaid for unnecessary brain blood-flow ultrasounds through a kickback arrangement with a testing company."
+        },
+        {
+          "id": 18,
+          "slug": "florida-telemedicine-owner-convicted-784-million-medicare-brace-fraud",
+          "category": "medical-fraud",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/florida-telemedicine-owner-convicted-784-million-medicare-brace-fraud.webp",
+          "date": "December 10, 2026",
+          "author": "Ruth Anselmi",
+          "title": "Florida Telemedicine Owner Convicted in $784 Million Medicare Brace Fraud Scheme",
+          "excerpt": "A federal jury in New Jersey has convicted Creaghan Harry, a Florida telemedicine company owner, over a kickback scheme that used overseas call centers to push unneeded orthotic braces on elderly and disabled Americans, leading to more than $784 million in Medicare billing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "US Department of Justice",
+          "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+          "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush"
+        },
+        {
+          "label": "Washington Examiner",
+          "title": "Georgian national pleads guilty in $3 billion Medicare fraud scheme",
+          "url": "https://www.washingtonexaminer.com/news/justice/4845813/georgia-national-goga-danelia-pleads-guilty-medicare-fraud-scheme/"
+        },
+        {
+          "label": "Law Commentary",
+          "title": "Man Pleads Guilty to Laundering Money in Nearly $3 Billion Medicare Billing Scheme",
+          "url": "https://www.lawcommentary.com/articles/medicare-catheter-fraud-goga-danelia-money-laundering"
+        },
+        {
+          "label": "US Department of Justice",
+          "title": "National Health Care Fraud Takedown Results in 324 Defendants Charged",
+          "url": "https://www.justice.gov/opa/pr/national-health-care-fraud-takedown-results-324-defendants-charged-connection-over-146"
+        }
+      ]
+    },
+    {
       "id": 220,
       "slug": "congress-overrides-trump-veto-epstein-files-transparency-act-ii-doj-court-fight",
       "category": "govt",
