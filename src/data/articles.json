@@ -1,6 +1,312 @@
 {
   "articles": [
     {
+      "id": 824,
+      "slug": "dutch-court-orders-meta-halt-smart-glasses-sales-netherlands-privacy",
+      "category": "tech",
+      "categoryLabel": "Big Tech & Surveillance",
+      "categoryColor": "bg-[#00008b]",
+      "metaTitle": "Dutch Court Halts Meta Smart Glasses Sales Over Privacy",
+      "metaDescription": "An Amsterdam court has ordered Meta to stop selling smart glasses in the Netherlands and barred AI training on Dutch residents' recordings.",
+      "metaKeywords": [
+        "Meta smart glasses",
+        "Ray-Ban Meta",
+        "Amsterdam District Court",
+        "covert recording",
+        "Netherlands privacy ruling",
+        "GDPR",
+        "AI training data",
+        "Offlimits",
+        "bystander privacy"
+      ],
+      "heading": "Dutch Court Orders Meta to Stop Selling Smart Glasses, Ruling Covert Filming Threatens Privacy",
+      "excerpt": "An Amsterdam court has ordered Meta to halt smart glasses sales in the Netherlands and barred it from using recordings of Dutch residents to train AI. Meta says it will appeal.",
+      "date": "December 30, 2026",
+      "image": "/dutch-court-orders-meta-halt-smart-glasses-sales-netherlands-privacy.webp",
+      "heroImage": "/dutch-court-orders-meta-halt-smart-glasses-sales-netherlands-privacy.webp",
+      "alt": "A pair of black camera-equipped smart glasses on a table with a small recording light, in front of a blurred Dutch canal street with passers-by.",
+      "author": {
+        "name": "Simone Varlette",
+        "slug": "simone-varlette",
+        "avatar": "/simone-varlette2.webp",
+        "bio": "Simone worked in network security for six years before she realized the bigger threat wasn't coming from outside corporate firewalls. She now writes about the companies that have built entire business models on the quiet collection of personal data.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A Dutch court has ordered Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands, ruling that the devices can lead to large-scale and structural breaches of personal privacy. The Amsterdam District Court issued the interim ruling on December 24 in a case brought by Dutch privacy and consumer groups. Meta says it fundamentally disagrees with the findings and will appeal."
+          },
+          {
+            "type": "heading",
+            "text": "What the Court Ordered"
+          },
+          {
+            "type": "paragraph",
+            "text": "The sales ban covers the models examined in the case, including glasses developed with Ray-Ban and Oakley. In a second order, the court barred Meta from processing or using recordings of people living in the Netherlands to train its artificial intelligence models. The ruling does not make it illegal to own or wear a pair already bought, and it does not stop sales in other countries."
+          },
+          {
+            "type": "paragraph",
+            "text": "Meta faces penalties of 100,000 euros, about $107,000, for each day it fails to comply with the sales ban, starting January 18, 2027, up to a maximum of 10 million euros. The company must also confirm its compliance in writing by January 17."
+          },
+          {
+            "type": "heading",
+            "text": "Why Judges Saw a Threat to Privacy"
+          },
+          {
+            "type": "paragraph",
+            "text": "The court said it was sufficiently plausible that the glasses are also used to record people without their noticing. Because the devices look much like ordinary eyewear, it reasoned, anyone nearby has to consider that a normal-looking pair of glasses might be filming them. As a result, people can no longer behave without inhibition, striking at the spontaneity that privacy is meant to protect."
+          },
+          {
+            "type": "paragraph",
+            "text": "Meta argued that individual wearers are responsible for misuse. The court agreed that users are liable for unlawful conduct, but held that Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect others. It also found that the company had not adequately explained how it processes personal data captured by the devices."
+          },
+          {
+            "type": "paragraph",
+            "text": "The judge was not persuaded by Meta's assurance that bystanders' faces are obscured before images reach its servers, pointing to research by the security firm Mnemonic that indicated faces were transmitted without being blurred first. The court did not find that Meta was running facial recognition on passers-by, and it dismissed the claims against eyewear partner EssilorLuxottica."
+          },
+          {
+            "type": "heading",
+            "text": "Meta Says It Will Appeal"
+          },
+          {
+            "type": "paragraph",
+            "text": "In a statement to the Associated Press, Meta said the decision rests on an incorrect assessment of how its products and privacy protections work. The company said the glasses were built with safeguards that go well beyond those of any smartphone and that they comply with applicable law, including the European Union's General Data Protection Regulation."
+          },
+          {
+            "type": "paragraph",
+            "text": "Campaigners welcomed the outcome. Robbert Hoving, executive director of Offlimits, one of the groups that brought the case, said the court had made clear that technology companies are not above the law."
+          },
+          {
+            "type": "heading",
+            "text": "Pressure Builds Beyond the Netherlands"
+          },
+          {
+            "type": "paragraph",
+            "text": "The ruling lands as smart glasses move into the mainstream. More than 7 million of Meta's AI-powered glasses were sold last year, and the company's chief executive, Mark Zuckerberg, has presented wearables as the eventual successor to the smartphone. In the Netherlands, the eyewear retailer Hans Anders had already suspended sales of the Ray-Ban Meta glasses before the judgment."
+          },
+          {
+            "type": "paragraph",
+            "text": "Other governments are weighing their own limits. Norway proposed a temporary ban in October on using Meta's glasses in places such as schools, playgrounds, healthcare facilities and changing rooms, while stopping short of a total prohibition. In California, Governor Gavin Newsom vetoed a bill that would have penalized covert recording with smart glasses in private settings, saying its definition of a wearable recording device was too broad."
+          },
+          {
+            "type": "paragraph",
+            "text": "Because the Dutch order rests partly on European data protection rules, privacy advocates and regulators elsewhere in the bloc are likely to study it closely. Meta's appeal will test whether an indicator light and usage guidelines are enough to protect people who never agreed to be recorded."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 817,
+          "slug": "flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence",
+          "category": "tech",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence.webp",
+          "date": "December 20, 2026",
+          "author": "Simone Varlette",
+          "title": "Flock Will Delete Police Search Logs That Exposed License Plate Camera Misuse as Critics Warn of Lost Evidence",
+          "excerpt": "Flock Safety will permanently delete pre-2025 police search audit logs on January 1, 2027 and purge all logs after two years, a change the ACLU says will destroy evidence of police misconduct."
+        },
+        {
+          "id": 91,
+          "slug": "meta-ai-smart-glasses-spark-new-privacy-concerns-over-hidden-cameras",
+          "category": "tech",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/meta-ai-smart-glasses-spark-new-privacy-concerns-over-hidden-cameras.webp",
+          "date": "August 10, 2026",
+          "author": "Simone Varlette",
+          "title": "Meta AI Smart Glasses Spark New Privacy Concerns Over Hidden Cameras",
+          "excerpt": "Meta’s AI-powered smart glasses are facing growing privacy concerns in the U.K. and U.S. as critics question camera use, data collection, and public surveillance risks."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Associated Press (via The Philadelphia Inquirer)",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://www.inquirer.com/business/technology/meta-glasses-ban-netherlands-privacy-20261224.html"
+        },
+        {
+          "label": "Reuters (via Business Standard)",
+          "title": "Netherlands orders Meta to halt smart glasses sales over privacy risks",
+          "url": "https://www.business-standard.com/world-news/netherlands-orders-meta-to-halt-smart-glasses-sales-over-privacy-risks-126122500101_1.html"
+        },
+        {
+          "label": "ITV News",
+          "title": "Sale of Meta smart glasses banned in Netherlands over privacy concerns",
+          "url": "https://www.itv.com/news/2026-12-24/sale-of-meta-smart-glasses-banned-in-netherlands-over-privacy-concerns"
+        },
+        {
+          "label": "PetaPixel",
+          "title": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears",
+          "url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/"
+        },
+        {
+          "label": "State of Surveillance",
+          "title": "Daily Surveillance Briefing, December 29, 2026",
+          "url": "https://stateofsurveillance.org/news/daily-surveillance-briefing-december-29-2026/"
+        }
+      ]
+    },
+    {
+      "id": 825,
+      "slug": "south-korea-tanker-collision-oil-spill-reaches-jeju-coast-fishing-grounds",
+      "category": "eco",
+      "categoryLabel": "Environmental Exploitation",
+      "categoryColor": "bg-[#2196f3]",
+      "metaTitle": "South Korea Tanker Oil Spill Fouls Jeju Island Coast",
+      "metaDescription": "Heavy fuel oil from a Christmas Day tanker collision off Jindo has washed onto Jeju's coast, hitting village fishing grounds and wildlife.",
+      "metaKeywords": [
+        "Jeju oil spill",
+        "South Korea tanker collision",
+        "bunker C fuel oil",
+        "Jindo",
+        "Gujwa-eup",
+        "haenyeo",
+        "marine pollution",
+        "Korea Coast Guard",
+        "Woljeong Beach"
+      ],
+      "heading": "South Korea Tanker Oil Spill Reaches Jeju Coast, Fouling Fishing Grounds and Wildlife",
+      "excerpt": "An estimated 422 kiloliters of heavy fuel oil from a Christmas Day tanker collision has washed onto Jeju Island, contaminating village fishing grounds as crews race worsening weather.",
+      "date": "December 30, 2026",
+      "image": "/south-korea-tanker-collision-oil-spill-reaches-jeju-coast-fishing-grounds.webp",
+      "heroImage": "/south-korea-tanker-collision-oil-spill-reaches-jeju-coast-fishing-grounds.webp",
+      "alt": "Cleanup workers in white protective suits shovel black oil sludge from a sandy rocky shore on Jeju Island, with a coast guard vessel offshore.",
+      "author": {
+        "name": "Thomas Aldgate",
+        "slug": "thomas-aldgate",
+        "avatar": "/thomas-aldgate.webp",
+        "bio": "Thomas has filed dispatches from mining towns, river communities, and coastal villages where the damage tends to arrive before the permits do. With a background in environmental law and fifteen years of field reporting, he specializes in tracing the money behind extraction projects.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Heavy fuel oil from a Christmas Day tanker collision off South Korea's southwestern coast has washed ashore on Jeju Island, fouling beaches, rocks and village fishing grounds. Clumps of bunker C oil began reaching the Gujwa-eup area of the island on December 29, four days after the accident, and by December 30 patches were scattered from the Woljeong-ri coast to Haengwon Port."
+          },
+          {
+            "type": "heading",
+            "text": "How the Spill Happened"
+          },
+          {
+            "type": "paragraph",
+            "text": "A 7,333-ton oil product carrier and a 4,060-ton chemical carrier collided at around 4:20 a.m. on December 25, about 3.7 kilometers south of Donggeocha Island off Jindo County. No one was hurt, but a fuel tank on the oil carrier was punctured. The Korea Coast Guard estimates that about 422 kiloliters of fuel oil, roughly 422,000 litres, escaped into the sea. The final figure is to be confirmed after a detailed survey of the damaged ship."
+          },
+          {
+            "type": "paragraph",
+            "text": "The oil moved quickly. Thin films were seen near Chuja Island on December 26, and lumps were found about 13 kilometers northeast of Jeju Port on December 28. A day later it was on the shore."
+          },
+          {
+            "type": "heading",
+            "text": "Fishing Grounds and Seabirds Hit"
+          },
+          {
+            "type": "paragraph",
+            "text": "Seoul Economic Daily reported that black grains of oil formed bands across the white sand of Woljeong Beach, with a strong smell of fuel hanging over the rocky shore. Oil flowed into the Woljeong-ri village fishing grounds, and a cormorant covered entirely in oil was found near an aquaculture complex at Haengwon."
+          },
+          {
+            "type": "paragraph",
+            "text": "The damage falls heavily on coastal communities. A haenyeo, one of Jeju's traditional free divers, who is in her 80s, told the newspaper that abalone and top shell stock she had released and was waiting to harvest had been struck. The head of the Haengwon fishing village cooperative warned that the oil is heavier than water and can drift below the surface, and said removing it completely could take more than a month."
+          },
+          {
+            "type": "heading",
+            "text": "A Race Against the Weather"
+          },
+          {
+            "type": "paragraph",
+            "text": "About 1,200 people, including provincial staff, coast guard officers and members of the 9th Marine Brigade, were deployed to clean the coast, joined by around 100 Woljeong-ri residents in protective suits. The Jeju Regional Coast Guard sent 56 vessels to track and recover oil, supported by aircraft and drones. Small fishing boats are working shallow water that larger cleanup ships cannot reach."
+          },
+          {
+            "type": "paragraph",
+            "text": "By the afternoon of December 29, crews had collected 42.57 kiloliters of waste oil and about 11.71 tons of contaminated waste. Marine weather was forecast to deteriorate from December 31, narrowing the window for recovering oil still at sea."
+          },
+          {
+            "type": "heading",
+            "text": "Officers Booked as Investigation Widens"
+          },
+          {
+            "type": "paragraph",
+            "text": "The coast guard has concluded that both vessels were at fault for failing to keep a safe distance. Officers from the ships have been booked on suspicion of violating the Marine Environment Management Act, and Marine Insight reported that a third officer was added as a suspect. Investigators are also examining why the chemical carrier changed course shortly before the impact. No court has ruled on anyone's liability."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Ministry of Oceans and Fisheries has raised its marine pollution disaster alert to serious, its highest level, and activated a central disaster management headquarters. Jeju's provincial government is forming a joint task force with the coast guard, marine environment agencies and fishing cooperatives."
+          },
+          {
+            "type": "paragraph",
+            "text": "For the island's fishing villages, the questions go beyond cleanup. How much oil remains offshore, how long the grounds will stay contaminated and who will compensate those who depend on them are likely to shape the response well into 2027."
+          }
+        ]
+      },
+      "relatedPosts": [
+        {
+          "id": 615,
+          "slug": "thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari",
+          "category": "eco",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari.webp",
+          "date": "December 17, 2026",
+          "author": "Thomas Aldgate",
+          "title": "Thyssenkrupp Bought Tin From Amazon Miner Under Pollution Investigation",
+          "excerpt": "German steel group Thyssenkrupp kept importing tin from Brazil's Mineração Taboca while authorities investigated suspected river pollution in Waimiri Atroari Indigenous Land."
+        },
+        {
+          "id": 614,
+          "slug": "dow-hahnville-record-dioxane-release-mississippi-river-drinking-water",
+          "category": "eco",
+          "categoryColor": "bg-[#2196f3]",
+          "secondaryColor": "bg-[#2196f3]",
+          "image": "/dow-hahnville-record-dioxane-release-mississippi-river-drinking-water.webp",
+          "date": "December 9, 2026",
+          "author": "Thomas Aldgate",
+          "title": "Dow Plant Released Record 40 Tons of Likely Carcinogen Into Air and Mississippi River, Investigation Finds",
+          "excerpt": "A Floodlight and Guardian investigation found a Dow plant outside New Orleans released more than 40 tons of the likely carcinogen 1,4-dioxane into the air and the Mississippi River in 2024, upstream of drinking water for about a million Louisianans, with no fine issued so far."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Seoul Economic Daily",
+          "title": "Bunker Fuel Oil From Jindo Collision Coats Jeju Coastline",
+          "url": "https://en.sedaily.com/society/2026/12/30/bunker-fuel-oil-from-jindo-collision-coats-jeju-coastline"
+        },
+        {
+          "label": "Korea JoongAng Daily",
+          "title": "Oil spill reaches Jeju coast four days after ship collision off Jindo",
+          "url": "https://www.koreajoongangdaily.com/korea/oil-spill-reaches-jeju-coast-four-days-after-ship-collision-off-jindo/13045572"
+        },
+        {
+          "label": "SBS News",
+          "title": "Bunker C Fuel from Jindo Tanker Collision Reaches Jeju, Polluting Gujwa-eup Coast",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914805"
+        },
+        {
+          "label": "Marine Insight",
+          "title": "Oil From South Korean Tanker Collision Spreads To Jeju Waters As 422,000 Litres Leak Into Sea",
+          "url": "https://www.marineinsight.com/oil-spill-jeju-tanker-collision-south-korea/"
+        },
+        {
+          "label": "Marine Insight",
+          "title": "Third Officer Booked Over 422,000-Litre Oil Spill After Tanker Collision In South Korea",
+          "url": "https://www.marineinsight.com/south-korea-third-officer-booked-oil-spill/"
+        }
+      ]
+    },
+    {
       "id": 822,
       "slug": "trump-signs-major-richard-star-act-veterans-retirement-disability-pay",
       "category": "govt",

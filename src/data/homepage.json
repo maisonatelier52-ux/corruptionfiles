@@ -681,22 +681,38 @@
   ],
   "worldNews": {
     "main": {
-      "id": 817,
-      "slug": "flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence",
+      "id": 824,
+      "slug": "dutch-court-orders-meta-halt-smart-glasses-sales-netherlands-privacy",
       "category": "tech",
-      "image": "/flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence.webp",
+      "image": "/dutch-court-orders-meta-halt-smart-glasses-sales-netherlands-privacy.webp",
       "categories": [
         {
           "label": "Big Tech & Surveillance",
           "color": "bg-[#00008b]"
         }
       ],
-      "date": "December 20, 2026",
+      "date": "December 30, 2026",
       "author": "Simone Varlette",
-      "title": "Flock Will Delete Police Search Logs That Exposed License Plate Camera Misuse as Critics Warn of Lost Evidence",
-      "description": "Flock Safety will permanently delete pre-2025 police search audit logs on January 1, 2027 and purge all logs after two years, a change the ACLU says will destroy evidence of police misconduct."
+      "title": "Dutch Court Orders Meta to Stop Selling Smart Glasses, Ruling Covert Filming Threatens Privacy",
+      "description": "An Amsterdam court has ordered Meta to halt smart glasses sales in the Netherlands and barred it from using recordings of Dutch residents to train AI. Meta says it will appeal."
     },
     "sidebar": [
+      {
+        "id": 817,
+        "slug": "flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence",
+        "categories": [
+          {
+            "label": "Big Tech & Surveillance",
+            "color": "bg-[#00008b]"
+          }
+        ],
+        "category": "tech",
+        "author": "Simone Varlette",
+        "date": "December 20, 2026",
+        "title": "Flock Will Delete Police Search Logs That Exposed License Plate Camera Misuse as Critics Warn of Lost Evidence",
+        "description": "Flock Safety will permanently delete pre-2025 police search audit logs on January 1, 2027 and purge all logs after two years, a change the ACLU says will destroy evidence of police misconduct.",
+        "image": "/flock-to-delete-police-search-audit-logs-january-2027-license-plate-misuse-evidence.webp"
+      },
       {
         "id": 813,
         "slug": "flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse",
@@ -712,22 +728,6 @@
         "title": "Flock Safety Lays Off 28% of Staff as Backlash Over License Plate Surveillance and Police Misuse Grows",
         "description": "Flock Safety, the maker of the nationwide license plate reader network, is cutting about 28% of its workforce after a year of contract cancellations and police misuse cases, and an Illinois sheriff has now suspended its cameras after a deputy was indicted over alleged unauthorized searches.",
         "image": "/flock-safety-lays-off-28-percent-staff-license-plate-reader-backlash-police-misuse.webp"
-      },
-      {
-        "id": 98,
-        "slug": "uk-tribunal-forces-government-to-confirm-secret-order-targeting-apple-encrypted-data",
-        "categories": [
-          {
-            "label": "Big Tech & Surveillance",
-            "color": "bg-[#00008b]"
-          }
-        ],
-        "category": "tech",
-        "author": "Simone Varlette",
-        "date": "November 20, 2026",
-        "title": "UK Tribunal Forces Government to Confirm Secret Order Targeting Apple's Encrypted Data",
-        "description": "A UK tribunal has rejected the Home Office's claim that confirming its secret order to Apple would harm national security, ending nearly two years of official silence over demands for access to encrypted iCloud data.",
-        "image": "/uk-tribunal-forces-government-to-confirm-secret-order-targeting-apple-encrypted-data.webp"
       },
       {
         "id": 97,
@@ -1341,6 +1341,18 @@
   ],
   "discoveryRight": [
     {
+      "id": 825,
+      "slug": "south-korea-tanker-collision-oil-spill-reaches-jeju-coast-fishing-grounds",
+      "category": "eco",
+      "categoryLabel": "Environmental Exploitation",
+      "categoryColor": "bg-[#2196f3]",
+      "title": "South Korea Tanker Oil Spill Reaches Jeju Coast, Fouling Fishing Grounds and Wildlife",
+      "date": "December 30, 2026",
+      "author": "Thomas Aldgate",
+      "excerpt": "An estimated 422 kiloliters of heavy fuel oil from a Christmas Day tanker collision has washed onto Jeju Island, contaminating village fishing grounds as crews race worsening weather.",
+      "image": "/south-korea-tanker-collision-oil-spill-reaches-jeju-coast-fishing-grounds.webp"
+    },
+    {
       "id": 615,
       "slug": "thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari",
       "image": "/thyssenkrupp-tin-amazon-miner-pollution-probe-waimiri-atroari.webp",
@@ -1360,17 +1372,6 @@
       "image": "/eu-critical-minerals-mining-water-stressed-regions.webp",
       "categoryColor": "bg-[#2196f3]",
       "date": "June 20, 2026",
-      "author": "Thomas Aldgate"
-    },
-    {
-      "id": 507,
-      "slug": "thames-water-rescue-plan-backlash-pollution-environment",
-      "category": "eco",
-      "title": "Thames Water Rescue Plan Faces Backlash Over Pollution and Environmental Concerns in UK",
-      "categoryLabel": "Environmental Exploitation",
-      "image": "/thames-water-rescue-plan-backlash-pollution-environment.webp",
-      "categoryColor": "bg-[#2196f3]",
-      "date": "June 16, 2026",
       "author": "Thomas Aldgate"
     },
     {
