@@ -1,6 +1,322 @@
 {
   "articles": [
     {
+      "id": 827,
+      "slug": "russia-fsb-arrests-cybersecurity-company-chief-accused-spying-for-ukraine",
+      "category": "intelligence",
+      "categoryLabel": "Intelligence",
+      "categoryColor": "bg-[#00008b]",
+      "metaTitle": "Russia Arrests Cybersecurity Chief Over Alleged Spying",
+      "metaDescription": "Russia’s FSB says it arrested the head of a Moscow cybersecurity company on treason charges, accusing him of helping Ukrainian intelligence.",
+      "metaKeywords": [
+        "FSB arrest",
+        "Russian cybersecurity company",
+        "high treason",
+        "Ukraine SBU",
+        "cyber espionage",
+        "intelligence news 2026"
+      ],
+      "heading": "Russia’s FSB Arrests Cybersecurity Company Chief, Accusing Him of Spying for Ukraine Through Client Networks",
+      "excerpt": "The FSB alleges a 45-year-old Moscow executive used access to client systems to help Ukraine’s Security Service reach Russian government and company networks.",
+      "date": "December 29, 2026",
+      "image": "/russia-fsb-arrests-cybersecurity-company-chief-accused-spying-for-ukraine.webp",
+      "heroImage": "/russia-fsb-arrests-cybersecurity-company-chief-accused-spying-for-ukraine.webp",
+      "alt": "A darkened server room with a laptop and several USB drives on a desk, illustrating an alleged cyber espionage case in Russia.",
+      "author": {
+        "name": "Naomi Vosburgh",
+        "slug": "naomi-vosburgh",
+        "avatar": "/naomi-vosburgh.webp",
+        "bio": "Naomi spent seven years writing about national security before she started noticing how much of the story was being managed rather than reported. She has reviewed thousands of declassified documents, interviewed former intelligence officers, and developed a working knowledge of the specific ways that state secrecy is used not to protect national interests but to protect institutional ones.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Russia’s Federal Security Service (FSB) said on Tuesday, December 29, that it had arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine, The Record reported."
+          },
+          {
+            "type": "paragraph",
+            "text": "The executive, a 45-year-old Russian citizen and Moscow native, faces a charge of high treason, which carries a sentence of 12 to 20 years or life in prison. Authorities have not disclosed his name, the name of his company or the date of his arrest."
+          },
+          {
+            "type": "heading",
+            "text": "What the FSB Alleges"
+          },
+          {
+            "type": "paragraph",
+            "text": "According to the agency’s statement, carried by Russian state media, the man made contact with a representative of Ukraine’s Security Service, known as the SBU, through the messaging app Telegram. He allegedly worked with the agency from 2025 to 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "The FSB accuses him of exploiting access to clients’ IT infrastructure to help Ukrainian intelligence get into the computer systems of Russian government agencies and private companies. He allegedly provided remote access to corporate networks and video surveillance systems."
+          },
+          {
+            "type": "paragraph",
+            "text": "The agency also says he helped gather information on Russian intelligence officers, Defense Ministry personnel and their relatives. It claims Ukrainian intelligence intended to use that material to plan sabotage and assassination attempts."
+          },
+          {
+            "type": "heading",
+            "text": "What Remains Unproven"
+          },
+          {
+            "type": "paragraph",
+            "text": "The FSB did not say whether Ukraine actually obtained the information or used it in any operation. Russian authorities said the executive had confessed, but the allegations have not been tested in open court and could not be independently verified."
+          },
+          {
+            "type": "paragraph",
+            "text": "Footage released by the FSB shows officers tackling a man as he leaves a residential building and walks into a parking lot. A search of his backpack turned up several USB flash drives, although their contents and relevance are unclear."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Record noted that the video appears to have been recorded in warmer weather, suggesting the arrest may have happened months before it was announced."
+          },
+          {
+            "type": "heading",
+            "text": "Why Security Firms Are Sensitive Targets"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cybersecurity companies often hold privileged access to their customers’ systems in order to protect them. The allegation in this case is that such access was turned against the clients it was meant to defend, a risk that extends to private businesses as well as public bodies."
+          },
+          {
+            "type": "heading",
+            "text": "A Pattern of Treason Cases"
+          },
+          {
+            "type": "paragraph",
+            "text": "Russia has previously brought treason charges against several cybersecurity professionals. Ilya Sachkov, co-founder and former chief executive of Group-IB, was arrested in 2021 and sentenced in July 2023 to 14 years in a maximum-security penal colony. He denied passing classified information to foreign intelligence, and details of his case remain secret."
+          },
+          {
+            "type": "paragraph",
+            "text": "In November, authorities arrested Timur Kilin, a 21-year-old technology entrepreneur and cybersecurity specialist, on treason charges. Russian media speculated that he may have drawn official attention by publicly criticizing the state-backed messaging app Max and the government’s anti-cybercrime legislation."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kilin had developed several security tools and founded a cybersecurity startup. On his Telegram channel he sharply criticized Max and said he had reported multiple security vulnerabilities to its developers, only to be blocked from their group chat. The FSB has not linked his case to the arrest announced this week."
+          },
+          {
+            "type": "heading",
+            "text": "What Comes Next"
+          },
+          {
+            "type": "paragraph",
+            "text": "Treason cases in Russia are typically classified, which limits what the public can learn about the evidence. Unless authorities release further details, the identity of the company and the extent of any compromise of client networks may remain unknown."
+          },
+          {
+            "type": "paragraph",
+            "text": "The case also underlines how the war between Russia and Ukraine continues to be fought inside computer networks, where intelligence services on both sides seek access to government and commercial systems."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "The Record",
+          "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+          "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb"
+        },
+        {
+          "label": "Lao Dong",
+          "title": "Russia arrests director of cybersecurity company related to Ukrainian intelligence",
+          "url": "https://news.laodong.vn/the-gioi/nga-bat-giu-giam-doc-cong-ty-an-ninh-mang-lien-quan-tinh-bao-ukraina-1824663.ldo"
+        }
+      ],
+      "relatedPosts": [
+        {
+          "id": 821,
+          "slug": "fisa-court-fbi-section-702-searches-not-tracked-declassified-opinion",
+          "category": "intelligence",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/fisa-court-fbi-section-702-searches-not-tracked-declassified-opinion.webp",
+          "date": "December 22, 2026",
+          "author": "Naomi Vosburgh",
+          "title": "FBI Failed to Track Some Searches of Americans’ Data Under Section 702, Declassified FISA Court Opinion Reveals",
+          "excerpt": "Newly released rulings show FBI filtering tools let personnel run additional searches of intelligence databases without the privacy safeguards meant to protect Americans, days after Congress extended the program."
+        },
+        {
+          "id": 816,
+          "slug": "house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline",
+          "category": "intelligence",
+          "categoryColor": "bg-[#00008b]",
+          "secondaryColor": "bg-[#00008b]",
+          "image": "/house-fisa-section-702-renewal-second-vote-freedom-caucus-warrant-demand-clayton-deadline.webp",
+          "date": "December 15, 2026",
+          "author": "Naomi Vosburgh",
+          "title": "House Heads Into Second Vote on FISA Section 702 as Freedom Caucus Demands Warrants and Spy Chiefs Warn of Year-End Deadline",
+          "excerpt": "After a failed first attempt, the House Rules Committee shortened the proposed Section 702 renewal to September 2027, but Freedom Caucus members still demand a warrant requirement as intelligence chiefs press Congress to act before the holidays."
+        }
+      ]
+    },
+    {
+      "id": 826,
+      "slug": "savannah-ex-officer-ernest-ferguson-immunity-denied-saudi-lee-shooting",
+      "category": "pa",
+      "categoryLabel": "Police Accountability",
+      "categoryColor": "bg-[#e91e63]",
+      "metaTitle": "Judge Denies Immunity to Ex-Officer in Saudi Lee Killing",
+      "metaDescription": "A Georgia judge ruled that former Savannah officer Ernest Ferguson is not immune from prosecution in the 2022 fatal shooting of Saudi Lee.",
+      "metaKeywords": [
+        "Ernest Ferguson",
+        "Saudi Lee shooting",
+        "Savannah police officer",
+        "immunity ruling",
+        "Chatham County Superior Court",
+        "police accountability 2026"
+      ],
+      "heading": "Judge Denies Immunity to Former Savannah Officer in Fatal Shooting of Saudi Lee, Clearing Way for Murder Trial",
+      "excerpt": "A Chatham County judge found there was not enough evidence to show Ernest Ferguson was justified in shooting Saudi Lee as Lee ran away in 2022.",
+      "date": "December 30, 2026",
+      "image": "/savannah-ex-officer-ernest-ferguson-immunity-denied-saudi-lee-shooting.webp",
+      "heroImage": "/savannah-ex-officer-ernest-ferguson-immunity-denied-saudi-lee-shooting.webp",
+      "alt": "A judge’s gavel and a police body camera on a courtroom bench, illustrating an immunity ruling in a police shooting case.",
+      "author": {
+        "name": "Darnell Hutchins",
+        "slug": "darnell-hutchins",
+        "avatar": "/darnell-hutchins.webp",
+        "bio": "Darnell started his career as a public defender and saw early on that the courtroom was only one part of the problem. He transitioned into journalism after a case that should have been open-and-shut was buried under paperwork and departmental loyalty. He has since covered police accountability across three continents.",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      "body": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A former Savannah police officer charged with murder will not be shielded from prosecution over the 2022 killing of Saudi Lee. Chatham County Superior Court Judge Christopher K. Middleton ruled on Wednesday, December 30, that Ernest Ferguson is not immune, according to WTOC. The case is now set to proceed to trial as scheduled."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ferguson had sought immunity under a Georgia self-defense law. The judge concluded that the evidence presented was not enough to support a finding that the officer was justified in using deadly force."
+          },
+          {
+            "type": "heading",
+            "text": "The 2022 Encounter"
+          },
+          {
+            "type": "paragraph",
+            "text": "According to the order, Ferguson was on duty on June 24, 2022, when he and another officer came across Lee in Savannah’s Carver Village neighborhood. During the encounter, Lee produced a wallet and lifted his shirt, showing a gun in the waistband of his pants. He then turned and ran, and Ferguson fired several shots, killing him."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lee was 31. A grand jury later indicted Ferguson on three counts of felony murder and two counts of making a false statement, The Atlanta Journal-Constitution reported. Ferguson has pleaded not guilty and is presumed innocent unless proven guilty."
+          },
+          {
+            "type": "heading",
+            "text": "What Ferguson Told the Court"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ferguson took the witness stand in November to argue that he acted in self-defense. He testified that he had never met Lee and had intended only to cite him for a violation in what he described as a high-crime area."
+          },
+          {
+            "type": "paragraph",
+            "text": "He said Lee walked quickly toward him, turned his body and told the officers they would have to kill him before running in the opposite direction. Ferguson testified that he saw Lee grab the gun while running and that he feared for his own life, his partner’s life and the community."
+          },
+          {
+            "type": "paragraph",
+            "text": "Prosecutors challenged that account. In cross-examination, they questioned the basis for probable cause, the department’s policies and procedures, and whether the officer’s conduct was reasonable. They also pressed Ferguson on what they said were repeated inaccuracies in his report."
+          },
+          {
+            "type": "heading",
+            "text": "Why Immunity Was Refused"
+          },
+          {
+            "type": "paragraph",
+            "text": "To win immunity, Ferguson had to prove he was entitled to it by a preponderance of the evidence. That standard is lower than proof beyond a reasonable doubt, but it still requires the evidence to tip in favor of the person seeking protection. Middleton found that Ferguson had not met it."
+          },
+          {
+            "type": "paragraph",
+            "text": "The ruling does not decide guilt or innocence. Ferguson can still argue self-defense before a jury, where prosecutors will carry the burden of proving the charges beyond a reasonable doubt."
+          },
+          {
+            "type": "paragraph",
+            "text": "In his order, the judge acknowledged the toll the case has taken on families, officers and the wider community. He wrote that the questions it raises must be settled by evidence and law rather than public sentiment or political pressure."
+          },
+          {
+            "type": "heading",
+            "text": "A Long Road to Trial"
+          },
+          {
+            "type": "paragraph",
+            "text": "The case has moved slowly. Ferguson was later fired, was arrested on other charges and was denied bond in February 2025. His lawyers filed a motion to dismiss the murder case in November 2025."
+          },
+          {
+            "type": "paragraph",
+            "text": "In May 2026, a judge granted a prosecution request to delay the immunity hearing and also granted Ferguson bond. The hearing eventually got under way in the autumn, with Ferguson and his defense team using props and body camera footage to support their account."
+          },
+          {
+            "type": "heading",
+            "text": "Why It Matters"
+          },
+          {
+            "type": "paragraph",
+            "text": "Immunity hearings can end a prosecution before a jury is ever seated, which makes them a critical stage in police shooting cases. Wednesday’s decision means the disputed facts, including what Lee was doing with the gun as he ran and whether Ferguson’s fear was reasonable, are expected to be examined in open court."
+          },
+          {
+            "type": "paragraph",
+            "text": "For Lee’s family, who have questioned the shooting since 2022, the ruling keeps alive the prospect of a public trial more than four years after his death."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "WTOC",
+          "title": "Judge denies immunity for officer in fatal shooting of Saudi Lee",
+          "url": "https://www.wtoc.com/2026/12/30/judge-denies-immunity-officer-fatal-shooting-saudi-lee/"
+        },
+        {
+          "label": "WJCL",
+          "title": "Judge denies immunity for former Savannah officer charged in fatal shooting of Saudi Lee",
+          "url": "https://www.wjcl.com/article/savannah-officer-immunity-denied-saudi-lee-shooting/74820189"
+        },
+        {
+          "label": "WTOC",
+          "title": "Former Savannah police officer argues self-defense in murder hearing",
+          "url": "https://www.wtoc.com/2026/11/03/former-savannah-police-officer-argues-self-defense-murder-hearing/"
+        },
+        {
+          "label": "The Atlanta Journal-Constitution",
+          "title": "Savannah policeman indicted on murder charge in 2022 shooting",
+          "url": "https://www.ajc.com/news/georgia-news/savannah-policeman-indicted-by-grand-jury-in-officer-involved-shooting/SQJM5L2J3ND5ZLZMWY47EZB57E/"
+        }
+      ],
+      "relatedPosts": [
+        {
+          "id": 820,
+          "slug": "border-patrol-agent-jesus-ochoa-murder-charge-alex-pretti-shooting-not-in-custody",
+          "category": "pa",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/border-patrol-agent-jesus-ochoa-murder-charge-alex-pretti-shooting-not-in-custody.webp",
+          "date": "December 22, 2026",
+          "author": "Darnell Hutchins",
+          "title": "Border Patrol Agent Charged With Murder in Alex Pretti Shooting Is Still Not in Custody as Jurisdiction Fight Looms",
+          "excerpt": "A week after Hennepin County filed second-degree murder charges over the January killing of Alex Pretti, agent Jesus Ochoa has not surrendered and the Justice Department says the case belongs in federal court."
+        },
+        {
+          "id": 815,
+          "slug": "boston-officers-plead-not-guilty-dorchester-apartment-door-shooting",
+          "category": "pa",
+          "categoryColor": "bg-[#e91e63]",
+          "secondaryColor": "bg-[#e91e63]",
+          "image": "/boston-officers-plead-not-guilty-dorchester-apartment-door-shooting.webp",
+          "date": "December 14, 2026",
+          "author": "Darnell Hutchins",
+          "title": "Two Boston Officers Plead Not Guilty After Firing 13 Shots Through Apartment Door",
+          "excerpt": "Officers Rudolph Lewis and Jairo Polanco deny assault charges over a Valentine's Day shooting in Dorchester, where prosecutors say a woman holding a knife behind a door did not pose a deadly threat that justified the gunfire."
+        }
+      ]
+    },
+    {
       "id": 824,
       "slug": "dutch-court-orders-meta-halt-smart-glasses-sales-netherlands-privacy",
       "category": "tech",
